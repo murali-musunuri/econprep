@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "releasedOn": "2026-12-01",
+  "title": "Economics UG Admissions Prep — Phase 2 starter",
+  "files": [
+    {
+      "path": "economics.json",
+      "count": 100,
+      "countsByType": {
+        "mcq": 50,
+        "flashcard": 50
+      },
+      "sha256": "1f14d092aeda20ff077c305ef521e910639ff199e949f2c16d535bd1d426500d"
+    },
+    {
+      "path": "quantitative.json",
+      "count": 140,
+      "countsByType": {
+        "mcq": 120,
+        "flashcard": 20
+      },
+      "sha256": "8cea75e9c1a925352f40d2d20770f25c1a227d6cf88542dbdc1292320a5f4824"
+    },
+    {
+      "path": "data-interpretation.json",
+      "count": 42,
+      "countsByType": {
+        "mcq": 33,
+        "flashcard": 9
+      },
+      "sha256": "9d29ab683e12e81e0ba2982d5b58fdc9ea75ce880cd99a268179a20a9cf15c79"
+    },
+    {
+      "path": "reasoning.json",
+      "count": 48,
+      "countsByType": {
+        "mcq": 32,
+        "flashcard": 16
+      },
+      "sha256": "2751e0fdced49a79f856bc23e9b6664a2a0e6b22304a40d9a8654457d3d06c77"
+    },
+    {
+      "path": "english.json",
+      "count": 35,
+      "countsByType": {
+        "mcq": 24,
+        "flashcard": 11
+      },
+      "sha256": "536e46cc926484c214487e5e329dbbf6864cb74383a6ea22c77ec65368d4c488"
+    },
+    {
+      "path": "static-gk.json",
+      "count": 45,
+      "countsByType": {
+        "mcq": 31,
+        "flashcard": 14
+      },
+      "sha256": "b01862e111eb04e8f9a3324b7598a39fbcec857893e18b9f179e7b1816048431"
+    },
+    {
+      "path": "current-affairs.json",
+      "count": 58,
+      "countsByType": {
+        "mcq": 36,
+        "flashcard": 16,
+        "interview": 6
+      },
+      "sha256": "ad4e9a455622e117c91f437a059c3ae8896ef311d98e239b71e9b9e29e1dcb1c"
+    },
+    {
+      "path": "interviews.json",
+      "count": 40,
+      "countsByType": {
+        "interview": 40
+      },
+      "sha256": "7bfae32d788048cd635ef6b9358b1fe522e8ebaa5fd75126e45c39e9b1488242"
+    },
+    {
+      "path": "writing.json",
+      "count": 28,
+      "countsByType": {
+        "essay": 18,
+        "micro-presentation": 10
+      },
+      "sha256": "7756b6466e31434980962380a7afab8c7d27be299fd474d64ea9d43c9317f56b"
+    },
+    {
+      "path": "case-analysis.json",
+      "count": 10,
+      "countsByType": {
+        "case": 10
+      },
+      "sha256": "2317040eb2554343eac7a043e5917b6e9819efd71d5df9ac2fb498ee4c73c169"
+    }
+  ],
+  "itemCount": 546,
+  "countsByType": {
+    "mcq": 326,
+    "flashcard": 136,
+    "interview": 46,
+    "essay": 18,
+    "micro-presentation": 10,
+    "case": 10
+  },
+  "taxonomy": "taxonomy.json",
+  "itemSchema": "item-schema.json",
+  "status": "starter; content review and expansion pending"
+}

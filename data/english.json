@@ -1,0 +1,1129 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "updatedOn": "2026-12-01",
+  "domain": "ENG",
+  "items": [
+    {
+      "id": "ENG-01-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-01",
+      "subtopic": "Vocabulary",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which word is closest in meaning to prudent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Judicious"
+        },
+        {
+          "id": "B",
+          "text": "Extravagant"
+        },
+        {
+          "id": "C",
+          "text": "Reckless"
+        },
+        {
+          "id": "D",
+          "text": "Hostile"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Prudent means exercising careful judgment to avoid unnecessary risk."
+    },
+    {
+      "id": "ENG-01-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-01",
+      "subtopic": "Context",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "In the sentence 'The data are preliminary', preliminary means what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Permanent"
+        },
+        {
+          "id": "B",
+          "text": "Unrelated"
+        },
+        {
+          "id": "C",
+          "text": "Provisional"
+        },
+        {
+          "id": "D",
+          "text": "Secret"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Preliminary indicates an early result subject to further work or revision."
+    },
+    {
+      "id": "ENG-01-mcq-003",
+      "type": "mcq",
+      "topicId": "ENG-01",
+      "subtopic": "Antonyms",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which word is closest to the opposite of scarce?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rare"
+        },
+        {
+          "id": "B",
+          "text": "Limited"
+        },
+        {
+          "id": "C",
+          "text": "Abundant"
+        },
+        {
+          "id": "D",
+          "text": "Insufficient"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Abundant means available in plentiful quantities."
+    },
+    {
+      "id": "ENG-02-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-02",
+      "subtopic": "Agreement",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Choose the grammatically correct sentence.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Each of reports is complete."
+        },
+        {
+          "id": "B",
+          "text": "Each of the report are complete."
+        },
+        {
+          "id": "C",
+          "text": "Each of the reports is complete."
+        },
+        {
+          "id": "D",
+          "text": "Each of the reports are complete."
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The subject 'each' is singular; the intervening plural noun does not control agreement."
+    },
+    {
+      "id": "ENG-02-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-02",
+      "subtopic": "Tenses",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Choose the correct completion: By the time we arrived, the seminar ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "begins yesterday"
+        },
+        {
+          "id": "B",
+          "text": "has begin"
+        },
+        {
+          "id": "C",
+          "text": "will began"
+        },
+        {
+          "id": "D",
+          "text": "had begun"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Past perfect denotes an event preceding another past event."
+    },
+    {
+      "id": "ENG-02-mcq-003",
+      "type": "mcq",
+      "topicId": "ENG-02",
+      "subtopic": "Articles",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Choose the correct phrase.",
+      "options": [
+        {
+          "id": "A",
+          "text": "A hour-long lecture"
+        },
+        {
+          "id": "B",
+          "text": "An hour-long lecture"
+        },
+        {
+          "id": "C",
+          "text": "An university seminar"
+        },
+        {
+          "id": "D",
+          "text": "An useful book"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The article follows sound, not spelling; 'hour' starts with a vowel sound."
+    },
+    {
+      "id": "ENG-03-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-03",
+      "subtopic": "Modifiers",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which revision fixes the dangling modifier in 'Walking to college, the rain began'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "While I was walking to college, the rain began."
+        },
+        {
+          "id": "B",
+          "text": "Walking to college, the rain was heavy."
+        },
+        {
+          "id": "C",
+          "text": "Walking to college, the clouds appeared."
+        },
+        {
+          "id": "D",
+          "text": "Walking to college, it started raining."
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The revision supplies the walker as the subject of the dependent clause."
+    },
+    {
+      "id": "ENG-03-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-03",
+      "subtopic": "Parallelism",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which sentence uses parallel structure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "She enjoys reading, to debate and writing."
+        },
+        {
+          "id": "B",
+          "text": "She enjoys to read, debating and to write."
+        },
+        {
+          "id": "C",
+          "text": "She enjoys reading, debate and to writing."
+        },
+        {
+          "id": "D",
+          "text": "She enjoys reading, debating and writing."
+        }
+      ],
+      "answerId": "D",
+      "explanation": "All three activities use the same gerund form."
+    },
+    {
+      "id": "ENG-04-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-04",
+      "subtopic": "Connectors",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "The evidence was limited; ___, the researchers avoided a firm conclusion.",
+      "options": [
+        {
+          "id": "A",
+          "text": "nevertheless"
+        },
+        {
+          "id": "B",
+          "text": "therefore"
+        },
+        {
+          "id": "C",
+          "text": "instead of"
+        },
+        {
+          "id": "D",
+          "text": "similarly"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Therefore expresses the consequence of limited evidence."
+    },
+    {
+      "id": "ENG-04-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-04",
+      "subtopic": "Word choice",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "The policy aims to ___ unnecessary expenditure without reducing essential services.",
+      "options": [
+        {
+          "id": "A",
+          "text": "invent"
+        },
+        {
+          "id": "B",
+          "text": "obscure"
+        },
+        {
+          "id": "C",
+          "text": "inflate"
+        },
+        {
+          "id": "D",
+          "text": "curtail"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Curtail means reduce or restrict, matching the policy goal."
+    },
+    {
+      "id": "ENG-05-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-05",
+      "subtopic": "Analogies",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Author is to novel as composer is to what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statute"
+        },
+        {
+          "id": "B",
+          "text": "Building"
+        },
+        {
+          "id": "C",
+          "text": "Canvas"
+        },
+        {
+          "id": "D",
+          "text": "Symphony"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Both relationships link a creator to a characteristic creative work."
+    },
+    {
+      "id": "ENG-05-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-05",
+      "subtopic": "Verbal reasoning",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which pair has the same relation as generous:miserly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Large:huge"
+        },
+        {
+          "id": "B",
+          "text": "Rapid:quick"
+        },
+        {
+          "id": "C",
+          "text": "Honest:truthful"
+        },
+        {
+          "id": "D",
+          "text": "Diligent:idle"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The pair consists of contrasting qualities."
+    },
+    {
+      "id": "ENG-06-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-06",
+      "subtopic": "Ordering",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Arrange the sentences: P: The team collected data. Q: It identified a research question. R: It analysed the data. S: It presented findings.",
+      "options": [
+        {
+          "id": "A",
+          "text": "P S Q R"
+        },
+        {
+          "id": "B",
+          "text": "R Q S P"
+        },
+        {
+          "id": "C",
+          "text": "S R P Q"
+        },
+        {
+          "id": "D",
+          "text": "Q P R S"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "A question guides collection, followed by analysis and presentation."
+    },
+    {
+      "id": "ENG-06-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-06",
+      "subtopic": "Coherence",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which sentence does not fit a paragraph explaining causes of inflation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exchange-rate depreciation can raise import prices."
+        },
+        {
+          "id": "B",
+          "text": "Rapid demand can raise prices."
+        },
+        {
+          "id": "C",
+          "text": "A triangle has three sides."
+        },
+        {
+          "id": "D",
+          "text": "Input shortages raise costs."
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The geometry statement is unrelated to the paragraph's topic."
+    },
+    {
+      "id": "ENG-07-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-07",
+      "subtopic": "Comprehension",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Passage: A village adopted solar pumps. Farmers reported lower diesel costs, but unrestricted pumping increased groundwater use. What is the main idea?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diesel must become more expensive everywhere"
+        },
+        {
+          "id": "B",
+          "text": "Groundwater has no economic value"
+        },
+        {
+          "id": "C",
+          "text": "Solar power always reduces water use"
+        },
+        {
+          "id": "D",
+          "text": "A technology can reduce one cost while creating another resource problem"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The passage contrasts lower fuel expenditure with greater groundwater extraction."
+    },
+    {
+      "id": "ENG-07-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-07",
+      "subtopic": "Inference",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Passage: A library extended hours during exams. Attendance doubled in the evenings, while morning attendance remained stable. Which inference is justified?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Morning attendance fell"
+        },
+        {
+          "id": "B",
+          "text": "All students now study only at night"
+        },
+        {
+          "id": "C",
+          "text": "There was additional recorded evening use after the change"
+        },
+        {
+          "id": "D",
+          "text": "Longer hours caused every improvement in grades"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Only the change in recorded evening use is directly supported."
+    },
+    {
+      "id": "ENG-08-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-08",
+      "subtopic": "Tone",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Passage: The pilot is promising, but its small sample and short duration prevent broad conclusions. What is the author's tone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hostile"
+        },
+        {
+          "id": "B",
+          "text": "Unconditionally enthusiastic"
+        },
+        {
+          "id": "C",
+          "text": "Indifferent"
+        },
+        {
+          "id": "D",
+          "text": "Cautiously optimistic"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The author acknowledges potential while explicitly limiting confidence."
+    },
+    {
+      "id": "ENG-08-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-08",
+      "subtopic": "Bias",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A review praises a product and discloses that the reviewer receives a commission. What should a reader consider?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A possible financial conflict of interest"
+        },
+        {
+          "id": "B",
+          "text": "The commission proves the product is best"
+        },
+        {
+          "id": "C",
+          "text": "No further evidence is needed"
+        },
+        {
+          "id": "D",
+          "text": "The review is necessarily false"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Financial incentives may affect judgment; evaluate independent evidence rather than automatically dismissing the review."
+    },
+    {
+      "id": "ENG-09-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-09",
+      "subtopic": "Summary",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Passage: A tax on congestion can reduce traffic, but alternatives must be accessible to low-income commuters. Best summary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Traffic can never be reduced"
+        },
+        {
+          "id": "B",
+          "text": "Only affluent commuters should travel"
+        },
+        {
+          "id": "C",
+          "text": "Congestion pricing can improve traffic management, but equity requires attention"
+        },
+        {
+          "id": "D",
+          "text": "All taxes should be abolished"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The summary preserves the benefit and equity qualification."
+    },
+    {
+      "id": "ENG-09-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-09",
+      "subtopic": "Synthesis",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Source A reports higher incomes; Source B reports rising rent in the same city. Best synthesis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All residents are necessarily poorer"
+        },
+        {
+          "id": "B",
+          "text": "The sources contradict each other completely"
+        },
+        {
+          "id": "C",
+          "text": "Higher incomes need not imply better affordability if housing costs rise"
+        },
+        {
+          "id": "D",
+          "text": "Rent never affects living standards"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Living standards depend on purchasing power and costs as well as nominal income."
+    },
+    {
+      "id": "ENG-10-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-10",
+      "subtopic": "Economic vocabulary",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What does 'a contraction in output' mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A new employment contract"
+        },
+        {
+          "id": "B",
+          "text": "An increase in prices only"
+        },
+        {
+          "id": "C",
+          "text": "A decline in production"
+        },
+        {
+          "id": "D",
+          "text": "An increase in output"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "In economics, contraction refers to a reduction in activity or output."
+    },
+    {
+      "id": "ENG-10-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-10",
+      "subtopic": "Economic vocabulary",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "In a fiscal discussion, what does 'expenditure' mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Saving"
+        },
+        {
+          "id": "B",
+          "text": "Borrowing exclusively"
+        },
+        {
+          "id": "C",
+          "text": "Profit only"
+        },
+        {
+          "id": "D",
+          "text": "Spending"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Expenditure is money spent; it is distinct from the method of financing it."
+    },
+    {
+      "id": "ENG-11-mcq-001",
+      "type": "mcq",
+      "topicId": "ENG-11",
+      "subtopic": "Clarity",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which sentence is the clearest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It was the case that a survey was made inclusive of 200 students."
+        },
+        {
+          "id": "B",
+          "text": "The implementation of inclusion of students was 200."
+        },
+        {
+          "id": "C",
+          "text": "A survey was participated in by students numbering approximately exactly 200."
+        },
+        {
+          "id": "D",
+          "text": "The survey included 200 students."
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Direct subject, verb and object communicate the fact without unnecessary abstraction."
+    },
+    {
+      "id": "ENG-11-mcq-002",
+      "type": "mcq",
+      "topicId": "ENG-11",
+      "subtopic": "Paraphrasing",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which best paraphrases 'The evidence does not establish causation'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The evidence guarantees a causal link."
+        },
+        {
+          "id": "B",
+          "text": "The evidence is insufficient to show that one factor caused the other."
+        },
+        {
+          "id": "C",
+          "text": "Causation is definitely impossible."
+        },
+        {
+          "id": "D",
+          "text": "The evidence proves no relationship exists."
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Lack of proof of causation is not proof of no causal relationship."
+    },
+    {
+      "id": "ENG-01-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-01",
+      "subtopic": "Vocabulary",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How should you infer an unfamiliar word's meaning?",
+      "answer": "Use surrounding contrasts, examples, word roots and grammatical role; test the inferred meaning against the entire sentence."
+    },
+    {
+      "id": "ENG-02-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-02",
+      "subtopic": "Grammar",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is subject–verb agreement?",
+      "answer": "The verb agrees with the subject in number and person, not necessarily the nearest noun."
+    },
+    {
+      "id": "ENG-03-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-03",
+      "subtopic": "Modifiers",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is a dangling modifier?",
+      "answer": "An introductory phrase whose implied subject is not the subject of the main clause; revise to name the actor."
+    },
+    {
+      "id": "ENG-04-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-04",
+      "subtopic": "Connectors",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Contrast however, therefore and moreover.",
+      "answer": "However signals contrast; therefore consequence; moreover additional supporting information."
+    },
+    {
+      "id": "ENG-05-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-05",
+      "subtopic": "Analogies",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What makes an analogy strong?",
+      "answer": "A shared specific relationship, not merely two words belonging to the same broad category."
+    },
+    {
+      "id": "ENG-06-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-06",
+      "subtopic": "Coherence",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you solve para-jumbles?",
+      "answer": "Find a standalone opener, follow pronoun references and transitions, then test the overall argument flow."
+    },
+    {
+      "id": "ENG-07-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-07",
+      "subtopic": "Comprehension",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you distinguish stated facts from inferences?",
+      "answer": "Facts are directly asserted in the passage; inferences are conclusions justified by its content, not external speculation."
+    },
+    {
+      "id": "ENG-08-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-08",
+      "subtopic": "Tone",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you infer an author's tone?",
+      "answer": "Look for evaluative words, qualifications, intensity and attitude toward the subject."
+    },
+    {
+      "id": "ENG-09-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-09",
+      "subtopic": "Summary",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What makes a good summary?",
+      "answer": "It preserves the main claim and essential qualifications while omitting examples and redundant detail."
+    },
+    {
+      "id": "ENG-10-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-10",
+      "subtopic": "Vocabulary",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish mitigate and eliminate.",
+      "answer": "Mitigate means reduce severity; eliminate means remove entirely. A policy may mitigate a problem without solving it completely."
+    },
+    {
+      "id": "ENG-11-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ENG-11",
+      "subtopic": "Communication",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you make a written argument clearer?",
+      "answer": "State the claim early, use concrete language and logical transitions, support with evidence and remove unnecessary repetition."
+    }
+  ]
+}

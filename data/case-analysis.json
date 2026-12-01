@@ -1,0 +1,440 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "updatedOn": "2026-12-01",
+  "domain": "CAS",
+  "items": [
+    {
+      "id": "CAS-01-case-001",
+      "type": "case",
+      "topicId": "CAS-01",
+      "subtopic": "Municipal budget",
+      "difficulty": "advanced",
+      "universities": [
+        "krea",
+        "ashoka",
+        "jgu",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Choose a feasible allocation and explain which benefit you prioritize.",
+      "scenario": "A municipality has ₹10 crore. It can fund a school upgrade for ₹6 crore, clinic for ₹5 crore, drainage for ₹4 crore, or a bus route for ₹3 crore. Each serves different areas.",
+      "constraints": [
+        "No borrowing",
+        "Projects are indivisible",
+        "At least one project must improve health or sanitation"
+      ],
+      "stakeholders": [
+        "Parents",
+        "Patients",
+        "Commuters",
+        "Taxpayers"
+      ],
+      "talkingPoints": [
+        "Compare feasible combinations",
+        "Identify opportunity cost",
+        "Discuss evidence on need and coverage"
+      ],
+      "challengeUpdate": "A flood damages a school and raises its repair cost by ₹2 crore.",
+      "framework": "Frame problem → compare feasible options → explain trade-offs → choose and defend → adapt to new evidence",
+      "suggestedSeconds": 600,
+      "evaluationCriteria": [
+        "Problem framing",
+        "Use of evidence and constraints",
+        "Stakeholder reasoning",
+        "Feasible recommendation",
+        "Response to new evidence"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "CAS-02-case-001",
+      "type": "case",
+      "topicId": "CAS-02",
+      "subtopic": "Youth employment",
+      "difficulty": "advanced",
+      "universities": [
+        "krea",
+        "ashoka",
+        "jgu",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Choose a programme or a pilot design that balances coverage and employment outcomes.",
+      "scenario": "A district can fund apprenticeships for 500 youth or short courses for 1,000 youth with the same budget. Employers report skill shortages but wages are low.",
+      "constraints": [
+        "Budget fixed",
+        "Employer participation uncertain",
+        "Training outcomes must be measured"
+      ],
+      "stakeholders": [
+        "Job seekers",
+        "Employers",
+        "Training providers",
+        "District officials"
+      ],
+      "talkingPoints": [
+        "Compare cost per placement rather than enrolment alone",
+        "Consider employer incentives and job quality",
+        "Design an evaluation"
+      ],
+      "challengeUpdate": "Half the employers withdraw from the apprenticeship programme.",
+      "framework": "Frame problem → compare feasible options → explain trade-offs → choose and defend → adapt to new evidence",
+      "suggestedSeconds": 600,
+      "evaluationCriteria": [
+        "Problem framing",
+        "Use of evidence and constraints",
+        "Stakeholder reasoning",
+        "Feasible recommendation",
+        "Response to new evidence"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "CAS-03-case-001",
+      "type": "case",
+      "topicId": "CAS-03",
+      "subtopic": "Food inflation",
+      "difficulty": "advanced",
+      "universities": [
+        "krea",
+        "ashoka",
+        "jgu",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Recommend immediate relief and a longer-term response.",
+      "scenario": "Vegetable prices rise sharply after severe weather. Farmers face lower harvests; urban households face rising food bills.",
+      "constraints": [
+        "Fiscal budget limited",
+        "Interventions should not discourage next-season supply",
+        "Weather risk persists"
+      ],
+      "stakeholders": [
+        "Farmers",
+        "Consumers",
+        "Retailers",
+        "Government"
+      ],
+      "talkingPoints": [
+        "Distinguish supply shock from demand",
+        "Compare targeted support, logistics and price controls",
+        "Assess incentives"
+      ],
+      "challengeUpdate": "New data show transport bottlenecks rather than farm-gate prices account for most retail inflation.",
+      "framework": "Frame problem → compare feasible options → explain trade-offs → choose and defend → adapt to new evidence",
+      "suggestedSeconds": 600,
+      "evaluationCriteria": [
+        "Problem framing",
+        "Use of evidence and constraints",
+        "Stakeholder reasoning",
+        "Feasible recommendation",
+        "Response to new evidence"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "CAS-04-case-001",
+      "type": "case",
+      "topicId": "CAS-04",
+      "subtopic": "Retail competition",
+      "difficulty": "advanced",
+      "universities": [
+        "krea",
+        "ashoka",
+        "jgu",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Recommend a feasible investment and define success metrics.",
+      "scenario": "A local grocery loses sales to online delivery. It has ₹2 lakh to invest in stock, digital ordering or customer service improvements.",
+      "constraints": [
+        "No large new loans",
+        "Three-month pilot",
+        "Existing staff retained"
+      ],
+      "stakeholders": [
+        "Owner",
+        "Workers",
+        "Customers",
+        "Suppliers"
+      ],
+      "talkingPoints": [
+        "Assess customer needs and costs",
+        "Compare differentiation and price competition",
+        "Track margin as well as revenue"
+      ],
+      "challengeUpdate": "A competing delivery platform offers the shop an exclusive contract with a 20% commission.",
+      "framework": "Frame problem → compare feasible options → explain trade-offs → choose and defend → adapt to new evidence",
+      "suggestedSeconds": 600,
+      "evaluationCriteria": [
+        "Problem framing",
+        "Use of evidence and constraints",
+        "Stakeholder reasoning",
+        "Feasible recommendation",
+        "Response to new evidence"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "CAS-05-case-001",
+      "type": "case",
+      "topicId": "CAS-05",
+      "subtopic": "Industrial development",
+      "difficulty": "advanced",
+      "universities": [
+        "krea",
+        "ashoka",
+        "jgu",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Recommend conditions for approval or an alternative.",
+      "scenario": "A proposed factory promises jobs but may increase pollution near villages and a river.",
+      "constraints": [
+        "Environmental compliance mandatory",
+        "Employment benefits uncertain",
+        "Monitoring costs money"
+      ],
+      "stakeholders": [
+        "Residents",
+        "Workers",
+        "Firm",
+        "Regulator"
+      ],
+      "talkingPoints": [
+        "Compare social benefits and costs",
+        "Address externalities",
+        "Propose monitoring and accountability"
+      ],
+      "challengeUpdate": "An independent study finds environmental risks are higher than initially reported.",
+      "framework": "Frame problem → compare feasible options → explain trade-offs → choose and defend → adapt to new evidence",
+      "suggestedSeconds": 600,
+      "evaluationCriteria": [
+        "Problem framing",
+        "Use of evidence and constraints",
+        "Stakeholder reasoning",
+        "Feasible recommendation",
+        "Response to new evidence"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "CAS-06-case-001",
+      "type": "case",
+      "topicId": "CAS-06",
+      "subtopic": "Automation",
+      "difficulty": "advanced",
+      "universities": [
+        "krea",
+        "ashoka",
+        "jgu",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Design a transition that considers efficiency and fairness.",
+      "scenario": "A firm can automate a task, reducing costs by 20% but displacing 40 workers. Retraining could move some into new roles.",
+      "constraints": [
+        "Firm must remain competitive",
+        "Training budget limited",
+        "Job placement uncertain"
+      ],
+      "stakeholders": [
+        "Workers",
+        "Management",
+        "Customers",
+        "Local community"
+      ],
+      "talkingPoints": [
+        "Distinguish short-run displacement from long-run gains",
+        "Compare retraining and phased deployment",
+        "Assess financing"
+      ],
+      "challengeUpdate": "A competitor announces similar automation, increasing urgency.",
+      "framework": "Frame problem → compare feasible options → explain trade-offs → choose and defend → adapt to new evidence",
+      "suggestedSeconds": 600,
+      "evaluationCriteria": [
+        "Problem framing",
+        "Use of evidence and constraints",
+        "Stakeholder reasoning",
+        "Feasible recommendation",
+        "Response to new evidence"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "CAS-07-case-001",
+      "type": "case",
+      "topicId": "CAS-07",
+      "subtopic": "Transport pricing",
+      "difficulty": "advanced",
+      "universities": [
+        "krea",
+        "ashoka",
+        "jgu",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Propose a pricing and exemption policy, or explain why not.",
+      "scenario": "A city proposes congestion charges in its centre. Low-income workers often commute from suburbs, and buses are crowded.",
+      "constraints": [
+        "Revenue must fund transport",
+        "Administrative capacity limited",
+        "Access must remain fair"
+      ],
+      "stakeholders": [
+        "Commuters",
+        "Bus users",
+        "Businesses",
+        "Residents"
+      ],
+      "talkingPoints": [
+        "Identify winners and losers",
+        "Discuss demand response",
+        "Use revenue to improve alternatives"
+      ],
+      "challengeUpdate": "Bus capacity expansion will take two years.",
+      "framework": "Frame problem → compare feasible options → explain trade-offs → choose and defend → adapt to new evidence",
+      "suggestedSeconds": 600,
+      "evaluationCriteria": [
+        "Problem framing",
+        "Use of evidence and constraints",
+        "Stakeholder reasoning",
+        "Feasible recommendation",
+        "Response to new evidence"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "CAS-08-case-001",
+      "type": "case",
+      "topicId": "CAS-08",
+      "subtopic": "Survey interpretation",
+      "difficulty": "advanced",
+      "universities": [
+        "krea",
+        "ashoka",
+        "jgu",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Recommend whether to launch tutorials and what additional evidence to collect.",
+      "scenario": "A college app survey finds 70% of respondents want online tutorials. Only 25% of students responded, mostly from one department.",
+      "constraints": [
+        "Limited funds",
+        "Survey nonresponse",
+        "Need inclusive learning access"
+      ],
+      "stakeholders": [
+        "Respondents",
+        "Nonrespondents",
+        "Faculty",
+        "Administrators"
+      ],
+      "talkingPoints": [
+        "Identify selection bias",
+        "Design representative follow-up",
+        "Use a small pilot",
+        "Track outcomes"
+      ],
+      "challengeUpdate": "Students without reliable internet report being excluded from the survey.",
+      "framework": "Frame problem → compare feasible options → explain trade-offs → choose and defend → adapt to new evidence",
+      "suggestedSeconds": 600,
+      "evaluationCriteria": [
+        "Problem framing",
+        "Use of evidence and constraints",
+        "Stakeholder reasoning",
+        "Feasible recommendation",
+        "Response to new evidence"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "CAS-09-case-001",
+      "type": "case",
+      "topicId": "CAS-09",
+      "subtopic": "Collaborative allocation",
+      "difficulty": "advanced",
+      "universities": [
+        "krea",
+        "ashoka",
+        "jgu",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Agree on one allocation and explain how competing priorities were handled.",
+      "scenario": "Two student representatives must allocate ₹1 lakh between a debate event, research workshop and accessibility improvements. One represents academic clubs; the other represents student welfare.",
+      "constraints": [
+        "Minimum ₹20,000 for accessibility",
+        "Events each require at least ₹30,000",
+        "Budget fixed"
+      ],
+      "stakeholders": [
+        "Academic clubs",
+        "Students needing access",
+        "Faculty",
+        "Organizers"
+      ],
+      "talkingPoints": [
+        "List constraints",
+        "Listen to each role",
+        "Find shared objectives",
+        "Justify compromise"
+      ],
+      "challengeUpdate": "A sponsor offers ₹20,000 exclusively for the workshop if the college matches it.",
+      "framework": "Frame problem → compare feasible options → explain trade-offs → choose and defend → adapt to new evidence",
+      "suggestedSeconds": 600,
+      "evaluationCriteria": [
+        "Problem framing",
+        "Use of evidence and constraints",
+        "Stakeholder reasoning",
+        "Feasible recommendation",
+        "Response to new evidence"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "CAS-10-case-001",
+      "type": "case",
+      "topicId": "CAS-10",
+      "subtopic": "Decision defence",
+      "difficulty": "advanced",
+      "universities": [
+        "krea",
+        "ashoka",
+        "jgu",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Decide whether to expand, modify or extend the pilot and defend the decision.",
+      "scenario": "A district piloted a subsidy for water-saving equipment. Water use fell 10% in participating farms, but rainfall was unusually high.",
+      "constraints": [
+        "Evidence incomplete",
+        "Expansion expensive",
+        "Water conservation urgent"
+      ],
+      "stakeholders": [
+        "Farmers",
+        "Taxpayers",
+        "Water authority",
+        "Researchers"
+      ],
+      "talkingPoints": [
+        "Identify confounding",
+        "Compare nonparticipating farms",
+        "Consider cost effectiveness and uncertainty"
+      ],
+      "challengeUpdate": "New data show untreated farms also reduced water use by 9%.",
+      "framework": "Frame problem → compare feasible options → explain trade-offs → choose and defend → adapt to new evidence",
+      "suggestedSeconds": 600,
+      "evaluationCriteria": [
+        "Problem framing",
+        "Use of evidence and constraints",
+        "Stakeholder reasoning",
+        "Feasible recommendation",
+        "Response to new evidence"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    }
+  ]
+}

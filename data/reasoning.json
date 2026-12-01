@@ -1,0 +1,1528 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "updatedOn": "2026-12-01",
+  "domain": "LOG",
+  "items": [
+    {
+      "id": "LOG-01-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-01",
+      "subtopic": "Patterns",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the next number in 3, 7, 15, 31, 63 if the same rule continues?",
+      "options": [
+        {
+          "id": "A",
+          "text": "126"
+        },
+        {
+          "id": "B",
+          "text": "125"
+        },
+        {
+          "id": "C",
+          "text": "95"
+        },
+        {
+          "id": "D",
+          "text": "127"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Each term is twice the previous term plus 1."
+    },
+    {
+      "id": "LOG-01-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-01",
+      "subtopic": "Differences",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Find the next term of 2, 6, 12, 20, 30 where differences rise by 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "44"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Differences are 4, 6, 8, 10; next difference is 12."
+    },
+    {
+      "id": "LOG-02-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-02",
+      "subtopic": "Analogies",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Thermometer is to temperature as barometer is to what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Humidity"
+        },
+        {
+          "id": "B",
+          "text": "Distance"
+        },
+        {
+          "id": "C",
+          "text": "Atmospheric pressure"
+        },
+        {
+          "id": "D",
+          "text": "Wind speed"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The relationship is measuring instrument to measured quantity."
+    },
+    {
+      "id": "LOG-02-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-02",
+      "subtopic": "Conceptual analogy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Tax revenue is to government as sales revenue is to what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Weather"
+        },
+        {
+          "id": "B",
+          "text": "Consumer debt"
+        },
+        {
+          "id": "C",
+          "text": "Business"
+        },
+        {
+          "id": "D",
+          "text": "Election"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Both refer to an inflow of funds for the associated entity."
+    },
+    {
+      "id": "LOG-03-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-03",
+      "subtopic": "Letter codes",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "If each letter is replaced by the following letter in the alphabet, how is BANK coded?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AZMJ"
+        },
+        {
+          "id": "B",
+          "text": "CBML"
+        },
+        {
+          "id": "C",
+          "text": "CBOL"
+        },
+        {
+          "id": "D",
+          "text": "DBOL"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "B→C, A→B, N→O, K→L."
+    },
+    {
+      "id": "LOG-03-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-03",
+      "subtopic": "Number codes",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A code replaces letters by alphabet positions and adds them. What is the code for CAT?",
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "23"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "C=3, A=1, T=20; sum = 24."
+    },
+    {
+      "id": "LOG-04-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-04",
+      "subtopic": "Directions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A student walks 4 km east, 3 km north, then 4 km west. Where is the student relative to the start?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 km east"
+        },
+        {
+          "id": "B",
+          "text": "7 km north"
+        },
+        {
+          "id": "C",
+          "text": "3 km north"
+        },
+        {
+          "id": "D",
+          "text": "3 km south"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "East and west cancel, leaving 3 km north."
+    },
+    {
+      "id": "LOG-04-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-04",
+      "subtopic": "Ranking",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Ria is 8th from the top and 13th from the bottom in a ranking without ties. How many students?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Add ranks and subtract 1 because Ria is counted twice: 8+13−1=20."
+    },
+    {
+      "id": "LOG-05-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-05",
+      "subtopic": "Arrangements",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Four people sit in a row. A must sit before B, and C must sit before A. Which is possible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A C D B"
+        },
+        {
+          "id": "B",
+          "text": "D B A C"
+        },
+        {
+          "id": "C",
+          "text": "C A D B"
+        },
+        {
+          "id": "D",
+          "text": "B C A D"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "C must precede A, which must precede B. Only C A D B satisfies both."
+    },
+    {
+      "id": "LOG-05-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-05",
+      "subtopic": "Scheduling",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A seminar must precede a quiz; the quiz must precede lunch. A workshop must take place after lunch. What is the order?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seminar, lunch, quiz, workshop"
+        },
+        {
+          "id": "B",
+          "text": "Seminar, quiz, lunch, workshop"
+        },
+        {
+          "id": "C",
+          "text": "Quiz, seminar, lunch, workshop"
+        },
+        {
+          "id": "D",
+          "text": "Workshop, seminar, quiz, lunch"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Transitive ordering requires seminar < quiz < lunch < workshop."
+    },
+    {
+      "id": "LOG-06-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-06",
+      "subtopic": "Syllogisms",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "All statisticians are analysts. Some analysts are writers. Which statement necessarily follows?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No statisticians are writers"
+        },
+        {
+          "id": "B",
+          "text": "All writers are statisticians"
+        },
+        {
+          "id": "C",
+          "text": "All statisticians are analysts"
+        },
+        {
+          "id": "D",
+          "text": "Some statisticians are writers"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The premises do not specify overlap between statisticians and writers."
+    },
+    {
+      "id": "LOG-06-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-06",
+      "subtopic": "Conditional logic",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "If a library is closed, its main door is locked. The main door is not locked. What follows, assuming the rule is always true?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The library is not closed"
+        },
+        {
+          "id": "B",
+          "text": "The library must have no staff"
+        },
+        {
+          "id": "C",
+          "text": "The library is closed"
+        },
+        {
+          "id": "D",
+          "text": "Nothing follows about closure"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Modus tollens: if closed implies locked, not locked implies not closed."
+    },
+    {
+      "id": "LOG-07-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-07",
+      "subtopic": "Assumptions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A college argues that adding more buses will reduce late arrivals. Which assumption is most necessary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Transport availability contributes to late arrivals"
+        },
+        {
+          "id": "B",
+          "text": "All students live in one building"
+        },
+        {
+          "id": "C",
+          "text": "The college will abolish classes"
+        },
+        {
+          "id": "D",
+          "text": "Every student dislikes buses"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "If transport is unrelated to lateness, additional buses may not address it."
+    },
+    {
+      "id": "LOG-07-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-07",
+      "subtopic": "Inference",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A survey finds 60% of respondents prefer online notes. What is the strongest warranted conclusion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Online notes cause better grades"
+        },
+        {
+          "id": "B",
+          "text": "Paper notes are ineffective"
+        },
+        {
+          "id": "C",
+          "text": "A majority of respondents reported that preference"
+        },
+        {
+          "id": "D",
+          "text": "Exactly 60% of all students prefer online notes"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Without representative sampling, only the respondent-level result is directly established."
+    },
+    {
+      "id": "LOG-08-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-08",
+      "subtopic": "Main conclusion",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A city has rising traffic delays. Dedicated bus lanes carry many more people per lane than cars. Therefore, the city should allocate some lanes to buses. What is the main conclusion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cars exist"
+        },
+        {
+          "id": "B",
+          "text": "Allocate some lanes to buses"
+        },
+        {
+          "id": "C",
+          "text": "Traffic delays are rising"
+        },
+        {
+          "id": "D",
+          "text": "Bus lanes carry more people"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The preceding statements support the recommendation about lane allocation."
+    },
+    {
+      "id": "LOG-08-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-08",
+      "subtopic": "Premise",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A school should retain its library because it offers quiet study space unavailable to many students at home. Which is a premise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Libraries are always profitable"
+        },
+        {
+          "id": "B",
+          "text": "The school should retain its library"
+        },
+        {
+          "id": "C",
+          "text": "The school must abolish exams"
+        },
+        {
+          "id": "D",
+          "text": "The library provides otherwise unavailable quiet study space"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The study-space claim is the reason supporting the recommendation."
+    },
+    {
+      "id": "LOG-09-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-09",
+      "subtopic": "Weakening",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A company claims a new app increased worker productivity because output rose after installation. Which finding most weakens the claim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The company hired a designer"
+        },
+        {
+          "id": "B",
+          "text": "The app has a new icon"
+        },
+        {
+          "id": "C",
+          "text": "Output rose equally at comparable sites without the app after machinery upgrades"
+        },
+        {
+          "id": "D",
+          "text": "Workers like the app"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "A comparable increase without the app and another plausible cause undermine the causal attribution."
+    },
+    {
+      "id": "LOG-09-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-09",
+      "subtopic": "Strengthening",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A city claims a water conservation campaign reduced household consumption. Which evidence most strengthens its claim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Comparable districts randomly assigned to the campaign used less water than controls"
+        },
+        {
+          "id": "B",
+          "text": "Some citizens saw a poster"
+        },
+        {
+          "id": "C",
+          "text": "The mayor praised the campaign"
+        },
+        {
+          "id": "D",
+          "text": "The campaign had a colourful poster"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Random assignment and a measured difference provide stronger causal evidence."
+    },
+    {
+      "id": "LOG-10-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-10",
+      "subtopic": "Fallacies",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A speaker says a proposal is wrong because its author is young. Which fallacy is clearest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ad hominem"
+        },
+        {
+          "id": "B",
+          "text": "Appeal to reliable data"
+        },
+        {
+          "id": "C",
+          "text": "Valid deduction"
+        },
+        {
+          "id": "D",
+          "text": "False analogy only"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The speaker attacks a personal characteristic rather than evaluating the proposal."
+    },
+    {
+      "id": "LOG-10-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-10",
+      "subtopic": "False dilemma",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Either you support this exact subsidy or you oppose helping poor people. What is the main flaw?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It ignores alternative policies"
+        },
+        {
+          "id": "B",
+          "text": "It presents a controlled experiment"
+        },
+        {
+          "id": "C",
+          "text": "It defines poverty accurately"
+        },
+        {
+          "id": "D",
+          "text": "It uses a valid exhaustive choice"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The statement excludes other ways to help poor people without justification."
+    },
+    {
+      "id": "LOG-11-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-11",
+      "subtopic": "Confounding",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Umbrella sales and road accidents both rise during heavy rain. What is a plausible common cause?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A guaranteed mathematical identity"
+        },
+        {
+          "id": "B",
+          "text": "Road accidents making rain fall"
+        },
+        {
+          "id": "C",
+          "text": "Rain"
+        },
+        {
+          "id": "D",
+          "text": "Umbrella sales directly causing all accidents"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Weather can affect both variables, creating correlation without direct causation."
+    },
+    {
+      "id": "LOG-11-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-11",
+      "subtopic": "Reverse causality",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A study finds tutoring recipients score lower. Which alternative explanation suggests reverse selection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tutoring necessarily lowers everyone's score"
+        },
+        {
+          "id": "B",
+          "text": "Grades cannot be measured"
+        },
+        {
+          "id": "C",
+          "text": "All students receive identical tutoring"
+        },
+        {
+          "id": "D",
+          "text": "Students with lower prior scores are more likely to seek tutoring"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Initial academic difficulty may influence selection into tutoring."
+    },
+    {
+      "id": "LOG-12-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-12",
+      "subtopic": "Prioritization",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A project must satisfy safety rules and stay within budget. Option A violates safety, B meets both, C exceeds budget, D violates both. Which is feasible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "A"
+        },
+        {
+          "id": "D",
+          "text": "D"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Only B meets both hard constraints; preferences matter after feasibility."
+    },
+    {
+      "id": "LOG-12-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-12",
+      "subtopic": "Opportunity cost",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A committee can fund one of two mutually exclusive projects. Which information is most relevant to its choice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The colour of the application"
+        },
+        {
+          "id": "B",
+          "text": "Incremental benefits and costs of both alternatives"
+        },
+        {
+          "id": "C",
+          "text": "Only the name of the first proposer"
+        },
+        {
+          "id": "D",
+          "text": "Whether the projects use identical fonts"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "A decision under scarcity should compare feasible alternatives and their incremental consequences."
+    },
+    {
+      "id": "LOG-13-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-13",
+      "subtopic": "Spatial reasoning",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "An arrow points north. Rotate it 90° clockwise, then 180° counterclockwise. Where does it point?",
+      "options": [
+        {
+          "id": "A",
+          "text": "West"
+        },
+        {
+          "id": "B",
+          "text": "North"
+        },
+        {
+          "id": "C",
+          "text": "South"
+        },
+        {
+          "id": "D",
+          "text": "East"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "North → east → west."
+    },
+    {
+      "id": "LOG-13-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-13",
+      "subtopic": "Reflections",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A vertical mirror reflects an arrow pointing up and right. In the mirror it points where?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Down and left"
+        },
+        {
+          "id": "B",
+          "text": "Down and right"
+        },
+        {
+          "id": "C",
+          "text": "Up and left"
+        },
+        {
+          "id": "D",
+          "text": "Up and right"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Reflection across a vertical axis reverses horizontal direction, not vertical direction."
+    },
+    {
+      "id": "LOG-14-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-14",
+      "subtopic": "Constraints",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A backpack holds at most 8 kg. Items weigh 5, 4, 3 and 2 kg. Which pair uses the most capacity without exceeding it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 and 4"
+        },
+        {
+          "id": "B",
+          "text": "5 and 3"
+        },
+        {
+          "id": "C",
+          "text": "3 and 2"
+        },
+        {
+          "id": "D",
+          "text": "4 and 3"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "5+3=8, while 5+4 exceeds capacity and the other pairs weigh less."
+    },
+    {
+      "id": "LOG-14-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-14",
+      "subtopic": "Optimization",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A print shop can make 30 posters/hour for 2 hours or 20 posters/hour for 3 hours. Which plan produces more posters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neither produces any posters"
+        },
+        {
+          "id": "B",
+          "text": "Both produce the same number"
+        },
+        {
+          "id": "C",
+          "text": "First plan"
+        },
+        {
+          "id": "D",
+          "text": "Second plan"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Both yield 60 posters at the given constant rates."
+    },
+    {
+      "id": "LOG-15-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-15",
+      "subtopic": "Hypotheses",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which statement is most directly testable?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Learning is beyond measurement"
+        },
+        {
+          "id": "B",
+          "text": "Students given 15 extra practice minutes score higher on the same test on average"
+        },
+        {
+          "id": "C",
+          "text": "A perfect policy is always right"
+        },
+        {
+          "id": "D",
+          "text": "All good things are beautiful"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The first statement specifies a measurable intervention and outcome."
+    },
+    {
+      "id": "LOG-15-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-15",
+      "subtopic": "Evidence",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which design best tests whether a new fertilizer improves yield?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ask the seller if it works"
+        },
+        {
+          "id": "B",
+          "text": "Randomly assign similar plots to fertilizer and control under comparable conditions"
+        },
+        {
+          "id": "C",
+          "text": "Compare one treated farm to a different region without controls"
+        },
+        {
+          "id": "D",
+          "text": "Measure fertilizer colour only"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Controlled random assignment reduces confounding and allows yield comparison."
+    },
+    {
+      "id": "LOG-16-mcq-001",
+      "type": "mcq",
+      "topicId": "LOG-16",
+      "subtopic": "Ethical reasoning",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A scarce medicine allocation policy is being designed. Which consideration best reflects a fair decision process?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The highest bidder in every case regardless of purpose"
+        },
+        {
+          "id": "B",
+          "text": "Personal connections alone"
+        },
+        {
+          "id": "C",
+          "text": "Random secrecy without criteria"
+        },
+        {
+          "id": "D",
+          "text": "Explicit criteria, relevant clinical evidence and transparent review"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Fair procedures require consistent, relevant criteria and accountability; specific allocations can involve ethical trade-offs."
+    },
+    {
+      "id": "LOG-16-mcq-002",
+      "type": "mcq",
+      "topicId": "LOG-16",
+      "subtopic": "Trade-offs",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A town wants both privacy and effective public health monitoring. Which approach best addresses both goals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collect only necessary data with safeguards and review"
+        },
+        {
+          "id": "B",
+          "text": "Assume privacy never matters"
+        },
+        {
+          "id": "C",
+          "text": "Collect every personal detail indefinitely"
+        },
+        {
+          "id": "D",
+          "text": "Ban all discussion of public health"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Data minimization and safeguards seek proportionate monitoring while respecting privacy."
+    },
+    {
+      "id": "LOG-01-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-01",
+      "subtopic": "Patterns",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How should you inspect a sequence?",
+      "answer": "Check differences, ratios, alternating subsequences and combinations; avoid assuming a pattern when several fit."
+    },
+    {
+      "id": "LOG-02-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-02",
+      "subtopic": "Analogies",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you solve an analogy?",
+      "answer": "State the exact relation between the first pair before examining options."
+    },
+    {
+      "id": "LOG-03-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-03",
+      "subtopic": "Codes",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you approach a letter-code question?",
+      "answer": "Map letters to positions; test shifts, reversal or substitutions using all supplied examples."
+    },
+    {
+      "id": "LOG-04-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-04",
+      "subtopic": "Ranking",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is total group size if a person is a-th from the top and b-th from the bottom?",
+      "answer": "a+b−1, assuming a linear ranking without ties."
+    },
+    {
+      "id": "LOG-05-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-05",
+      "subtopic": "Ordering",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you represent ordering constraints?",
+      "answer": "Use arrows or inequalities; combine transitive relationships and test each option against all constraints."
+    },
+    {
+      "id": "LOG-06-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-06",
+      "subtopic": "Logic",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is modus tollens?",
+      "answer": "If P implies Q and Q is false, P is false. The converse inference Q implies P is not generally valid."
+    },
+    {
+      "id": "LOG-07-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-07",
+      "subtopic": "Assumptions",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the negation test for an assumption?",
+      "answer": "Negate the proposed assumption; if the argument's support collapses, it may be necessary."
+    },
+    {
+      "id": "LOG-08-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-08",
+      "subtopic": "Arguments",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you identify a main conclusion?",
+      "answer": "Ask what the author ultimately wants you to accept, then distinguish supporting claims from intermediate conclusions."
+    },
+    {
+      "id": "LOG-09-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-09",
+      "subtopic": "Evidence",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What makes a counterexample powerful?",
+      "answer": "A genuine counterexample can refute a universal claim; check whether it meets the claim's stated conditions."
+    },
+    {
+      "id": "LOG-10-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-10",
+      "subtopic": "Fallacies",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is a straw-man argument?",
+      "answer": "Misrepresenting an opposing position in a weaker form and attacking that distorted version."
+    },
+    {
+      "id": "LOG-11-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-11",
+      "subtopic": "Causality",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is a confounder?",
+      "answer": "A factor associated with both the proposed cause and outcome that can create or distort an observed association."
+    },
+    {
+      "id": "LOG-12-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-12",
+      "subtopic": "Decisions",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is a hard constraint versus a preference?",
+      "answer": "A hard constraint determines feasibility; a preference helps rank feasible alternatives."
+    },
+    {
+      "id": "LOG-13-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-13",
+      "subtopic": "Spatial reasoning",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How can you reason about rotations without drawings?",
+      "answer": "Track orientation using fixed compass directions or angle increments; distinguish rotation from reflection."
+    },
+    {
+      "id": "LOG-14-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-14",
+      "subtopic": "Optimization",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you solve a small constraint problem?",
+      "answer": "List feasible options, exclude violations, compare the objective and check ties."
+    },
+    {
+      "id": "LOG-15-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-15",
+      "subtopic": "Science",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is falsifiability useful?",
+      "answer": "A claim that could be contradicted by evidence can be tested; surviving tests does not prove it forever."
+    },
+    {
+      "id": "LOG-16-flashcard-001",
+      "type": "flashcard",
+      "topicId": "LOG-16",
+      "subtopic": "Ethics",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you analyze an ethical dilemma?",
+      "answer": "Identify stakeholders, rights, harms, benefits, duties and feasible alternatives; explain the trade-off behind your judgment."
+    }
+  ]
+}

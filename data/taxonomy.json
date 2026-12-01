@@ -1,0 +1,1582 @@
+{
+  "schemaVersion": "1.0.0",
+  "domains": {
+    "ECO": "Economics and related disciplines",
+    "QNT": "Quantitative aptitude",
+    "DAT": "Data interpretation",
+    "LOG": "Logical and critical thinking",
+    "ENG": "English and verbal ability",
+    "GK": "Static general knowledge",
+    "CA": "Current affairs",
+    "PI": "Interview preparation",
+    "WRT": "Writing and speaking",
+    "CAS": "Case analysis"
+  },
+  "topics": {
+    "ECO-01": {
+      "name": "Fundamentals",
+      "domain": "ECO",
+      "subtopics": [
+        "Opportunity cost",
+        "PPC",
+        "Scarcity"
+      ],
+      "itemCount": 4
+    },
+    "ECO-02": {
+      "name": "Consumer behaviour",
+      "domain": "ECO",
+      "subtopics": [
+        "Marginal utility",
+        "Budget constraint",
+        "Consumer equilibrium",
+        "Indifference curves"
+      ],
+      "itemCount": 4
+    },
+    "ECO-03": {
+      "name": "Demand and supply",
+      "domain": "ECO",
+      "subtopics": [
+        "Elasticity",
+        "Demand shifts",
+        "Supply shifts"
+      ],
+      "itemCount": 4
+    },
+    "ECO-04": {
+      "name": "Production and costs",
+      "domain": "ECO",
+      "subtopics": [
+        "Marginal cost",
+        "Fixed cost",
+        "Costs",
+        "Returns"
+      ],
+      "itemCount": 4
+    },
+    "ECO-05": {
+      "name": "Market structures",
+      "domain": "ECO",
+      "subtopics": [
+        "Market power",
+        "Competition",
+        "Oligopoly",
+        "Price discrimination"
+      ],
+      "itemCount": 4
+    },
+    "ECO-06": {
+      "name": "Market failure",
+      "domain": "ECO",
+      "subtopics": [
+        "Externalities",
+        "Price control",
+        "Market failure",
+        "Welfare"
+      ],
+      "itemCount": 4
+    },
+    "ECO-07": {
+      "name": "National income",
+      "domain": "ECO",
+      "subtopics": [
+        "Value added",
+        "Real GDP",
+        "GDP",
+        "GDP and GNI"
+      ],
+      "itemCount": 4
+    },
+    "ECO-08": {
+      "name": "Income and employment",
+      "domain": "ECO",
+      "subtopics": [
+        "Multiplier",
+        "Unemployment",
+        "Business cycle"
+      ],
+      "itemCount": 4
+    },
+    "ECO-09": {
+      "name": "Money and banking",
+      "domain": "ECO",
+      "subtopics": [
+        "Monetary policy",
+        "Banking",
+        "Monetary transmission",
+        "Credit"
+      ],
+      "itemCount": 4
+    },
+    "ECO-10": {
+      "name": "Inflation",
+      "domain": "ECO",
+      "subtopics": [
+        "Inflation",
+        "Cost-push",
+        "Inflation measures",
+        "Purchasing power"
+      ],
+      "itemCount": 4
+    },
+    "ECO-11": {
+      "name": "Government finance",
+      "domain": "ECO",
+      "subtopics": [
+        "Fiscal deficit",
+        "Tax incidence",
+        "Deficits",
+        "Public debt"
+      ],
+      "itemCount": 4
+    },
+    "ECO-12": {
+      "name": "International economics",
+      "domain": "ECO",
+      "subtopics": [
+        "Exchange rates",
+        "Comparative advantage",
+        "Trade",
+        "Exchange rate"
+      ],
+      "itemCount": 4
+    },
+    "ECO-13": {
+      "name": "Indian economic history",
+      "domain": "ECO",
+      "subtopics": [
+        "1991 reforms",
+        "Planning",
+        "Reforms",
+        "Green Revolution"
+      ],
+      "itemCount": 4
+    },
+    "ECO-14": {
+      "name": "Indian economy",
+      "domain": "ECO",
+      "subtopics": [
+        "Structural transformation",
+        "MSME",
+        "Informal sector",
+        "Agriculture"
+      ],
+      "itemCount": 4
+    },
+    "ECO-15": {
+      "name": "Development economics",
+      "domain": "ECO",
+      "subtopics": [
+        "Inequality",
+        "HDI",
+        "Development",
+        "Poverty"
+      ],
+      "itemCount": 4
+    },
+    "ECO-16": {
+      "name": "Employment and demographics",
+      "domain": "ECO",
+      "subtopics": [
+        "Labour force",
+        "Disguised unemployment",
+        "Employment",
+        "Demography"
+      ],
+      "itemCount": 4
+    },
+    "ECO-17": {
+      "name": "Environmental economics",
+      "domain": "ECO",
+      "subtopics": [
+        "Carbon tax",
+        "Public goods",
+        "Externalities",
+        "Climate policy"
+      ],
+      "itemCount": 4
+    },
+    "ECO-18": {
+      "name": "Behavioural economics",
+      "domain": "ECO",
+      "subtopics": [
+        "Loss aversion",
+        "Nudges",
+        "Biases",
+        "Behaviour"
+      ],
+      "itemCount": 4
+    },
+    "ECO-19": {
+      "name": "Game theory",
+      "domain": "ECO",
+      "subtopics": [
+        "Prisoner's dilemma",
+        "Nash equilibrium",
+        "Strategies",
+        "Games"
+      ],
+      "itemCount": 4
+    },
+    "ECO-20": {
+      "name": "Financial literacy",
+      "domain": "ECO",
+      "subtopics": [
+        "Real return",
+        "Diversification",
+        "Finance",
+        "Compounding"
+      ],
+      "itemCount": 4
+    },
+    "ECO-21": {
+      "name": "Economic thinkers",
+      "domain": "ECO",
+      "subtopics": [
+        "Keynes",
+        "Sen",
+        "Economic thought"
+      ],
+      "itemCount": 4
+    },
+    "ECO-22": {
+      "name": "Public policy",
+      "domain": "ECO",
+      "subtopics": [
+        "Policy evaluation",
+        "Unintended consequences",
+        "Policy",
+        "Evaluation"
+      ],
+      "itemCount": 4
+    },
+    "ECO-23": {
+      "name": "Digital economy",
+      "domain": "ECO",
+      "subtopics": [
+        "Network effects",
+        "Platform markets",
+        "Digital payments",
+        "Automation"
+      ],
+      "itemCount": 4
+    },
+    "ECO-24": {
+      "name": "Political economy",
+      "domain": "ECO",
+      "subtopics": [
+        "Institutions",
+        "Redistribution",
+        "Political economy",
+        "Governance"
+      ],
+      "itemCount": 4
+    },
+    "ECO-25": {
+      "name": "Applied economic reasoning",
+      "domain": "ECO",
+      "subtopics": [
+        "Evidence",
+        "Trade-offs",
+        "Causal inference",
+        "Policy reasoning"
+      ],
+      "itemCount": 4
+    },
+    "QNT-01": {
+      "name": "Number systems",
+      "domain": "QNT",
+      "subtopics": [
+        "HCF and LCM",
+        "Divisibility"
+      ],
+      "itemCount": 7
+    },
+    "QNT-02": {
+      "name": "Numerical computation",
+      "domain": "QNT",
+      "subtopics": [
+        "Order of operations",
+        "Exponents"
+      ],
+      "itemCount": 7
+    },
+    "QNT-03": {
+      "name": "Percentages",
+      "domain": "QNT",
+      "subtopics": [
+        "Successive changes",
+        "Percentages"
+      ],
+      "itemCount": 7
+    },
+    "QNT-04": {
+      "name": "Ratio and proportion",
+      "domain": "QNT",
+      "subtopics": [
+        "Ratio",
+        "Ratios"
+      ],
+      "itemCount": 7
+    },
+    "QNT-05": {
+      "name": "Averages",
+      "domain": "QNT",
+      "subtopics": [
+        "Weighted average",
+        "Weighted mean"
+      ],
+      "itemCount": 7
+    },
+    "QNT-06": {
+      "name": "Commercial arithmetic",
+      "domain": "QNT",
+      "subtopics": [
+        "Markup and discount",
+        "Margins"
+      ],
+      "itemCount": 7
+    },
+    "QNT-07": {
+      "name": "Financial mathematics",
+      "domain": "QNT",
+      "subtopics": [
+        "Compound interest",
+        "Compounding"
+      ],
+      "itemCount": 7
+    },
+    "QNT-08": {
+      "name": "Time and work",
+      "domain": "QNT",
+      "subtopics": [
+        "Combined work",
+        "Work rates"
+      ],
+      "itemCount": 7
+    },
+    "QNT-09": {
+      "name": "Speed and distance",
+      "domain": "QNT",
+      "subtopics": [
+        "Average speed",
+        "Speed"
+      ],
+      "itemCount": 7
+    },
+    "QNT-10": {
+      "name": "Algebra",
+      "domain": "QNT",
+      "subtopics": [
+        "Simultaneous equations",
+        "Equations"
+      ],
+      "itemCount": 7
+    },
+    "QNT-11": {
+      "name": "Functions and graphs",
+      "domain": "QNT",
+      "subtopics": [
+        "Linear functions",
+        "Slope"
+      ],
+      "itemCount": 7
+    },
+    "QNT-12": {
+      "name": "Sequences and series",
+      "domain": "QNT",
+      "subtopics": [
+        "Arithmetic progressions",
+        "Sequences"
+      ],
+      "itemCount": 7
+    },
+    "QNT-13": {
+      "name": "Geometry",
+      "domain": "QNT",
+      "subtopics": [
+        "Right triangles",
+        "Geometry"
+      ],
+      "itemCount": 7
+    },
+    "QNT-14": {
+      "name": "Mensuration",
+      "domain": "QNT",
+      "subtopics": [
+        "Volume",
+        "Mensuration"
+      ],
+      "itemCount": 7
+    },
+    "QNT-15": {
+      "name": "Sets and counting",
+      "domain": "QNT",
+      "subtopics": [
+        "Combinations",
+        "Counting"
+      ],
+      "itemCount": 7
+    },
+    "QNT-16": {
+      "name": "Probability",
+      "domain": "QNT",
+      "subtopics": [
+        "Conditional probability",
+        "Probability"
+      ],
+      "itemCount": 7
+    },
+    "QNT-17": {
+      "name": "Statistics",
+      "domain": "QNT",
+      "subtopics": [
+        "Mean",
+        "Statistics"
+      ],
+      "itemCount": 7
+    },
+    "QNT-18": {
+      "name": "Calculus foundations",
+      "domain": "QNT",
+      "subtopics": [
+        "Differentiation",
+        "Calculus"
+      ],
+      "itemCount": 7
+    },
+    "QNT-19": {
+      "name": "Mathematics for economics",
+      "domain": "QNT",
+      "subtopics": [
+        "Equilibrium equations",
+        "Economics"
+      ],
+      "itemCount": 7
+    },
+    "QNT-20": {
+      "name": "Numerical estimation",
+      "domain": "QNT",
+      "subtopics": [
+        "Estimation"
+      ],
+      "itemCount": 7
+    },
+    "DAT-01": {
+      "name": "Tables",
+      "domain": "DAT",
+      "subtopics": [
+        "Tables"
+      ],
+      "itemCount": 6
+    },
+    "DAT-02": {
+      "name": "Charts",
+      "domain": "DAT",
+      "subtopics": [
+        "Budget chart",
+        "Charts"
+      ],
+      "itemCount": 6
+    },
+    "DAT-03": {
+      "name": "Data caselets",
+      "domain": "DAT",
+      "subtopics": [
+        "Caselets"
+      ],
+      "itemCount": 6
+    },
+    "DAT-04": {
+      "name": "Economic data",
+      "domain": "DAT",
+      "subtopics": [
+        "Real income",
+        "Economic data"
+      ],
+      "itemCount": 6
+    },
+    "DAT-05": {
+      "name": "Data comparison",
+      "domain": "DAT",
+      "subtopics": [
+        "Index numbers",
+        "Growth"
+      ],
+      "itemCount": 6
+    },
+    "DAT-06": {
+      "name": "Statistical interpretation",
+      "domain": "DAT",
+      "subtopics": [
+        "Correlation",
+        "Outliers",
+        "Statistics"
+      ],
+      "itemCount": 3
+    },
+    "DAT-07": {
+      "name": "Data sufficiency",
+      "domain": "DAT",
+      "subtopics": [
+        "Data sufficiency",
+        "Sufficiency"
+      ],
+      "itemCount": 3
+    },
+    "DAT-08": {
+      "name": "Misleading statistics",
+      "domain": "DAT",
+      "subtopics": [
+        "Chart literacy",
+        "Base effects",
+        "Statistics"
+      ],
+      "itemCount": 3
+    },
+    "DAT-09": {
+      "name": "Research interpretation",
+      "domain": "DAT",
+      "subtopics": [
+        "Sampling bias",
+        "Experiment",
+        "Research"
+      ],
+      "itemCount": 3
+    },
+    "LOG-01": {
+      "name": "Series and patterns",
+      "domain": "LOG",
+      "subtopics": [
+        "Patterns",
+        "Differences"
+      ],
+      "itemCount": 3
+    },
+    "LOG-02": {
+      "name": "Analogies",
+      "domain": "LOG",
+      "subtopics": [
+        "Analogies",
+        "Conceptual analogy"
+      ],
+      "itemCount": 3
+    },
+    "LOG-03": {
+      "name": "Coding and decoding",
+      "domain": "LOG",
+      "subtopics": [
+        "Letter codes",
+        "Number codes",
+        "Codes"
+      ],
+      "itemCount": 3
+    },
+    "LOG-04": {
+      "name": "Relationships",
+      "domain": "LOG",
+      "subtopics": [
+        "Directions",
+        "Ranking"
+      ],
+      "itemCount": 3
+    },
+    "LOG-05": {
+      "name": "Arrangements",
+      "domain": "LOG",
+      "subtopics": [
+        "Arrangements",
+        "Scheduling",
+        "Ordering"
+      ],
+      "itemCount": 3
+    },
+    "LOG-06": {
+      "name": "Deductive reasoning",
+      "domain": "LOG",
+      "subtopics": [
+        "Syllogisms",
+        "Conditional logic",
+        "Logic"
+      ],
+      "itemCount": 3
+    },
+    "LOG-07": {
+      "name": "Statement analysis",
+      "domain": "LOG",
+      "subtopics": [
+        "Assumptions",
+        "Inference"
+      ],
+      "itemCount": 3
+    },
+    "LOG-08": {
+      "name": "Argument analysis",
+      "domain": "LOG",
+      "subtopics": [
+        "Main conclusion",
+        "Premise",
+        "Arguments"
+      ],
+      "itemCount": 3
+    },
+    "LOG-09": {
+      "name": "Argument evaluation",
+      "domain": "LOG",
+      "subtopics": [
+        "Weakening",
+        "Strengthening",
+        "Evidence"
+      ],
+      "itemCount": 3
+    },
+    "LOG-10": {
+      "name": "Logical fallacies",
+      "domain": "LOG",
+      "subtopics": [
+        "Fallacies",
+        "False dilemma"
+      ],
+      "itemCount": 3
+    },
+    "LOG-11": {
+      "name": "Cause and effect",
+      "domain": "LOG",
+      "subtopics": [
+        "Confounding",
+        "Reverse causality",
+        "Causality"
+      ],
+      "itemCount": 3
+    },
+    "LOG-12": {
+      "name": "Decision-making",
+      "domain": "LOG",
+      "subtopics": [
+        "Prioritization",
+        "Opportunity cost",
+        "Decisions"
+      ],
+      "itemCount": 3
+    },
+    "LOG-13": {
+      "name": "Spatial reasoning",
+      "domain": "LOG",
+      "subtopics": [
+        "Spatial reasoning",
+        "Reflections"
+      ],
+      "itemCount": 3
+    },
+    "LOG-14": {
+      "name": "Constraint-based problems",
+      "domain": "LOG",
+      "subtopics": [
+        "Constraints",
+        "Optimization"
+      ],
+      "itemCount": 3
+    },
+    "LOG-15": {
+      "name": "Scientific reasoning",
+      "domain": "LOG",
+      "subtopics": [
+        "Hypotheses",
+        "Evidence",
+        "Science"
+      ],
+      "itemCount": 3
+    },
+    "LOG-16": {
+      "name": "Ethical reasoning",
+      "domain": "LOG",
+      "subtopics": [
+        "Ethical reasoning",
+        "Trade-offs",
+        "Ethics"
+      ],
+      "itemCount": 3
+    },
+    "ENG-01": {
+      "name": "Vocabulary",
+      "domain": "ENG",
+      "subtopics": [
+        "Vocabulary",
+        "Context",
+        "Antonyms"
+      ],
+      "itemCount": 4
+    },
+    "ENG-02": {
+      "name": "Grammar",
+      "domain": "ENG",
+      "subtopics": [
+        "Agreement",
+        "Tenses",
+        "Articles",
+        "Grammar"
+      ],
+      "itemCount": 4
+    },
+    "ENG-03": {
+      "name": "Sentence correction",
+      "domain": "ENG",
+      "subtopics": [
+        "Modifiers",
+        "Parallelism"
+      ],
+      "itemCount": 3
+    },
+    "ENG-04": {
+      "name": "Sentence completion",
+      "domain": "ENG",
+      "subtopics": [
+        "Connectors",
+        "Word choice"
+      ],
+      "itemCount": 3
+    },
+    "ENG-05": {
+      "name": "Verbal reasoning",
+      "domain": "ENG",
+      "subtopics": [
+        "Analogies",
+        "Verbal reasoning"
+      ],
+      "itemCount": 3
+    },
+    "ENG-06": {
+      "name": "Paragraph organization",
+      "domain": "ENG",
+      "subtopics": [
+        "Ordering",
+        "Coherence"
+      ],
+      "itemCount": 3
+    },
+    "ENG-07": {
+      "name": "Reading comprehension",
+      "domain": "ENG",
+      "subtopics": [
+        "Comprehension",
+        "Inference"
+      ],
+      "itemCount": 3
+    },
+    "ENG-08": {
+      "name": "Advanced comprehension",
+      "domain": "ENG",
+      "subtopics": [
+        "Tone",
+        "Bias"
+      ],
+      "itemCount": 3
+    },
+    "ENG-09": {
+      "name": "Summary and synthesis",
+      "domain": "ENG",
+      "subtopics": [
+        "Summary",
+        "Synthesis"
+      ],
+      "itemCount": 3
+    },
+    "ENG-10": {
+      "name": "Economic vocabulary",
+      "domain": "ENG",
+      "subtopics": [
+        "Economic vocabulary",
+        "Vocabulary"
+      ],
+      "itemCount": 3
+    },
+    "ENG-11": {
+      "name": "Academic communication",
+      "domain": "ENG",
+      "subtopics": [
+        "Clarity",
+        "Paraphrasing",
+        "Communication"
+      ],
+      "itemCount": 3
+    },
+    "GK-01": {
+      "name": "Indian polity",
+      "domain": "GK",
+      "subtopics": [
+        "Constitution",
+        "Parliament",
+        "Federalism",
+        "Polity"
+      ],
+      "itemCount": 4
+    },
+    "GK-02": {
+      "name": "Governance",
+      "domain": "GK",
+      "subtopics": [
+        "Governance",
+        "Accountability"
+      ],
+      "itemCount": 3
+    },
+    "GK-03": {
+      "name": "Indian geography",
+      "domain": "GK",
+      "subtopics": [
+        "Geography",
+        "Resources"
+      ],
+      "itemCount": 3
+    },
+    "GK-04": {
+      "name": "Indian history",
+      "domain": "GK",
+      "subtopics": [
+        "History",
+        "Economic history"
+      ],
+      "itemCount": 3
+    },
+    "GK-05": {
+      "name": "World history",
+      "domain": "GK",
+      "subtopics": [
+        "World history",
+        "Cold War"
+      ],
+      "itemCount": 3
+    },
+    "GK-06": {
+      "name": "International institutions",
+      "domain": "GK",
+      "subtopics": [
+        "Institutions"
+      ],
+      "itemCount": 4
+    },
+    "GK-07": {
+      "name": "International groupings",
+      "domain": "GK",
+      "subtopics": [
+        "Groupings"
+      ],
+      "itemCount": 3
+    },
+    "GK-08": {
+      "name": "Indian economic institutions",
+      "domain": "GK",
+      "subtopics": [
+        "Institutions"
+      ],
+      "itemCount": 4
+    },
+    "GK-09": {
+      "name": "Science and technology",
+      "domain": "GK",
+      "subtopics": [
+        "Technology",
+        "Science"
+      ],
+      "itemCount": 3
+    },
+    "GK-10": {
+      "name": "Environment",
+      "domain": "GK",
+      "subtopics": [
+        "Climate",
+        "Environment"
+      ],
+      "itemCount": 3
+    },
+    "GK-11": {
+      "name": "Books and personalities",
+      "domain": "GK",
+      "subtopics": [
+        "Books",
+        "Economic thought"
+      ],
+      "itemCount": 3
+    },
+    "GK-12": {
+      "name": "Business awareness",
+      "domain": "GK",
+      "subtopics": [
+        "Business"
+      ],
+      "itemCount": 3
+    },
+    "GK-13": {
+      "name": "Awards and culture",
+      "domain": "GK",
+      "subtopics": [
+        "Awards",
+        "Culture"
+      ],
+      "itemCount": 3
+    },
+    "GK-14": {
+      "name": "Sports",
+      "domain": "GK",
+      "subtopics": [
+        "Sports"
+      ],
+      "itemCount": 3
+    },
+    "CA-01": {
+      "name": "Indian macroeconomy",
+      "domain": "CA",
+      "subtopics": [
+        "CPI inflation",
+        "Food inflation",
+        "Rural and urban inflation",
+        "Inflation measurement",
+        "GDP growth",
+        "Nominal GDP",
+        "GDP composition",
+        "GDP interpretation",
+        "CPI release",
+        "GDP release",
+        "Inflation",
+        "GDP"
+      ],
+      "itemCount": 12
+    },
+    "CA-02": {
+      "name": "Union Budget",
+      "domain": "CA",
+      "subtopics": [
+        "Fiscal deficit",
+        "Debt ratio",
+        "Budget interpretation",
+        "Budget targets",
+        "Fiscal policy"
+      ],
+      "itemCount": 5
+    },
+    "CA-03": {
+      "name": "Economic Survey",
+      "domain": "CA",
+      "subtopics": [
+        "Economic Survey",
+        "Services exports"
+      ],
+      "itemCount": 3
+    },
+    "CA-04": {
+      "name": "Monetary policy",
+      "domain": "CA",
+      "subtopics": [
+        "Repo rate",
+        "Policy stance",
+        "Basis points",
+        "Policy corridor",
+        "August MPC",
+        "October MPC",
+        "Monetary policy"
+      ],
+      "itemCount": 7
+    },
+    "CA-05": {
+      "name": "Government policies",
+      "domain": "CA",
+      "subtopics": [
+        "Statistics governance",
+        "Statistical policy"
+      ],
+      "itemCount": 2
+    },
+    "CA-06": {
+      "name": "Global economy",
+      "domain": "CA",
+      "subtopics": [
+        "Global growth",
+        "Global inflation",
+        "IMF outlook",
+        "Forecasts"
+      ],
+      "itemCount": 4
+    },
+    "CA-07": {
+      "name": "International trade",
+      "domain": "CA",
+      "subtopics": [
+        "India–UK trade",
+        "India–EU trade",
+        "India–Oman trade",
+        "Trade agreement stages",
+        "Trade policy"
+      ],
+      "itemCount": 6
+    },
+    "CA-08": {
+      "name": "Geopolitics",
+      "domain": "CA",
+      "subtopics": [
+        "Geopolitical risk",
+        "Oil shocks"
+      ],
+      "itemCount": 2
+    },
+    "CA-09": {
+      "name": "Financial markets",
+      "domain": "CA",
+      "subtopics": [
+        "Digital payments",
+        "Bank asset quality",
+        "Payment systems"
+      ],
+      "itemCount": 3
+    },
+    "CA-10": {
+      "name": "Business and industry",
+      "domain": "CA",
+      "subtopics": [
+        "Industrial policy",
+        "Manufacturing"
+      ],
+      "itemCount": 2
+    },
+    "CA-11": {
+      "name": "AI and technology",
+      "domain": "CA",
+      "subtopics": [
+        "Technology outlook",
+        "AI and productivity"
+      ],
+      "itemCount": 2
+    },
+    "CA-12": {
+      "name": "Climate and sustainability",
+      "domain": "CA",
+      "subtopics": [
+        "Wind energy",
+        "Energy interpretation",
+        "Energy"
+      ],
+      "itemCount": 3
+    },
+    "CA-13": {
+      "name": "Social development",
+      "domain": "CA",
+      "subtopics": [
+        "Inclusive entrepreneurship",
+        "Financial inclusion",
+        "Inclusion"
+      ],
+      "itemCount": 3
+    },
+    "CA-14": {
+      "name": "Reports and indices",
+      "domain": "CA",
+      "subtopics": [
+        "Reports",
+        "Forecast literacy"
+      ],
+      "itemCount": 2
+    },
+    "CA-15": {
+      "name": "General current affairs",
+      "domain": "CA",
+      "subtopics": [
+        "Science and space",
+        "Space technology"
+      ],
+      "itemCount": 2
+    },
+    "PI-01": {
+      "name": "Self-introduction",
+      "domain": "PI",
+      "subtopics": [
+        "Introduction",
+        "Interests"
+      ],
+      "itemCount": 2
+    },
+    "PI-02": {
+      "name": "Academic motivation",
+      "domain": "PI",
+      "subtopics": [
+        "Motivation",
+        "Liberal education"
+      ],
+      "itemCount": 2
+    },
+    "PI-03": {
+      "name": "University-specific motivation",
+      "domain": "PI",
+      "subtopics": [
+        "University fit",
+        "Learning fit",
+        "University-specific fit"
+      ],
+      "itemCount": 8
+    },
+    "PI-04": {
+      "name": "Career aspirations",
+      "domain": "PI",
+      "subtopics": [
+        "Goals",
+        "Career"
+      ],
+      "itemCount": 2
+    },
+    "PI-05": {
+      "name": "Academic record",
+      "domain": "PI",
+      "subtopics": [
+        "Subject choices",
+        "Academic improvement"
+      ],
+      "itemCount": 2
+    },
+    "PI-06": {
+      "name": "SOP defence",
+      "domain": "PI",
+      "subtopics": [
+        "Application defence",
+        "Personal essay"
+      ],
+      "itemCount": 2
+    },
+    "PI-07": {
+      "name": "Extracurricular activities",
+      "domain": "PI",
+      "subtopics": [
+        "Leadership",
+        "Contribution"
+      ],
+      "itemCount": 2
+    },
+    "PI-08": {
+      "name": "Behavioural questions",
+      "domain": "PI",
+      "subtopics": [
+        "Teamwork",
+        "Failure"
+      ],
+      "itemCount": 2
+    },
+    "PI-09": {
+      "name": "Intellectual curiosity",
+      "domain": "PI",
+      "subtopics": [
+        "Reading",
+        "Curiosity"
+      ],
+      "itemCount": 2
+    },
+    "PI-10": {
+      "name": "Academic questions",
+      "domain": "PI",
+      "subtopics": [
+        "Economics",
+        "Monetary policy",
+        "Mathematical economics"
+      ],
+      "itemCount": 4
+    },
+    "PI-11": {
+      "name": "Research orientation",
+      "domain": "PI",
+      "subtopics": [
+        "Research",
+        "Methods"
+      ],
+      "itemCount": 2
+    },
+    "PI-12": {
+      "name": "Opinion-based questions",
+      "domain": "PI",
+      "subtopics": [
+        "Public policy",
+        "Development"
+      ],
+      "itemCount": 2
+    },
+    "PI-13": {
+      "name": "Challenging questions",
+      "domain": "PI",
+      "subtopics": [
+        "Disagreement",
+        "Uncertainty"
+      ],
+      "itemCount": 2
+    },
+    "PI-14": {
+      "name": "Interdisciplinary thinking",
+      "domain": "PI",
+      "subtopics": [
+        "Interdisciplinary"
+      ],
+      "itemCount": 2
+    },
+    "PI-15": {
+      "name": "Campus readiness",
+      "domain": "PI",
+      "subtopics": [
+        "Adaptability",
+        "Contribution"
+      ],
+      "itemCount": 2
+    },
+    "PI-16": {
+      "name": "Questions for interviewers",
+      "domain": "PI",
+      "subtopics": [
+        "Questions"
+      ],
+      "itemCount": 2
+    },
+    "WRT-01": {
+      "name": "Argumentative essays",
+      "domain": "WRT",
+      "subtopics": [
+        "Argument"
+      ],
+      "itemCount": 2
+    },
+    "WRT-02": {
+      "name": "Analytical essays",
+      "domain": "WRT",
+      "subtopics": [
+        "Analysis"
+      ],
+      "itemCount": 2
+    },
+    "WRT-03": {
+      "name": "Economic policy essays",
+      "domain": "WRT",
+      "subtopics": [
+        "Policy"
+      ],
+      "itemCount": 2
+    },
+    "WRT-04": {
+      "name": "Social and ethical issues",
+      "domain": "WRT",
+      "subtopics": [
+        "Ethics",
+        "Society"
+      ],
+      "itemCount": 2
+    },
+    "WRT-05": {
+      "name": "Technology and society",
+      "domain": "WRT",
+      "subtopics": [
+        "Technology"
+      ],
+      "itemCount": 2
+    },
+    "WRT-06": {
+      "name": "Abstract topics",
+      "domain": "WRT",
+      "subtopics": [
+        "Abstract"
+      ],
+      "itemCount": 2
+    },
+    "WRT-07": {
+      "name": "Passage-based writing",
+      "domain": "WRT",
+      "subtopics": [
+        "Source-based"
+      ],
+      "itemCount": 2
+    },
+    "WRT-08": {
+      "name": "Personal reflective writing",
+      "domain": "WRT",
+      "subtopics": [
+        "Reflection"
+      ],
+      "itemCount": 2
+    },
+    "WRT-09": {
+      "name": "Micro-presentations",
+      "domain": "WRT",
+      "subtopics": [
+        "Extempore"
+      ],
+      "itemCount": 10
+    },
+    "WRT-10": {
+      "name": "Writing mechanics",
+      "domain": "WRT",
+      "subtopics": [
+        "Writing mechanics"
+      ],
+      "itemCount": 2
+    },
+    "CAS-01": {
+      "name": "Resource allocation",
+      "domain": "CAS",
+      "subtopics": [
+        "Municipal budget"
+      ],
+      "itemCount": 1
+    },
+    "CAS-02": {
+      "name": "Public policy",
+      "domain": "CAS",
+      "subtopics": [
+        "Youth employment"
+      ],
+      "itemCount": 1
+    },
+    "CAS-03": {
+      "name": "Economic decision-making",
+      "domain": "CAS",
+      "subtopics": [
+        "Food inflation"
+      ],
+      "itemCount": 1
+    },
+    "CAS-04": {
+      "name": "Business problems",
+      "domain": "CAS",
+      "subtopics": [
+        "Retail competition"
+      ],
+      "itemCount": 1
+    },
+    "CAS-05": {
+      "name": "Environmental challenges",
+      "domain": "CAS",
+      "subtopics": [
+        "Industrial development"
+      ],
+      "itemCount": 1
+    },
+    "CAS-06": {
+      "name": "Ethical dilemmas",
+      "domain": "CAS",
+      "subtopics": [
+        "Automation"
+      ],
+      "itemCount": 1
+    },
+    "CAS-07": {
+      "name": "Stakeholder analysis",
+      "domain": "CAS",
+      "subtopics": [
+        "Transport pricing"
+      ],
+      "itemCount": 1
+    },
+    "CAS-08": {
+      "name": "Data-driven decisions",
+      "domain": "CAS",
+      "subtopics": [
+        "Survey interpretation"
+      ],
+      "itemCount": 1
+    },
+    "CAS-09": {
+      "name": "Collaborative problem-solving",
+      "domain": "CAS",
+      "subtopics": [
+        "Collaborative allocation"
+      ],
+      "itemCount": 1
+    },
+    "CAS-10": {
+      "name": "Decision defence",
+      "domain": "CAS",
+      "subtopics": [
+        "Decision defence"
+      ],
+      "itemCount": 1
+    }
+  },
+  "universities": {
+    "ashoka": {
+      "name": "Ashoka University",
+      "source": "https://www.ashoka.edu.in/undergraduate-programme-holistic-admissions-and-process/",
+      "priorityDomains": [
+        "LOG",
+        "QNT",
+        "DAT",
+        "ECO",
+        "PI",
+        "WRT",
+        "CA"
+      ],
+      "entranceDomains": [
+        "LOG",
+        "QNT",
+        "DAT"
+      ],
+      "interviewDomains": [
+        "PI",
+        "ECO",
+        "CA",
+        "WRT"
+      ],
+      "mockStatus": "not-calibrated",
+      "notes": "Official AAA assesses critical thinking, numerical/logical problem solving; OSE and interview separate. Practice coverage is not an official question bank."
+    },
+    "krea": {
+      "name": "Krea University",
+      "source": "https://krea.edu.in/sias/admissions/ba-bsc/honours/admissions-process/",
+      "priorityDomains": [
+        "LOG",
+        "QNT",
+        "DAT",
+        "ENG",
+        "CAS",
+        "PI",
+        "ECO"
+      ],
+      "entranceDomains": [
+        "LOG",
+        "QNT",
+        "DAT",
+        "ENG",
+        "WRT"
+      ],
+      "interviewDomains": [
+        "CAS",
+        "PI",
+        "ECO",
+        "CA"
+      ],
+      "mockStatus": "not-calibrated"
+    },
+    "flame": {
+      "name": "FLAME University",
+      "source": "https://www.flame.edu.in/admissions/ug/admission-procedure",
+      "priorityDomains": [
+        "ENG",
+        "GK",
+        "LOG",
+        "QNT",
+        "CA",
+        "WRT",
+        "PI"
+      ],
+      "entranceDomains": [
+        "ENG",
+        "GK",
+        "LOG",
+        "QNT",
+        "CA"
+      ],
+      "interviewDomains": [
+        "PI",
+        "WRT",
+        "ECO",
+        "CA"
+      ],
+      "mockStatus": "not-calibrated"
+    },
+    "christ": {
+      "name": "Christ University",
+      "source": "https://christuniversity.in/",
+      "priorityDomains": [
+        "ECO",
+        "QNT",
+        "DAT",
+        "ENG",
+        "LOG",
+        "GK",
+        "CA",
+        "PI",
+        "WRT"
+      ],
+      "entranceDomains": [
+        "ECO",
+        "QNT",
+        "DAT",
+        "ENG",
+        "LOG",
+        "GK",
+        "CA"
+      ],
+      "interviewDomains": [
+        "PI",
+        "ECO",
+        "CA",
+        "WRT"
+      ],
+      "mockStatus": "not-calibrated"
+    },
+    "jgu": {
+      "name": "O.P. Jindal Global University",
+      "source": "https://jgu.edu.in/",
+      "priorityDomains": [
+        "QNT",
+        "LOG",
+        "ENG",
+        "ECO",
+        "PI",
+        "CA"
+      ],
+      "entranceDomains": [
+        "QNT",
+        "LOG",
+        "ENG"
+      ],
+      "interviewDomains": [
+        "PI",
+        "ECO",
+        "CA"
+      ],
+      "mockStatus": "not-calibrated"
+    },
+    "sse": {
+      "name": "Symbiosis School of Economics",
+      "source": "https://www.sse.ac.in/",
+      "priorityDomains": [
+        "QNT",
+        "LOG",
+        "ENG",
+        "GK",
+        "CA",
+        "ECO",
+        "PI"
+      ],
+      "entranceDomains": [
+        "QNT",
+        "LOG",
+        "ENG",
+        "GK",
+        "CA"
+      ],
+      "interviewDomains": [
+        "PI",
+        "ECO",
+        "CA"
+      ],
+      "mockStatus": "not-calibrated"
+    },
+    "nmims": {
+      "name": "NMIMS",
+      "source": "https://www.nmims.edu/npat/",
+      "priorityDomains": [
+        "QNT",
+        "LOG",
+        "ENG",
+        "DAT"
+      ],
+      "entranceDomains": [
+        "QNT",
+        "LOG",
+        "ENG",
+        "DAT"
+      ],
+      "interviewDomains": [],
+      "mockStatus": "not-calibrated",
+      "notes": "Check exact programme eligibility and current selection route, including Applied Mathematics."
+    }
+  },
+  "difficultyLevels": [
+    "foundation",
+    "intermediate",
+    "advanced",
+    "challenge"
+  ],
+  "notes": "Top-level topics match approved taxonomy; subtopics list those populated in this starter, not exhaustive syllabus. University tags are preparation relevance, not official section weights."
+}

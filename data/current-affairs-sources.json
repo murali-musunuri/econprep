@@ -1,0 +1,92 @@
+{
+  "verifiedOn": "2026-12-01",
+  "sources": {
+    "rbi-oct26": {
+      "title": "RBI Monetary Policy Statement, October 2026",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+      "publicationDate": "2026-10-07",
+      "publisher": "RBI"
+    },
+    "cpi-oct26": {
+      "title": "Consumer Price Index for October 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335416&lang=1&reg=3",
+      "publicationDate": "2026-11-12",
+      "publisher": "MoSPI / PIB"
+    },
+    "gdp-q2-26": {
+      "title": "Quarterly GDP estimates Q2 FY2026–27",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3",
+      "publicationDate": "2026-11-30",
+      "publisher": "MoSPI / PIB"
+    },
+    "weo-oct26": {
+      "title": "World Economic Outlook, October 2026",
+      "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+      "publicationDate": "2026-10-13",
+      "publisher": "IMF"
+    },
+    "budget26": {
+      "title": "Union Budget 2026–27 fiscal and debt estimates",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221395&lang=1&reg=6",
+      "publicationDate": "2026-02-01",
+      "publisher": "Ministry of Finance / PIB"
+    },
+    "trade26": {
+      "title": "India’s recent free trade agreements",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287009&lang=2&reg=48",
+      "publicationDate": null,
+      "publisher": "Government of India / PIB",
+      "dateNote": "Published in 2026; exact publication date not used. Event dates are stated in the release."
+    },
+    "rbi-aug26": {
+      "title": "RBI Monetary Policy Statement, August 2026",
+      "url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=63287",
+      "publicationDate": "2026-08-05",
+      "publisher": "RBI"
+    },
+    "survey26": {
+      "title": "Highlights: Economic Survey 2025–26",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219907&lang=1&reg=3",
+      "publicationDate": "2026-01-29",
+      "publisher": "Ministry of Finance / PIB"
+    },
+    "wind26": {
+      "title": "India’s Wind Energy Transition",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337735&lang=1&reg=3",
+      "publicationDate": "2026-11-18",
+      "publisher": "PIB"
+    },
+    "isro26": {
+      "title": "ISRO launch missions",
+      "url": "https://www.isro.gov.in/LaunchMissions.html",
+      "publicationDate": null,
+      "publisher": "ISRO",
+      "dateNote": "Continuously updated mission register; launch date supplied in eventDate."
+    },
+    "standup26": {
+      "title": "Continuation of Stand-Up India Scheme",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&lang=1&reg=3",
+      "publicationDate": "2026-11-11",
+      "publisher": "Cabinet / PIB"
+    },
+    "cie26": {
+      "title": "Construction and Infrastructure Equipment manufacturing scheme",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341171&lang=1&reg=1",
+      "publicationDate": "2026-11-25",
+      "publisher": "Cabinet / PIB"
+    },
+    "vistar26": {
+      "title": "VISTAR statistical transformation scheme",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?Lang=1&PRID=2332480&Reg=3",
+      "publicationDate": "2026-11-04",
+      "publisher": "Cabinet / PIB"
+    },
+    "upi26": {
+      "title": "RBI Bulletin: technology and banking",
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24445",
+      "publicationDate": null,
+      "publisher": "RBI",
+      "dateNote": "Bulletin in 2026; August reference period supplied in eventDate."
+    }
+  }
+}

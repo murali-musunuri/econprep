@@ -1,0 +1,2758 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "updatedOn": "2026-12-01",
+  "domain": "ECO",
+  "items": [
+    {
+      "id": "ECO-01-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-01",
+      "subtopic": "Opportunity cost",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A student can work for ₹600 or attend a free seminar during the same afternoon. What is the opportunity cost of attending?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,200"
+        },
+        {
+          "id": "B",
+          "text": "The cost of the seminar venue"
+        },
+        {
+          "id": "C",
+          "text": "₹600 in forgone earnings"
+        },
+        {
+          "id": "D",
+          "text": "Zero because the seminar is free"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Opportunity cost is the value of the best alternative forgone; here it is the earnings."
+    },
+    {
+      "id": "ECO-01-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-01",
+      "subtopic": "PPC",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A point strictly inside a production possibility frontier indicates what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A rise in available technology"
+        },
+        {
+          "id": "B",
+          "text": "Maximum output of both goods"
+        },
+        {
+          "id": "C",
+          "text": "Resources are not being used fully or efficiently"
+        },
+        {
+          "id": "D",
+          "text": "Production is impossible"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "A feasible interior point indicates slack or inefficient allocation given the frontier."
+    },
+    {
+      "id": "ECO-02-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-02",
+      "subtopic": "Marginal utility",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A person enjoys the first glass of water more than the fourth. Which concept fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increasing returns to scale"
+        },
+        {
+          "id": "B",
+          "text": "Price elasticity of supply"
+        },
+        {
+          "id": "C",
+          "text": "Consumer surplus must be zero"
+        },
+        {
+          "id": "D",
+          "text": "Diminishing marginal utility"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Marginal utility is additional satisfaction from an extra unit, which can decline as consumption rises."
+    },
+    {
+      "id": "ECO-02-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-02",
+      "subtopic": "Budget constraint",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Income doubles while both prices double. What happens to the consumer's budget set?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It halves"
+        },
+        {
+          "id": "B",
+          "text": "It is unchanged"
+        },
+        {
+          "id": "C",
+          "text": "Its slope doubles"
+        },
+        {
+          "id": "D",
+          "text": "It doubles"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Dividing income and prices by two gives the original constraint; purchasing power is unchanged."
+    },
+    {
+      "id": "ECO-03-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-03",
+      "subtopic": "Elasticity",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Price rises by 10% and quantity demanded falls by 20%, measured from initial values. What is absolute price elasticity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Absolute elasticity is 20/10 = 2, so demand is elastic by this measure."
+    },
+    {
+      "id": "ECO-03-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-03",
+      "subtopic": "Demand shifts",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Tea and coffee are substitutes. If tea becomes more expensive, other things equal, what happens to coffee demand?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It necessarily becomes perfectly inelastic"
+        },
+        {
+          "id": "B",
+          "text": "It shifts left"
+        },
+        {
+          "id": "C",
+          "text": "It shifts right"
+        },
+        {
+          "id": "D",
+          "text": "It moves down the existing curve"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Some buyers switch to coffee, increasing demand at each given coffee price."
+    },
+    {
+      "id": "ECO-04-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-04",
+      "subtopic": "Marginal cost",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Total cost rises from ₹500 for 10 units to ₹560 for 11 units. What is marginal cost of the eleventh unit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹60"
+        },
+        {
+          "id": "B",
+          "text": "₹110"
+        },
+        {
+          "id": "C",
+          "text": "₹50"
+        },
+        {
+          "id": "D",
+          "text": "₹560"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Marginal cost is the change in total cost divided by the change in output."
+    },
+    {
+      "id": "ECO-04-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-04",
+      "subtopic": "Fixed cost",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A firm's monthly rent does not change when short-run output changes. Rent is classified as what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Opportunity revenue"
+        },
+        {
+          "id": "B",
+          "text": "Marginal revenue"
+        },
+        {
+          "id": "C",
+          "text": "Variable cost"
+        },
+        {
+          "id": "D",
+          "text": "Fixed cost"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Fixed costs do not vary with output over the relevant short-run range."
+    },
+    {
+      "id": "ECO-05-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-05",
+      "subtopic": "Market power",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which market structure features one seller with no close substitutes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Monopolistic competition"
+        },
+        {
+          "id": "B",
+          "text": "Perfect competition"
+        },
+        {
+          "id": "C",
+          "text": "Monopoly"
+        },
+        {
+          "id": "D",
+          "text": "Oligopoly"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "A monopoly is a market with a single seller, typically protected by barriers to entry."
+    },
+    {
+      "id": "ECO-05-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-05",
+      "subtopic": "Competition",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Under perfect competition, a small individual firm generally treats market price as what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Independent of market demand and supply"
+        },
+        {
+          "id": "B",
+          "text": "Entirely controlled by the firm"
+        },
+        {
+          "id": "C",
+          "text": "Given"
+        },
+        {
+          "id": "D",
+          "text": "Equal to fixed cost"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "A price-taking firm is too small to influence the prevailing market price."
+    },
+    {
+      "id": "ECO-06-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-06",
+      "subtopic": "Externalities",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A factory's emissions impose health costs on neighbours that it does not pay. Which problem is illustrated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Economies of scale"
+        },
+        {
+          "id": "B",
+          "text": "Perfect information"
+        },
+        {
+          "id": "C",
+          "text": "Positive externality"
+        },
+        {
+          "id": "D",
+          "text": "Negative externality"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The social cost exceeds the private cost because uncompensated harm falls on others."
+    },
+    {
+      "id": "ECO-06-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-06",
+      "subtopic": "Price control",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A binding price ceiling below equilibrium generally creates what, all else equal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Excess demand"
+        },
+        {
+          "id": "B",
+          "text": "No change in quantity demanded"
+        },
+        {
+          "id": "C",
+          "text": "A higher legal price"
+        },
+        {
+          "id": "D",
+          "text": "Excess supply"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Quantity demanded exceeds quantity supplied at the artificially low legal price."
+    },
+    {
+      "id": "ECO-07-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-07",
+      "subtopic": "Value added",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A farmer sells wheat for ₹100, a mill sells flour for ₹160, and a baker sells bread for ₹250. Total value added, ignoring other inputs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹150"
+        },
+        {
+          "id": "B",
+          "text": "₹510"
+        },
+        {
+          "id": "C",
+          "text": "₹90"
+        },
+        {
+          "id": "D",
+          "text": "₹250"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Value added is 100 + 60 + 90 = 250, avoiding double counting intermediate goods."
+    },
+    {
+      "id": "ECO-07-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-07",
+      "subtopic": "Real GDP",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Nominal GDP rises solely because all prices rise while output is unchanged. Real GDP does what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remains unchanged"
+        },
+        {
+          "id": "B",
+          "text": "Rises equally"
+        },
+        {
+          "id": "C",
+          "text": "Must fall"
+        },
+        {
+          "id": "D",
+          "text": "Falls to zero"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Real GDP measures production using constant prices, removing price changes."
+    },
+    {
+      "id": "ECO-08-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-08",
+      "subtopic": "Multiplier",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "In a simple closed economy without government, MPC is 0.75. What is the expenditure multiplier?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "1.33"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "0.75"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Multiplier = 1/(1−MPC) = 4 under the stated simplified assumptions."
+    },
+    {
+      "id": "ECO-08-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-08",
+      "subtopic": "Unemployment",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A worker temporarily between two jobs is most directly an example of what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frictional unemployment"
+        },
+        {
+          "id": "B",
+          "text": "Disguised unemployment"
+        },
+        {
+          "id": "C",
+          "text": "Seasonal unemployment"
+        },
+        {
+          "id": "D",
+          "text": "Cyclical unemployment"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Frictional unemployment arises during job search and transitions."
+    },
+    {
+      "id": "ECO-09-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-09",
+      "subtopic": "Monetary policy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "If the central bank raises its policy rate, which effect is generally intended?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Make all loans free"
+        },
+        {
+          "id": "B",
+          "text": "Increase money demand without limit"
+        },
+        {
+          "id": "C",
+          "text": "Reduce interest-sensitive spending"
+        },
+        {
+          "id": "D",
+          "text": "Eliminate taxation"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Higher borrowing costs can restrain spending and inflation, although transmission takes time."
+    },
+    {
+      "id": "ECO-09-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-09",
+      "subtopic": "Banking",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A bank accepting deposits and granting loans performs what primary function?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trade negotiation"
+        },
+        {
+          "id": "B",
+          "text": "Financial intermediation"
+        },
+        {
+          "id": "C",
+          "text": "Fiscal appropriation"
+        },
+        {
+          "id": "D",
+          "text": "Price index calculation"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Banks connect savers and borrowers while managing liquidity and credit risk."
+    },
+    {
+      "id": "ECO-10-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-10",
+      "subtopic": "Inflation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Inflation falls from 8% to 5% while remaining positive. What is this called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hyperinflation"
+        },
+        {
+          "id": "B",
+          "text": "Disinflation"
+        },
+        {
+          "id": "C",
+          "text": "Depreciation"
+        },
+        {
+          "id": "D",
+          "text": "Deflation"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Prices still rise, but at a slower rate; deflation would involve a falling general price level."
+    },
+    {
+      "id": "ECO-10-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-10",
+      "subtopic": "Cost-push",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "An unexpected oil supply disruption raises transport and production costs. Which inflation mechanism is most direct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Currency appreciation"
+        },
+        {
+          "id": "B",
+          "text": "Demand-pull inflation only"
+        },
+        {
+          "id": "C",
+          "text": "Deflation"
+        },
+        {
+          "id": "D",
+          "text": "Cost-push inflation"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Higher input costs can shift short-run aggregate supply left and raise prices."
+    },
+    {
+      "id": "ECO-11-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-11",
+      "subtopic": "Fiscal deficit",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Government expenditure is ₹900 and non-borrowing receipts are ₹700. Fiscal deficit is what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹700"
+        },
+        {
+          "id": "B",
+          "text": "₹200"
+        },
+        {
+          "id": "C",
+          "text": "₹900"
+        },
+        {
+          "id": "D",
+          "text": "₹1,600"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Fiscal deficit = total expenditure minus receipts excluding borrowings."
+    },
+    {
+      "id": "ECO-11-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-11",
+      "subtopic": "Tax incidence",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Demand is perfectly inelastic and supply is upward sloping. Who bears a small per-unit tax in the standard competitive model?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consumers"
+        },
+        {
+          "id": "B",
+          "text": "Producers only"
+        },
+        {
+          "id": "C",
+          "text": "Neither side"
+        },
+        {
+          "id": "D",
+          "text": "Government"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "With vertical demand, buyers cannot reduce quantity and the price they pay rises by the tax."
+    },
+    {
+      "id": "ECO-12-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-12",
+      "subtopic": "Exchange rates",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "The rupee moves from ₹80 to ₹84 per US dollar. What happened to the rupee against the dollar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It was unchanged"
+        },
+        {
+          "id": "B",
+          "text": "It became a fixed-rate currency"
+        },
+        {
+          "id": "C",
+          "text": "It appreciated"
+        },
+        {
+          "id": "D",
+          "text": "It depreciated"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "More rupees are needed to buy one dollar, so the rupee lost external value."
+    },
+    {
+      "id": "ECO-12-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-12",
+      "subtopic": "Comparative advantage",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Country A can produce 10 wheat or 5 cloth; B can produce 6 wheat or 6 cloth with equal resources. Who has comparative advantage in wheat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "Neither can trade"
+        },
+        {
+          "id": "D",
+          "text": "Both equally"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "A gives up 0.5 cloth per wheat; B gives up 1 cloth. A has lower opportunity cost."
+    },
+    {
+      "id": "ECO-13-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-13",
+      "subtopic": "1991 reforms",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which was a major immediate trigger for India's 1991 economic reforms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Balance-of-payments crisis"
+        },
+        {
+          "id": "B",
+          "text": "Abolition of the RBI"
+        },
+        {
+          "id": "C",
+          "text": "Introduction of GST"
+        },
+        {
+          "id": "D",
+          "text": "A permanent trade surplus"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Foreign exchange shortages and external payment pressures prompted stabilization and structural reforms."
+    },
+    {
+      "id": "ECO-13-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-13",
+      "subtopic": "Planning",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Import substitution primarily seeks to do what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Replace exports with foreign aid"
+        },
+        {
+          "id": "B",
+          "text": "Replace selected imports with domestic production"
+        },
+        {
+          "id": "C",
+          "text": "Make imports duty-free in every sector"
+        },
+        {
+          "id": "D",
+          "text": "Eliminate all domestic manufacturing"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The strategy encourages local production of goods previously imported."
+    },
+    {
+      "id": "ECO-14-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-14",
+      "subtopic": "Structural transformation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Workers move from low-productivity farming to higher-productivity manufacturing. What may occur if other factors are favourable?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unemployment must disappear"
+        },
+        {
+          "id": "B",
+          "text": "Higher aggregate labour productivity"
+        },
+        {
+          "id": "C",
+          "text": "All prices become fixed"
+        },
+        {
+          "id": "D",
+          "text": "GDP must decline"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Reallocating labour toward more productive activities can raise aggregate output per worker."
+    },
+    {
+      "id": "ECO-14-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-14",
+      "subtopic": "MSME",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why might small firms face higher borrowing constraints than large firms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Their loans are legally interest-free"
+        },
+        {
+          "id": "B",
+          "text": "Their revenue is guaranteed"
+        },
+        {
+          "id": "C",
+          "text": "They never need working capital"
+        },
+        {
+          "id": "D",
+          "text": "Limited collateral and credit history"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Information asymmetry and limited collateral can restrict credit access."
+    },
+    {
+      "id": "ECO-15-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-15",
+      "subtopic": "Inequality",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What does a Gini coefficient of zero represent in the conventional income distribution measure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zero national income"
+        },
+        {
+          "id": "B",
+          "text": "Perfect equality"
+        },
+        {
+          "id": "C",
+          "text": "Zero poverty by definition"
+        },
+        {
+          "id": "D",
+          "text": "Maximum inequality"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Zero means everyone has the same income; it does not tell us the income level."
+    },
+    {
+      "id": "ECO-15-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-15",
+      "subtopic": "HDI",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which dimensions are included in the UNDP Human Development Index?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Population, rainfall and GDP growth"
+        },
+        {
+          "id": "B",
+          "text": "Inflation, interest rates and tariffs"
+        },
+        {
+          "id": "C",
+          "text": "Military size, exports and land area"
+        },
+        {
+          "id": "D",
+          "text": "Health, education and standard of living"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "HDI combines longevity, education and per-capita income measures."
+    },
+    {
+      "id": "ECO-16-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-16",
+      "subtopic": "Labour force",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A person without work who is actively seeking and available for work is classified as what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unemployed and in the labour force"
+        },
+        {
+          "id": "B",
+          "text": "Outside the labour force"
+        },
+        {
+          "id": "C",
+          "text": "Employed"
+        },
+        {
+          "id": "D",
+          "text": "Retired by definition"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The labour force comprises employed persons and unemployed persons meeting search and availability criteria."
+    },
+    {
+      "id": "ECO-16-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-16",
+      "subtopic": "Disguised unemployment",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Five people work on a farm, but output stays unchanged if two leave. What may this illustrate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hyperinflation"
+        },
+        {
+          "id": "B",
+          "text": "Disguised unemployment"
+        },
+        {
+          "id": "C",
+          "text": "Full productive employment"
+        },
+        {
+          "id": "D",
+          "text": "Capital depreciation"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Some workers contribute little or no additional output at the margin."
+    },
+    {
+      "id": "ECO-17-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-17",
+      "subtopic": "Carbon tax",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A carbon tax can improve efficiency mainly by doing what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eliminating all production"
+        },
+        {
+          "id": "B",
+          "text": "Guaranteeing zero emissions immediately"
+        },
+        {
+          "id": "C",
+          "text": "Making emitters face some external costs"
+        },
+        {
+          "id": "D",
+          "text": "Making emissions costless"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Pricing emissions can align private incentives with social costs."
+    },
+    {
+      "id": "ECO-17-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-17",
+      "subtopic": "Public goods",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is climate stability difficult to provide through ordinary private markets?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Its benefits are entirely rival"
+        },
+        {
+          "id": "B",
+          "text": "It is a private luxury good"
+        },
+        {
+          "id": "C",
+          "text": "Only paying customers benefit"
+        },
+        {
+          "id": "D",
+          "text": "Benefits are broadly non-excludable and shared"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Shared benefits create free-riding incentives and complicate collective action."
+    },
+    {
+      "id": "ECO-18-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-18",
+      "subtopic": "Loss aversion",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A person dislikes losing ₹100 more than they enjoy gaining ₹100. This illustrates what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Moral hazard"
+        },
+        {
+          "id": "B",
+          "text": "Loss aversion"
+        },
+        {
+          "id": "C",
+          "text": "Comparative advantage"
+        },
+        {
+          "id": "D",
+          "text": "Perfect competition"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Loss aversion describes greater psychological sensitivity to losses than equivalent gains."
+    },
+    {
+      "id": "ECO-18-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-18",
+      "subtopic": "Nudges",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A pension plan automatically enrolls workers but permits opt-out. This is an example of what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A default nudge"
+        },
+        {
+          "id": "B",
+          "text": "A binding price ceiling"
+        },
+        {
+          "id": "C",
+          "text": "A complete ban on choice"
+        },
+        {
+          "id": "D",
+          "text": "A fiscal deficit"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "A default changes choice architecture while preserving the ability to choose otherwise."
+    },
+    {
+      "id": "ECO-19-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-19",
+      "subtopic": "Prisoner's dilemma",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Two firms would both gain from cooperation but each has an individual incentive to defect regardless of the other's choice. Which model fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quantity theory of money"
+        },
+        {
+          "id": "B",
+          "text": "Perfectly competitive equilibrium by definition"
+        },
+        {
+          "id": "C",
+          "text": "Prisoner's dilemma"
+        },
+        {
+          "id": "D",
+          "text": "Comparative advantage only"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Individually rational dominant strategies can yield a collectively inferior outcome."
+    },
+    {
+      "id": "ECO-19-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-19",
+      "subtopic": "Nash equilibrium",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "At a Nash equilibrium, what is true?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All players use identical strategies"
+        },
+        {
+          "id": "B",
+          "text": "No player benefits by changing strategy alone"
+        },
+        {
+          "id": "C",
+          "text": "Cooperation is mandatory"
+        },
+        {
+          "id": "D",
+          "text": "Every player achieves maximum possible payoff"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Each strategy is a best response to the other players' strategies."
+    },
+    {
+      "id": "ECO-20-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-20",
+      "subtopic": "Real return",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "An investment earns 8% nominally while inflation is 5%. The approximate real return is what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3%"
+        },
+        {
+          "id": "B",
+          "text": "8%"
+        },
+        {
+          "id": "C",
+          "text": "−3%"
+        },
+        {
+          "id": "D",
+          "text": "13%"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Approximate real return = nominal return minus inflation; exact return is 1.08/1.05−1 ≈ 2.86%."
+    },
+    {
+      "id": "ECO-20-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-20",
+      "subtopic": "Diversification",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Diversifying across imperfectly correlated assets primarily reduces what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Asset-specific risk"
+        },
+        {
+          "id": "B",
+          "text": "Guaranteed losses"
+        },
+        {
+          "id": "C",
+          "text": "All inflation"
+        },
+        {
+          "id": "D",
+          "text": "All market risk"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Diversification can reduce idiosyncratic risk but cannot eliminate systemic market risk."
+    },
+    {
+      "id": "ECO-21-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-21",
+      "subtopic": "Keynes",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which thinker is closely associated with aggregate-demand management during recessions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "John Maynard Keynes"
+        },
+        {
+          "id": "B",
+          "text": "Adam Smith"
+        },
+        {
+          "id": "C",
+          "text": "Thomas Malthus"
+        },
+        {
+          "id": "D",
+          "text": "David Ricardo"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Keynes emphasized inadequate aggregate demand as a cause of persistent unemployment."
+    },
+    {
+      "id": "ECO-21-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-21",
+      "subtopic": "Sen",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Amartya Sen's capability approach focuses on what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only the central bank balance sheet"
+        },
+        {
+          "id": "B",
+          "text": "Only national income growth"
+        },
+        {
+          "id": "C",
+          "text": "Eliminating all public expenditure"
+        },
+        {
+          "id": "D",
+          "text": "What people are substantively able to do and be"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Capabilities concern genuine opportunities and freedoms, not merely resources."
+    },
+    {
+      "id": "ECO-22-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-22",
+      "subtopic": "Policy evaluation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A subsidy boosts enrolment but increases fiscal costs. What is needed to assess its overall desirability?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Measure only enrolment"
+        },
+        {
+          "id": "B",
+          "text": "Ignore distributional effects"
+        },
+        {
+          "id": "C",
+          "text": "Assume all subsidies fail"
+        },
+        {
+          "id": "D",
+          "text": "Compare benefits, costs and alternatives"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Policy assessment considers effectiveness, costs, equity and opportunity cost."
+    },
+    {
+      "id": "ECO-22-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-22",
+      "subtopic": "Unintended consequences",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A poorly designed per-unit subsidy rewards firms for wasting electricity. What does this illustrate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Incentive distortion"
+        },
+        {
+          "id": "B",
+          "text": "Perfect allocation"
+        },
+        {
+          "id": "C",
+          "text": "A balanced budget"
+        },
+        {
+          "id": "D",
+          "text": "Zero marginal cost of electricity"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Policies can change behaviour in unintended ways when rewards are poorly aligned with objectives."
+    },
+    {
+      "id": "ECO-23-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-23",
+      "subtopic": "Network effects",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A payment network becomes more useful as more merchants accept it. Which concept applies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frictional unemployment"
+        },
+        {
+          "id": "B",
+          "text": "Network effect"
+        },
+        {
+          "id": "C",
+          "text": "Diminishing marginal product"
+        },
+        {
+          "id": "D",
+          "text": "Deflation"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The value of participating in the network rises as participation expands."
+    },
+    {
+      "id": "ECO-23-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-23",
+      "subtopic": "Platform markets",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why can a digital platform with a large user base be difficult to challenge?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Network effects and switching costs"
+        },
+        {
+          "id": "B",
+          "text": "All technology is illegal for entrants"
+        },
+        {
+          "id": "C",
+          "text": "Marginal costs must be infinite"
+        },
+        {
+          "id": "D",
+          "text": "Users always prefer smaller firms"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Established networks and switching costs can create entry barriers, though competition remains possible."
+    },
+    {
+      "id": "ECO-24-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-24",
+      "subtopic": "Institutions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Secure property rights may encourage investment because they do what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Guarantee every investment succeeds"
+        },
+        {
+          "id": "B",
+          "text": "Eliminate all taxation"
+        },
+        {
+          "id": "C",
+          "text": "Reduce uncertainty about retaining returns"
+        },
+        {
+          "id": "D",
+          "text": "Prevent innovation"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Predictable rules reduce some risks and can improve investment incentives."
+    },
+    {
+      "id": "ECO-24-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-24",
+      "subtopic": "Redistribution",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A progressive tax has what characteristic?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Average tax rate rises with income"
+        },
+        {
+          "id": "B",
+          "text": "Only imports are taxed"
+        },
+        {
+          "id": "C",
+          "text": "Average rate falls as income increases"
+        },
+        {
+          "id": "D",
+          "text": "Everyone pays an identical rupee amount"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Progressivity means a larger share of income is paid in tax at higher income levels."
+    },
+    {
+      "id": "ECO-25-mcq-001",
+      "type": "mcq",
+      "topicId": "ECO-25",
+      "subtopic": "Evidence",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A city introduced free buses and congestion fell. What would strengthen a causal claim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interview only supporters"
+        },
+        {
+          "id": "B",
+          "text": "Ignore petrol prices"
+        },
+        {
+          "id": "C",
+          "text": "Assume timing proves causation"
+        },
+        {
+          "id": "D",
+          "text": "Compare with similar cities without the policy and examine other changes"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "A credible comparison and controls help separate policy effects from other influences."
+    },
+    {
+      "id": "ECO-25-mcq-002",
+      "type": "mcq",
+      "topicId": "ECO-25",
+      "subtopic": "Trade-offs",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "A government has a fixed budget and increases road spending by reducing health spending. Which economic concept is clearest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Opportunity cost"
+        },
+        {
+          "id": "B",
+          "text": "Money creation"
+        },
+        {
+          "id": "C",
+          "text": "Hyperinflation"
+        },
+        {
+          "id": "D",
+          "text": "Perfect competition"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Scarce budget resources allocated to roads cannot simultaneously fund the forgone health services."
+    },
+    {
+      "id": "ECO-01-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-01",
+      "subtopic": "Scarcity",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why does scarcity exist even in a wealthy economy?",
+      "answer": "Resources, time and productive capacity are finite relative to wants; choices and trade-offs remain necessary."
+    },
+    {
+      "id": "ECO-01-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-01",
+      "subtopic": "PPC",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What does an outward shift of the PPC represent?",
+      "answer": "Greater productive capacity from resources or technology, not necessarily actual production growth."
+    },
+    {
+      "id": "ECO-02-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-02",
+      "subtopic": "Consumer equilibrium",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the intuition behind equal marginal utility per rupee?",
+      "answer": "With divisible goods and an interior optimum, a consumer reallocates spending until the last rupee spent on each good yields equal additional utility."
+    },
+    {
+      "id": "ECO-02-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-02",
+      "subtopic": "Indifference curves",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What does the slope of an indifference curve represent?",
+      "answer": "The marginal rate of substitution: the amount of one good the consumer would give up for another while maintaining utility."
+    },
+    {
+      "id": "ECO-03-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-03",
+      "subtopic": "Elasticity",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How does elasticity matter for a seller's revenue?",
+      "answer": "When demand is elastic, a small price cut tends to raise total revenue; when inelastic, it tends to reduce revenue, other things equal."
+    },
+    {
+      "id": "ECO-03-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-03",
+      "subtopic": "Supply shifts",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish movement along supply from a supply shift.",
+      "answer": "Own-price change causes movement along a given curve; input costs, technology or other non-price determinants shift the curve."
+    },
+    {
+      "id": "ECO-04-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-04",
+      "subtopic": "Costs",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish average and marginal cost.",
+      "answer": "Average cost = total cost/output; marginal cost = additional cost per additional unit. Marginal cost below average cost pulls the average down."
+    },
+    {
+      "id": "ECO-04-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-04",
+      "subtopic": "Returns",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish diminishing marginal returns from economies of scale.",
+      "answer": "Diminishing returns vary one input holding others fixed; economies of scale refer to falling long-run average cost as scale rises."
+    },
+    {
+      "id": "ECO-05-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-05",
+      "subtopic": "Oligopoly",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is strategic interaction important in an oligopoly?",
+      "answer": "Few major firms mean one firm's price or output decision affects rivals, whose reactions can change the original firm's payoff."
+    },
+    {
+      "id": "ECO-05-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-05",
+      "subtopic": "Price discrimination",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is price discrimination?",
+      "answer": "Charging different prices for comparable units for reasons not fully explained by costs, often using differences in willingness to pay."
+    },
+    {
+      "id": "ECO-06-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-06",
+      "subtopic": "Market failure",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is a public good in economic theory?",
+      "answer": "A good that is non-rival and non-excludable, such as a public warning signal; free-riding may lead to underprovision."
+    },
+    {
+      "id": "ECO-06-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-06",
+      "subtopic": "Welfare",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is deadweight loss?",
+      "answer": "Loss of total surplus from trades that no longer occur or inefficient trades that occur because of a distortion."
+    },
+    {
+      "id": "ECO-07-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-07",
+      "subtopic": "GDP",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why does GDP omit much unpaid household work?",
+      "answer": "National accounts focus on defined production boundaries; most unpaid domestic services are not priced or counted, limiting GDP as a welfare measure."
+    },
+    {
+      "id": "ECO-07-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-07",
+      "subtopic": "GDP and GNI",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How does GNI differ from GDP?",
+      "answer": "GNI adjusts GDP for net primary income received from abroad. GDP is location-of-production based; GNI is resident-income based."
+    },
+    {
+      "id": "ECO-08-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-08",
+      "subtopic": "Multiplier",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is the simple spending multiplier an oversimplification?",
+      "answer": "Taxes, imports, price changes, capacity constraints and monetary policy can reduce or alter the real response."
+    },
+    {
+      "id": "ECO-08-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-08",
+      "subtopic": "Business cycle",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is an automatic stabilizer?",
+      "answer": "A mechanism such as progressive taxes or unemployment benefits that moderates fluctuations without a new discretionary policy decision."
+    },
+    {
+      "id": "ECO-09-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-09",
+      "subtopic": "Monetary transmission",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How can policy rates influence demand?",
+      "answer": "They affect market rates, borrowing, saving, exchange rates and expectations; transmission is incomplete and occurs with lags."
+    },
+    {
+      "id": "ECO-09-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-09",
+      "subtopic": "Credit",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is bank lending not unlimited?",
+      "answer": "Capital, liquidity, funding, credit risk, borrower demand and regulation constrain lending."
+    },
+    {
+      "id": "ECO-10-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-10",
+      "subtopic": "Inflation measures",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What distinguishes CPI from a GDP deflator?",
+      "answer": "CPI tracks a consumer basket; the GDP deflator covers domestically produced final output and its composition changes with production."
+    },
+    {
+      "id": "ECO-10-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-10",
+      "subtopic": "Purchasing power",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why can inflation hurt households unevenly?",
+      "answer": "Households have different consumption baskets and income adjustment; those with fixed incomes or high food spending may be more exposed."
+    },
+    {
+      "id": "ECO-11-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-11",
+      "subtopic": "Deficits",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish fiscal deficit and primary deficit.",
+      "answer": "Fiscal deficit is expenditure minus non-borrowing receipts; primary deficit subtracts interest payments from fiscal deficit."
+    },
+    {
+      "id": "ECO-11-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-11",
+      "subtopic": "Public debt",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why can borrowing fund growth yet create risks?",
+      "answer": "Borrowing can finance productive infrastructure, but debt servicing, refinancing risk and crowding out may constrain future choices."
+    },
+    {
+      "id": "ECO-12-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-12",
+      "subtopic": "Trade",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why can two countries benefit from trade even if one is more productive in everything?",
+      "answer": "Differences in opportunity costs allow specialization and exchange to increase total consumption possibilities, subject to assumptions and distributional effects."
+    },
+    {
+      "id": "ECO-12-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-12",
+      "subtopic": "Exchange rate",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How might depreciation affect imports and exports?",
+      "answer": "Imports become costlier in domestic currency; exports may become more competitive, but contracts, imported inputs and elasticities matter."
+    },
+    {
+      "id": "ECO-13-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-13",
+      "subtopic": "Reforms",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What did liberalization, privatization and globalization mean in India’s reforms?",
+      "answer": "Reduced controls on activity, greater private participation or ownership, and increased integration with global markets."
+    },
+    {
+      "id": "ECO-13-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-13",
+      "subtopic": "Green Revolution",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What was a major benefit and limitation of the Green Revolution?",
+      "answer": "Higher food-grain productivity and food security; gains were uneven and intensive input use created environmental pressures."
+    },
+    {
+      "id": "ECO-14-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-14",
+      "subtopic": "Informal sector",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is informality important to Indian economic policy?",
+      "answer": "Many workers and firms lack formal protections, stable contracts or easy finance, complicating productivity, taxation and social security."
+    },
+    {
+      "id": "ECO-14-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-14",
+      "subtopic": "Agriculture",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why can crop diversification improve farmer resilience?",
+      "answer": "Different crops can spread price and weather risks and improve resource use, but require viable markets, inputs and expertise."
+    },
+    {
+      "id": "ECO-15-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-15",
+      "subtopic": "Development",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish growth from development.",
+      "answer": "Growth is increased real output; development includes improvements in capabilities, health, education, opportunity and living standards."
+    },
+    {
+      "id": "ECO-15-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-15",
+      "subtopic": "Poverty",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How does multidimensional poverty differ from income poverty?",
+      "answer": "It measures overlapping deprivations such as health, education and living conditions, not just income below a threshold."
+    },
+    {
+      "id": "ECO-16-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-16",
+      "subtopic": "Employment",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is labour force participation rate?",
+      "answer": "The labour force as a percentage of the relevant working-age population; both employed and eligible unemployed are included."
+    },
+    {
+      "id": "ECO-16-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-16",
+      "subtopic": "Demography",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What makes a demographic dividend conditional?",
+      "answer": "A large working-age population creates potential gains only if education, health, jobs and institutions support productive employment."
+    },
+    {
+      "id": "ECO-17-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-17",
+      "subtopic": "Externalities",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the rationale for a Pigouvian tax?",
+      "answer": "Charge for external harm so that private decisions account for social costs; measuring the correct tax can be difficult."
+    },
+    {
+      "id": "ECO-17-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-17",
+      "subtopic": "Climate policy",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Compare a carbon tax and cap-and-trade.",
+      "answer": "A tax specifies an emissions price; cap-and-trade sets a quantity cap and permits trading, with price determined by the market."
+    },
+    {
+      "id": "ECO-18-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-18",
+      "subtopic": "Biases",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is anchoring?",
+      "answer": "Overreliance on an initial number or reference point, even when later evidence suggests adjusting further."
+    },
+    {
+      "id": "ECO-18-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-18",
+      "subtopic": "Behaviour",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is bounded rationality?",
+      "answer": "Decision-making constrained by information, time and cognitive capacity; people may use satisfactory rather than optimal choices."
+    },
+    {
+      "id": "ECO-19-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-19",
+      "subtopic": "Strategies",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is a dominant strategy?",
+      "answer": "A strategy that gives a player at least as good a payoff regardless of others' actions, and strictly better in some circumstances for weak dominance."
+    },
+    {
+      "id": "ECO-19-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-19",
+      "subtopic": "Games",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is cooperation easier in some repeated games?",
+      "answer": "Future interactions can make reputation, reciprocity and punishment of defection valuable; this can change incentives."
+    },
+    {
+      "id": "ECO-20-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-20",
+      "subtopic": "Finance",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the difference between a stock and a bond?",
+      "answer": "A stock is ownership and residual claim on a firm; a bond is a debt claim with contractual payments subject to credit risk."
+    },
+    {
+      "id": "ECO-20-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-20",
+      "subtopic": "Compounding",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the time value of money?",
+      "answer": "Money now can earn returns and may be worth more than equal nominal money later; discounting compares amounts at different dates."
+    },
+    {
+      "id": "ECO-21-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-21",
+      "subtopic": "Economic thought",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is Adam Smith's specialization insight?",
+      "answer": "Division of labour can raise productivity through skill, time savings and innovation, while market extent limits specialization."
+    },
+    {
+      "id": "ECO-21-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-21",
+      "subtopic": "Economic thought",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What did Friedman emphasize about inflation?",
+      "answer": "Persistent inflation is strongly related to monetary growth relative to real output over the long run; short-run supply shocks also matter."
+    },
+    {
+      "id": "ECO-22-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-22",
+      "subtopic": "Policy",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is policy incidence?",
+      "answer": "The actual distribution of benefits or burdens across groups, which may differ from the legal recipient or taxpayer."
+    },
+    {
+      "id": "ECO-22-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-22",
+      "subtopic": "Evaluation",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is a counterfactual?",
+      "answer": "The outcome that would have occurred without an intervention; it is necessary for assessing causal impact."
+    },
+    {
+      "id": "ECO-23-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-23",
+      "subtopic": "Digital payments",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish UPI from a bank deposit.",
+      "answer": "UPI is an interoperable payment system for transferring funds; a bank deposit is a financial claim held at a bank."
+    },
+    {
+      "id": "ECO-23-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-23",
+      "subtopic": "Automation",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is task displacement versus job displacement?",
+      "answer": "Automation replaces some tasks; jobs combine tasks and may be redesigned or eliminated depending on demand, substitution and complementary skills."
+    },
+    {
+      "id": "ECO-24-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-24",
+      "subtopic": "Political economy",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is regulatory capture?",
+      "answer": "When regulation disproportionately serves the interests of the regulated industry rather than the wider public interest."
+    },
+    {
+      "id": "ECO-24-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-24",
+      "subtopic": "Governance",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why do economic policies have distributional consequences?",
+      "answer": "Groups differ in assets, income, location and market power, so changes in taxes, prices and public services affect them differently."
+    },
+    {
+      "id": "ECO-25-flashcard-001",
+      "type": "flashcard",
+      "topicId": "ECO-25",
+      "subtopic": "Causal inference",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is correlation insufficient for causality?",
+      "answer": "A third factor, reverse causation or chance could explain the association; credible comparison or identification is needed."
+    },
+    {
+      "id": "ECO-25-flashcard-002",
+      "type": "flashcard",
+      "topicId": "ECO-25",
+      "subtopic": "Policy reasoning",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How should you answer an economic policy dilemma?",
+      "answer": "Define the objective, identify mechanisms, compare alternatives, discuss affected groups and constraints, then give a conditional judgment."
+    }
+  ]
+}

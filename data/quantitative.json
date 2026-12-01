@@ -1,0 +1,5050 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "updatedOn": "2026-12-01",
+  "domain": "QNT",
+  "items": [
+    {
+      "id": "QNT-01-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-01",
+      "subtopic": "HCF and LCM",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Two buses depart together. They depart again every 12 and 18 minutes respectively. When will they next depart together?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36 minutes"
+        },
+        {
+          "id": "B",
+          "text": "48 minutes"
+        },
+        {
+          "id": "C",
+          "text": "6 minutes"
+        },
+        {
+          "id": "D",
+          "text": "30 minutes"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Find LCM(12, 18) = 12 × 18 / 6 = 36.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-02-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-02",
+      "subtopic": "Order of operations",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Evaluate 48 ÷ 6 × 3 + 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "26"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Division and multiplication have equal precedence; evaluate left to right: 8×3+2=26.",
+      "method": "authored"
+    },
+    {
+      "id": "QNT-03-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-03",
+      "subtopic": "Successive changes",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A price of ₹200 rises by 10% and then falls by 10%. Final price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹180"
+        },
+        {
+          "id": "B",
+          "text": "₹220"
+        },
+        {
+          "id": "C",
+          "text": "₹198"
+        },
+        {
+          "id": "D",
+          "text": "₹200"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Final price = 200 × (1+10/100) × (1−10/100) = ₹198.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-04-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-04",
+      "subtopic": "Ratio",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹60 is divided in the ratio 2:3. What is the smaller share?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Total ratio units = 5; each unit is ₹12, so smaller share is ₹24.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-05-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-05",
+      "subtopic": "Weighted average",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "10 students average 40 marks and 20 students average 70. Combined mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "70"
+        },
+        {
+          "id": "C",
+          "text": "55"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Weighted mean = (10×40+20×70)/30 = 60.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-06-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-06",
+      "subtopic": "Markup and discount",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A product costing ₹400 is marked up 25% and discounted 20%. What is profit as a percentage of cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "6%"
+        },
+        {
+          "id": "C",
+          "text": "20%"
+        },
+        {
+          "id": "D",
+          "text": "0%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Selling price = 400×1.25×0.8 = ₹400; profit rate = 0%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-07-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-07",
+      "subtopic": "Compound interest",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹10,000 earns 5% compound interest annually for 2 years. How much interest is earned?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1025"
+        },
+        {
+          "id": "B",
+          "text": "₹500"
+        },
+        {
+          "id": "C",
+          "text": "₹1000"
+        },
+        {
+          "id": "D",
+          "text": "₹11025"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Interest = P[(1+r)^2−1] = ₹1025.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-08-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-08",
+      "subtopic": "Combined work",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A completes a task in 6 hours and B in 12 hours. How long working together at constant rates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.00 hours"
+        },
+        {
+          "id": "B",
+          "text": "6.00 hours"
+        },
+        {
+          "id": "C",
+          "text": "4.00 hours"
+        },
+        {
+          "id": "D",
+          "text": "9.00 hours"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Combined rate = 1/6+1/12 = 1/4 tasks/hour; time = 4 hours (rounded).",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-09-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-09",
+      "subtopic": "Average speed",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A car travels equal distances at 30 and 60 km/h. Average speed to two decimals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60.00 km/h"
+        },
+        {
+          "id": "B",
+          "text": "30.00 km/h"
+        },
+        {
+          "id": "C",
+          "text": "40.00 km/h"
+        },
+        {
+          "id": "D",
+          "text": "45.00 km/h"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "For equal distances use harmonic mean: 2×30×60/(30+60) = 40.00.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-10-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-10",
+      "subtopic": "Simultaneous equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "If x+y=8 and 2x−y=1, what is x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Add equations to obtain 3x=9; x=3.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-11-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-11",
+      "subtopic": "Linear functions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "For f(x)=2x+5, find f(3).",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Substitute x=3: 2×3+5=11.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-12-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-12",
+      "subtopic": "Arithmetic progressions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "An arithmetic sequence begins 4, 7, 10. What is term 10?",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "31"
+        },
+        {
+          "id": "C",
+          "text": "34"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "a_n = a+(n−1)d = 4+(10−1)×3.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-13-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-13",
+      "subtopic": "Right triangles",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A right triangle has perpendicular sides 6 cm and 8 cm. Hypotenuse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 cm"
+        },
+        {
+          "id": "B",
+          "text": "14 cm"
+        },
+        {
+          "id": "C",
+          "text": "10 cm"
+        },
+        {
+          "id": "D",
+          "text": "2 cm"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Pythagoras: √(6²+8²) = 10.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-14-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-14",
+      "subtopic": "Volume",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A rectangular tank is 10 m long, 5 m wide and 3 m high. Capacity in cubic metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "150"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "190"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Volume = length × width × height = 150 m³.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-15-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-15",
+      "subtopic": "Combinations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How many distinct unordered two-person committees can be selected from 5 students?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "C(5,2) = 5×4/2 = 10.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-16-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-16",
+      "subtopic": "Conditional probability",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A bag has 3 red and 5 blue balls. Draw two without replacement. Probability both are red?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/14"
+        },
+        {
+          "id": "B",
+          "text": "3/8"
+        },
+        {
+          "id": "C",
+          "text": "3/28"
+        },
+        {
+          "id": "D",
+          "text": "9/64"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "P = (3/8)×(2/7) = 3/28.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-17-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-17",
+      "subtopic": "Mean",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Find the mean of 5, 7, 9, 11, 13.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Sum = 45; divide by 5 to obtain 9.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-18-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-18",
+      "subtopic": "Differentiation",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "christ",
+        "jgu"
+      ],
+      "origin": "original-practice",
+      "prompt": "If C(x)=2x²+3x+10, what is C′(4)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "29"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "C′(x)=4x+3. At x=4, this equals 19.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-19-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-19",
+      "subtopic": "Equilibrium equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Demand Qd=30−P; supply Qs=10+P. Find equilibrium price P.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Equate demand and supply: 30−P=10+P; 2P=20, so P=10.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-20-mcq-001",
+      "type": "mcq",
+      "topicId": "QNT-20",
+      "subtopic": "Estimation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A town has approximately 20,000 residents. About 20% use a bus daily. Estimate the number of daily bus users.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8,000"
+        },
+        {
+          "id": "B",
+          "text": "20,000"
+        },
+        {
+          "id": "C",
+          "text": "2,000"
+        },
+        {
+          "id": "D",
+          "text": "4,000"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Estimated users = 20,000 × 20/100 ≈ 4,000. Assumes one count per user.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-01-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-01",
+      "subtopic": "HCF and LCM",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Two buses depart together. They depart again every 15 and 20 minutes respectively. When will they next depart together?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 minutes"
+        },
+        {
+          "id": "B",
+          "text": "75 minutes"
+        },
+        {
+          "id": "C",
+          "text": "35 minutes"
+        },
+        {
+          "id": "D",
+          "text": "5 minutes"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Find LCM(15, 20) = 15 × 20 / 5 = 60.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-02-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-02",
+      "subtopic": "Exponents",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Evaluate 2^4 × 2^3 ÷ 2^2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "64"
+        },
+        {
+          "id": "B",
+          "text": "128"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Add exponents when multiplying and subtract when dividing: 2^(4+3−2) = 32.",
+      "method": "authored"
+    },
+    {
+      "id": "QNT-03-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-03",
+      "subtopic": "Successive changes",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A price of ₹300 rises by 15% and then falls by 15%. Final price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹300"
+        },
+        {
+          "id": "B",
+          "text": "₹345"
+        },
+        {
+          "id": "C",
+          "text": "₹255"
+        },
+        {
+          "id": "D",
+          "text": "₹293.25"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Final price = 300 × (1+15/100) × (1−15/100) = ₹293.25.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-04-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-04",
+      "subtopic": "Ratio",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹84 is divided in the ratio 3:4. What is the smaller share?",
+      "options": [
+        {
+          "id": "A",
+          "text": "84"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "48"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Total ratio units = 7; each unit is ₹12, so smaller share is ₹36.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-05-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-05",
+      "subtopic": "Weighted average",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "12 students average 43 marks and 24 students average 73. Combined mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "43"
+        },
+        {
+          "id": "B",
+          "text": "63"
+        },
+        {
+          "id": "C",
+          "text": "73"
+        },
+        {
+          "id": "D",
+          "text": "58"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Weighted mean = (12×43+24×73)/36 = 63.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-06-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-06",
+      "subtopic": "Markup and discount",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A product costing ₹500 is marked up 30% and discounted 20%. What is profit as a percentage of cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4%"
+        },
+        {
+          "id": "B",
+          "text": "30%"
+        },
+        {
+          "id": "C",
+          "text": "11%"
+        },
+        {
+          "id": "D",
+          "text": "20%"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Selling price = 500×1.3×0.8 = ₹520; profit rate = 4%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-07-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-07",
+      "subtopic": "Compound interest",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹12,000 earns 6% compound interest annually for 2 years. How much interest is earned?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹13483.2"
+        },
+        {
+          "id": "B",
+          "text": "₹720"
+        },
+        {
+          "id": "C",
+          "text": "₹1440"
+        },
+        {
+          "id": "D",
+          "text": "₹1483.2"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Interest = P[(1+r)^2−1] = ₹1483.2.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-08-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-08",
+      "subtopic": "Combined work",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A completes a task in 7 hours and B in 14 hours. How long working together at constant rates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14.00 hours"
+        },
+        {
+          "id": "B",
+          "text": "10.50 hours"
+        },
+        {
+          "id": "C",
+          "text": "4.67 hours"
+        },
+        {
+          "id": "D",
+          "text": "7.00 hours"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Combined rate = 1/7+1/14 = 3/14 tasks/hour; time = 14/3 hours (rounded).",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-09-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-09",
+      "subtopic": "Average speed",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A car travels equal distances at 35 and 70 km/h. Average speed to two decimals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "52.50 km/h"
+        },
+        {
+          "id": "B",
+          "text": "46.67 km/h"
+        },
+        {
+          "id": "C",
+          "text": "70.00 km/h"
+        },
+        {
+          "id": "D",
+          "text": "35.00 km/h"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "For equal distances use harmonic mean: 2×35×70/(35+70) = 46.67.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-10-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-10",
+      "subtopic": "Simultaneous equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "If x+y=10 and 2x−y=2, what is x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Add equations to obtain 3x=12; x=4.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-11-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-11",
+      "subtopic": "Linear functions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "For f(x)=3x+6, find f(4).",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Substitute x=4: 3×4+6=18.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-12-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-12",
+      "subtopic": "Arithmetic progressions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "An arithmetic sequence begins 5, 9, 13. What is term 11?",
+      "options": [
+        {
+          "id": "A",
+          "text": "44"
+        },
+        {
+          "id": "B",
+          "text": "41"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "a_n = a+(n−1)d = 5+(11−1)×4.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-13-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-13",
+      "subtopic": "Right triangles",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A right triangle has perpendicular sides 9 cm and 12 cm. Hypotenuse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 cm"
+        },
+        {
+          "id": "B",
+          "text": "3 cm"
+        },
+        {
+          "id": "C",
+          "text": "21 cm"
+        },
+        {
+          "id": "D",
+          "text": "18 cm"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Pythagoras: √(9²+12²) = 15.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-14-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-14",
+      "subtopic": "Volume",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A rectangular tank is 11 m long, 6 m wide and 4 m high. Capacity in cubic metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "268"
+        },
+        {
+          "id": "C",
+          "text": "66"
+        },
+        {
+          "id": "D",
+          "text": "264"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Volume = length × width × height = 264 m³.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-15-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-15",
+      "subtopic": "Combinations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How many distinct unordered two-person committees can be selected from 6 students?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "C(6,2) = 6×5/2 = 15.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-16-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-16",
+      "subtopic": "Conditional probability",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A bag has 4 red and 6 blue balls. Draw two without replacement. Probability both are red?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/15"
+        },
+        {
+          "id": "B",
+          "text": "2/5"
+        },
+        {
+          "id": "C",
+          "text": "4/25"
+        },
+        {
+          "id": "D",
+          "text": "1/3"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "P = (4/10)×(3/9) = 2/15.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-17-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-17",
+      "subtopic": "Mean",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Find the mean of 6, 8, 10, 12, 14.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Sum = 50; divide by 5 to obtain 10.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-18-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-18",
+      "subtopic": "Differentiation",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "christ",
+        "jgu"
+      ],
+      "origin": "original-practice",
+      "prompt": "If C(x)=3x²+4x+10, what is C′(5)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "34"
+        },
+        {
+          "id": "B",
+          "text": "44"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "C′(x)=6x+4. At x=5, this equals 34.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-19-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-19",
+      "subtopic": "Equilibrium equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Demand Qd=34−P; supply Qs=12+P. Find equilibrium price P.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "46"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Equate demand and supply: 34−P=12+P; 2P=22, so P=11.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-20-mcq-002",
+      "type": "mcq",
+      "topicId": "QNT-20",
+      "subtopic": "Estimation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A town has approximately 25,000 residents. About 25% use a bus daily. Estimate the number of daily bus users.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12,500"
+        },
+        {
+          "id": "B",
+          "text": "25,000"
+        },
+        {
+          "id": "C",
+          "text": "6,250"
+        },
+        {
+          "id": "D",
+          "text": "3,125"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Estimated users = 25,000 × 25/100 ≈ 6,250. Assumes one count per user.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-01-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-01",
+      "subtopic": "HCF and LCM",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Two buses depart together. They depart again every 18 and 22 minutes respectively. When will they next depart together?",
+      "options": [
+        {
+          "id": "A",
+          "text": "198 minutes"
+        },
+        {
+          "id": "B",
+          "text": "216 minutes"
+        },
+        {
+          "id": "C",
+          "text": "40 minutes"
+        },
+        {
+          "id": "D",
+          "text": "2 minutes"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Find LCM(18, 22) = 18 × 22 / 2 = 198.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-02-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-02",
+      "subtopic": "Exponents",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Evaluate 2^5 × 2^4 ÷ 2^3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "64"
+        },
+        {
+          "id": "B",
+          "text": "512"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "128"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Add exponents when multiplying and subtract when dividing: 2^(5+4−3) = 64.",
+      "method": "authored"
+    },
+    {
+      "id": "QNT-03-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-03",
+      "subtopic": "Successive changes",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A price of ₹400 rises by 20% and then falls by 20%. Final price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹480"
+        },
+        {
+          "id": "B",
+          "text": "₹400"
+        },
+        {
+          "id": "C",
+          "text": "₹384"
+        },
+        {
+          "id": "D",
+          "text": "₹320"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Final price = 400 × (1+20/100) × (1−20/100) = ₹384.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-04-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-04",
+      "subtopic": "Ratio",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹108 is divided in the ratio 4:5. What is the smaller share?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "108"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Total ratio units = 9; each unit is ₹12, so smaller share is ₹48.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-05-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-05",
+      "subtopic": "Weighted average",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "14 students average 46 marks and 28 students average 76. Combined mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "76"
+        },
+        {
+          "id": "B",
+          "text": "66"
+        },
+        {
+          "id": "C",
+          "text": "46"
+        },
+        {
+          "id": "D",
+          "text": "61"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Weighted mean = (14×46+28×76)/42 = 66.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-06-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-06",
+      "subtopic": "Markup and discount",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A product costing ₹600 is marked up 35% and discounted 20%. What is profit as a percentage of cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8%"
+        },
+        {
+          "id": "B",
+          "text": "16%"
+        },
+        {
+          "id": "C",
+          "text": "35%"
+        },
+        {
+          "id": "D",
+          "text": "20%"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Selling price = 600×1.35×0.8 = ₹648; profit rate = 8%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-07-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-07",
+      "subtopic": "Compound interest",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹14,000 earns 7% compound interest annually for 2 years. How much interest is earned?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹16028.6"
+        },
+        {
+          "id": "B",
+          "text": "₹1960"
+        },
+        {
+          "id": "C",
+          "text": "₹980"
+        },
+        {
+          "id": "D",
+          "text": "₹2028.6"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Interest = P[(1+r)^2−1] = ₹2028.6.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-08-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-08",
+      "subtopic": "Combined work",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A completes a task in 8 hours and B in 16 hours. How long working together at constant rates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16.00 hours"
+        },
+        {
+          "id": "B",
+          "text": "5.33 hours"
+        },
+        {
+          "id": "C",
+          "text": "8.00 hours"
+        },
+        {
+          "id": "D",
+          "text": "12.00 hours"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Combined rate = 1/8+1/16 = 3/16 tasks/hour; time = 16/3 hours (rounded).",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-09-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-09",
+      "subtopic": "Average speed",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A car travels equal distances at 40 and 80 km/h. Average speed to two decimals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "80.00 km/h"
+        },
+        {
+          "id": "B",
+          "text": "53.33 km/h"
+        },
+        {
+          "id": "C",
+          "text": "40.00 km/h"
+        },
+        {
+          "id": "D",
+          "text": "60.00 km/h"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "For equal distances use harmonic mean: 2×40×80/(40+80) = 53.33.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-10-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-10",
+      "subtopic": "Simultaneous equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "If x+y=12 and 2x−y=3, what is x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Add equations to obtain 3x=15; x=5.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-11-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-11",
+      "subtopic": "Linear functions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "For f(x)=4x+7, find f(5).",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "27"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Substitute x=5: 4×5+7=27.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-12-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-12",
+      "subtopic": "Arithmetic progressions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "An arithmetic sequence begins 6, 11, 16. What is term 12?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "61"
+        },
+        {
+          "id": "C",
+          "text": "56"
+        },
+        {
+          "id": "D",
+          "text": "66"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "a_n = a+(n−1)d = 6+(12−1)×5.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-13-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-13",
+      "subtopic": "Right triangles",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A right triangle has perpendicular sides 12 cm and 16 cm. Hypotenuse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "28 cm"
+        },
+        {
+          "id": "B",
+          "text": "24 cm"
+        },
+        {
+          "id": "C",
+          "text": "20 cm"
+        },
+        {
+          "id": "D",
+          "text": "4 cm"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Pythagoras: √(12²+16²) = 20.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-14-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-14",
+      "subtopic": "Volume",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A rectangular tank is 12 m long, 7 m wide and 5 m high. Capacity in cubic metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "84"
+        },
+        {
+          "id": "C",
+          "text": "358"
+        },
+        {
+          "id": "D",
+          "text": "420"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Volume = length × width × height = 420 m³.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-15-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-15",
+      "subtopic": "Combinations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How many distinct unordered two-person committees can be selected from 7 students?",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "49"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "C(7,2) = 7×6/2 = 21.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-16-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-16",
+      "subtopic": "Conditional probability",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A bag has 5 red and 7 blue balls. Draw two without replacement. Probability both are red?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7/22"
+        },
+        {
+          "id": "B",
+          "text": "5/33"
+        },
+        {
+          "id": "C",
+          "text": "25/144"
+        },
+        {
+          "id": "D",
+          "text": "5/12"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "P = (5/12)×(4/11) = 5/33.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-17-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-17",
+      "subtopic": "Mean",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Find the mean of 7, 9, 11, 13, 15.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Sum = 55; divide by 5 to obtain 11.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-18-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-18",
+      "subtopic": "Differentiation",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "christ",
+        "jgu"
+      ],
+      "origin": "original-practice",
+      "prompt": "If C(x)=4x²+5x+10, what is C′(6)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "63"
+        },
+        {
+          "id": "B",
+          "text": "53"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "29"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "C′(x)=8x+5. At x=6, this equals 53.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-19-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-19",
+      "subtopic": "Equilibrium equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Demand Qd=38−P; supply Qs=14+P. Find equilibrium price P.",
+      "options": [
+        {
+          "id": "A",
+          "text": "52"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Equate demand and supply: 38−P=14+P; 2P=24, so P=12.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-20-mcq-003",
+      "type": "mcq",
+      "topicId": "QNT-20",
+      "subtopic": "Estimation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A town has approximately 30,000 residents. About 30% use a bus daily. Estimate the number of daily bus users.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4,500"
+        },
+        {
+          "id": "B",
+          "text": "30,000"
+        },
+        {
+          "id": "C",
+          "text": "9,000"
+        },
+        {
+          "id": "D",
+          "text": "18,000"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Estimated users = 30,000 × 30/100 ≈ 9,000. Assumes one count per user.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-01-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-01",
+      "subtopic": "HCF and LCM",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Two buses depart together. They depart again every 21 and 24 minutes respectively. When will they next depart together?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45 minutes"
+        },
+        {
+          "id": "B",
+          "text": "189 minutes"
+        },
+        {
+          "id": "C",
+          "text": "168 minutes"
+        },
+        {
+          "id": "D",
+          "text": "3 minutes"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Find LCM(21, 24) = 21 × 24 / 3 = 168.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-02-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-02",
+      "subtopic": "Exponents",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Evaluate 2^6 × 2^5 ÷ 2^4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2048"
+        },
+        {
+          "id": "B",
+          "text": "256"
+        },
+        {
+          "id": "C",
+          "text": "128"
+        },
+        {
+          "id": "D",
+          "text": "64"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Add exponents when multiplying and subtract when dividing: 2^(6+5−4) = 128.",
+      "method": "authored"
+    },
+    {
+      "id": "QNT-03-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-03",
+      "subtopic": "Successive changes",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A price of ₹500 rises by 25% and then falls by 25%. Final price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹375"
+        },
+        {
+          "id": "B",
+          "text": "₹500"
+        },
+        {
+          "id": "C",
+          "text": "₹625"
+        },
+        {
+          "id": "D",
+          "text": "₹468.75"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Final price = 500 × (1+25/100) × (1−25/100) = ₹468.75.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-04-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-04",
+      "subtopic": "Ratio",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹132 is divided in the ratio 5:6. What is the smaller share?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "132"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Total ratio units = 11; each unit is ₹12, so smaller share is ₹60.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-05-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-05",
+      "subtopic": "Weighted average",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "16 students average 49 marks and 32 students average 79. Combined mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "64"
+        },
+        {
+          "id": "B",
+          "text": "79"
+        },
+        {
+          "id": "C",
+          "text": "49"
+        },
+        {
+          "id": "D",
+          "text": "69"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Weighted mean = (16×49+32×79)/48 = 69.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-06-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-06",
+      "subtopic": "Markup and discount",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A product costing ₹700 is marked up 40% and discounted 20%. What is profit as a percentage of cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "40%"
+        },
+        {
+          "id": "C",
+          "text": "21%"
+        },
+        {
+          "id": "D",
+          "text": "12%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Selling price = 700×1.4×0.8 = ₹784; profit rate = 12%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-07-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-07",
+      "subtopic": "Compound interest",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹16,000 earns 8% compound interest annually for 2 years. How much interest is earned?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹18662.4"
+        },
+        {
+          "id": "B",
+          "text": "₹2560"
+        },
+        {
+          "id": "C",
+          "text": "₹1280"
+        },
+        {
+          "id": "D",
+          "text": "₹2662.4"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Interest = P[(1+r)^2−1] = ₹2662.4.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-08-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-08",
+      "subtopic": "Combined work",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A completes a task in 9 hours and B in 18 hours. How long working together at constant rates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9.00 hours"
+        },
+        {
+          "id": "B",
+          "text": "6.00 hours"
+        },
+        {
+          "id": "C",
+          "text": "13.50 hours"
+        },
+        {
+          "id": "D",
+          "text": "18.00 hours"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Combined rate = 1/9+1/18 = 1/6 tasks/hour; time = 6 hours (rounded).",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-09-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-09",
+      "subtopic": "Average speed",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A car travels equal distances at 45 and 90 km/h. Average speed to two decimals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "67.50 km/h"
+        },
+        {
+          "id": "B",
+          "text": "60.00 km/h"
+        },
+        {
+          "id": "C",
+          "text": "90.00 km/h"
+        },
+        {
+          "id": "D",
+          "text": "45.00 km/h"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "For equal distances use harmonic mean: 2×45×90/(45+90) = 60.00.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-10-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-10",
+      "subtopic": "Simultaneous equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "If x+y=14 and 2x−y=4, what is x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Add equations to obtain 3x=18; x=6.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-11-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-11",
+      "subtopic": "Linear functions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "For f(x)=5x+8, find f(6).",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "38"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Substitute x=6: 5×6+8=38.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-12-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-12",
+      "subtopic": "Arithmetic progressions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "An arithmetic sequence begins 7, 13, 19. What is term 13?",
+      "options": [
+        {
+          "id": "A",
+          "text": "78"
+        },
+        {
+          "id": "B",
+          "text": "79"
+        },
+        {
+          "id": "C",
+          "text": "85"
+        },
+        {
+          "id": "D",
+          "text": "73"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "a_n = a+(n−1)d = 7+(13−1)×6.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-13-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-13",
+      "subtopic": "Right triangles",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A right triangle has perpendicular sides 15 cm and 20 cm. Hypotenuse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 cm"
+        },
+        {
+          "id": "B",
+          "text": "35 cm"
+        },
+        {
+          "id": "C",
+          "text": "30 cm"
+        },
+        {
+          "id": "D",
+          "text": "25 cm"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Pythagoras: √(15²+20²) = 25.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-14-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-14",
+      "subtopic": "Volume",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A rectangular tank is 13 m long, 8 m wide and 6 m high. Capacity in cubic metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "460"
+        },
+        {
+          "id": "B",
+          "text": "27"
+        },
+        {
+          "id": "C",
+          "text": "624"
+        },
+        {
+          "id": "D",
+          "text": "104"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Volume = length × width × height = 624 m³.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-15-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-15",
+      "subtopic": "Combinations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How many distinct unordered two-person committees can be selected from 8 students?",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "64"
+        },
+        {
+          "id": "C",
+          "text": "56"
+        },
+        {
+          "id": "D",
+          "text": "29"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "C(8,2) = 8×7/2 = 28.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-16-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-16",
+      "subtopic": "Conditional probability",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A bag has 6 red and 8 blue balls. Draw two without replacement. Probability both are red?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/7"
+        },
+        {
+          "id": "B",
+          "text": "4/13"
+        },
+        {
+          "id": "C",
+          "text": "9/49"
+        },
+        {
+          "id": "D",
+          "text": "15/91"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "P = (6/14)×(5/13) = 15/91.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-17-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-17",
+      "subtopic": "Mean",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Find the mean of 8, 10, 12, 14, 16.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Sum = 60; divide by 5 to obtain 12.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-18-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-18",
+      "subtopic": "Differentiation",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "christ",
+        "jgu"
+      ],
+      "origin": "original-practice",
+      "prompt": "If C(x)=5x²+6x+10, what is C′(7)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "41"
+        },
+        {
+          "id": "B",
+          "text": "70"
+        },
+        {
+          "id": "C",
+          "text": "86"
+        },
+        {
+          "id": "D",
+          "text": "76"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "C′(x)=10x+6. At x=7, this equals 76.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-19-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-19",
+      "subtopic": "Equilibrium equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Demand Qd=42−P; supply Qs=16+P. Find equilibrium price P.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "58"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "26"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Equate demand and supply: 42−P=16+P; 2P=26, so P=13.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-20-mcq-004",
+      "type": "mcq",
+      "topicId": "QNT-20",
+      "subtopic": "Estimation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A town has approximately 35,000 residents. About 35% use a bus daily. Estimate the number of daily bus users.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12,250"
+        },
+        {
+          "id": "B",
+          "text": "24,500"
+        },
+        {
+          "id": "C",
+          "text": "35,000"
+        },
+        {
+          "id": "D",
+          "text": "6,125"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Estimated users = 35,000 × 35/100 ≈ 12,250. Assumes one count per user.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-01-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-01",
+      "subtopic": "HCF and LCM",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Two buses depart together. They depart again every 24 and 26 minutes respectively. When will they next depart together?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 minutes"
+        },
+        {
+          "id": "B",
+          "text": "2 minutes"
+        },
+        {
+          "id": "C",
+          "text": "336 minutes"
+        },
+        {
+          "id": "D",
+          "text": "312 minutes"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Find LCM(24, 26) = 24 × 26 / 2 = 312.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-02-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-02",
+      "subtopic": "Exponents",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Evaluate 2^7 × 2^6 ÷ 2^5.",
+      "options": [
+        {
+          "id": "A",
+          "text": "256"
+        },
+        {
+          "id": "B",
+          "text": "8192"
+        },
+        {
+          "id": "C",
+          "text": "128"
+        },
+        {
+          "id": "D",
+          "text": "512"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Add exponents when multiplying and subtract when dividing: 2^(7+6−5) = 256.",
+      "method": "authored"
+    },
+    {
+      "id": "QNT-03-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-03",
+      "subtopic": "Successive changes",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A price of ₹600 rises by 30% and then falls by 30%. Final price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹546"
+        },
+        {
+          "id": "B",
+          "text": "₹780"
+        },
+        {
+          "id": "C",
+          "text": "₹600"
+        },
+        {
+          "id": "D",
+          "text": "₹420"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Final price = 600 × (1+30/100) × (1−30/100) = ₹546.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-04-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-04",
+      "subtopic": "Ratio",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹156 is divided in the ratio 6:7. What is the smaller share?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "72"
+        },
+        {
+          "id": "C",
+          "text": "156"
+        },
+        {
+          "id": "D",
+          "text": "84"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Total ratio units = 13; each unit is ₹12, so smaller share is ₹72.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-05-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-05",
+      "subtopic": "Weighted average",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "18 students average 52 marks and 36 students average 82. Combined mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "67"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "82"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Weighted mean = (18×52+36×82)/54 = 72.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-06-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-06",
+      "subtopic": "Markup and discount",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A product costing ₹800 is marked up 45% and discounted 20%. What is profit as a percentage of cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16%"
+        },
+        {
+          "id": "B",
+          "text": "26%"
+        },
+        {
+          "id": "C",
+          "text": "45%"
+        },
+        {
+          "id": "D",
+          "text": "20%"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Selling price = 800×1.45×0.8 = ₹928; profit rate = 16%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-07-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-07",
+      "subtopic": "Compound interest",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹18,000 earns 9% compound interest annually for 2 years. How much interest is earned?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹21385.8"
+        },
+        {
+          "id": "B",
+          "text": "₹1620"
+        },
+        {
+          "id": "C",
+          "text": "₹3240"
+        },
+        {
+          "id": "D",
+          "text": "₹3385.8"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Interest = P[(1+r)^2−1] = ₹3385.8.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-08-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-08",
+      "subtopic": "Combined work",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A completes a task in 10 hours and B in 20 hours. How long working together at constant rates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6.67 hours"
+        },
+        {
+          "id": "B",
+          "text": "10.00 hours"
+        },
+        {
+          "id": "C",
+          "text": "15.00 hours"
+        },
+        {
+          "id": "D",
+          "text": "20.00 hours"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Combined rate = 1/10+1/20 = 3/20 tasks/hour; time = 20/3 hours (rounded).",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-09-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-09",
+      "subtopic": "Average speed",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A car travels equal distances at 50 and 100 km/h. Average speed to two decimals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100.00 km/h"
+        },
+        {
+          "id": "B",
+          "text": "66.67 km/h"
+        },
+        {
+          "id": "C",
+          "text": "50.00 km/h"
+        },
+        {
+          "id": "D",
+          "text": "75.00 km/h"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "For equal distances use harmonic mean: 2×50×100/(50+100) = 66.67.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-10-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-10",
+      "subtopic": "Simultaneous equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "If x+y=16 and 2x−y=5, what is x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Add equations to obtain 3x=21; x=7.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-11-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-11",
+      "subtopic": "Linear functions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "For f(x)=6x+9, find f(7).",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "51"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "33"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Substitute x=7: 6×7+9=51.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-12-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-12",
+      "subtopic": "Arithmetic progressions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "An arithmetic sequence begins 8, 15, 22. What is term 14?",
+      "options": [
+        {
+          "id": "A",
+          "text": "99"
+        },
+        {
+          "id": "B",
+          "text": "92"
+        },
+        {
+          "id": "C",
+          "text": "106"
+        },
+        {
+          "id": "D",
+          "text": "98"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "a_n = a+(n−1)d = 8+(14−1)×7.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-13-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-13",
+      "subtopic": "Right triangles",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A right triangle has perpendicular sides 18 cm and 24 cm. Hypotenuse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 cm"
+        },
+        {
+          "id": "B",
+          "text": "36 cm"
+        },
+        {
+          "id": "C",
+          "text": "42 cm"
+        },
+        {
+          "id": "D",
+          "text": "30 cm"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Pythagoras: √(18²+24²) = 30.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-14-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-14",
+      "subtopic": "Volume",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A rectangular tank is 14 m long, 9 m wide and 7 m high. Capacity in cubic metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "574"
+        },
+        {
+          "id": "B",
+          "text": "126"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "882"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Volume = length × width × height = 882 m³.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-15-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-15",
+      "subtopic": "Combinations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How many distinct unordered two-person committees can be selected from 9 students?",
+      "options": [
+        {
+          "id": "A",
+          "text": "72"
+        },
+        {
+          "id": "B",
+          "text": "81"
+        },
+        {
+          "id": "C",
+          "text": "37"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "C(9,2) = 9×8/2 = 36.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-16-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-16",
+      "subtopic": "Conditional probability",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A bag has 7 red and 9 blue balls. Draw two without replacement. Probability both are red?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7/40"
+        },
+        {
+          "id": "B",
+          "text": "7/16"
+        },
+        {
+          "id": "C",
+          "text": "3/10"
+        },
+        {
+          "id": "D",
+          "text": "49/256"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "P = (7/16)×(6/15) = 7/40.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-17-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-17",
+      "subtopic": "Mean",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Find the mean of 9, 11, 13, 15, 17.",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Sum = 65; divide by 5 to obtain 13.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-18-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-18",
+      "subtopic": "Differentiation",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "christ",
+        "jgu"
+      ],
+      "origin": "original-practice",
+      "prompt": "If C(x)=6x²+7x+10, what is C′(8)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "103"
+        },
+        {
+          "id": "B",
+          "text": "55"
+        },
+        {
+          "id": "C",
+          "text": "113"
+        },
+        {
+          "id": "D",
+          "text": "96"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "C′(x)=12x+7. At x=8, this equals 103.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-19-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-19",
+      "subtopic": "Equilibrium equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Demand Qd=46−P; supply Qs=18+P. Find equilibrium price P.",
+      "options": [
+        {
+          "id": "A",
+          "text": "64"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Equate demand and supply: 46−P=18+P; 2P=28, so P=14.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-20-mcq-005",
+      "type": "mcq",
+      "topicId": "QNT-20",
+      "subtopic": "Estimation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A town has approximately 40,000 residents. About 40% use a bus daily. Estimate the number of daily bus users.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16,000"
+        },
+        {
+          "id": "B",
+          "text": "8,000"
+        },
+        {
+          "id": "C",
+          "text": "40,000"
+        },
+        {
+          "id": "D",
+          "text": "32,000"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Estimated users = 40,000 × 40/100 ≈ 16,000. Assumes one count per user.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-01-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-01",
+      "subtopic": "HCF and LCM",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Two buses depart together. They depart again every 27 and 28 minutes respectively. When will they next depart together?",
+      "options": [
+        {
+          "id": "A",
+          "text": "55 minutes"
+        },
+        {
+          "id": "B",
+          "text": "756 minutes"
+        },
+        {
+          "id": "C",
+          "text": "1 minutes"
+        },
+        {
+          "id": "D",
+          "text": "783 minutes"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Find LCM(27, 28) = 27 × 28 / 1 = 756.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-02-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-02",
+      "subtopic": "Exponents",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Evaluate 2^8 × 2^7 ÷ 2^6.",
+      "options": [
+        {
+          "id": "A",
+          "text": "512"
+        },
+        {
+          "id": "B",
+          "text": "1024"
+        },
+        {
+          "id": "C",
+          "text": "32768"
+        },
+        {
+          "id": "D",
+          "text": "256"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Add exponents when multiplying and subtract when dividing: 2^(8+7−6) = 512.",
+      "method": "authored"
+    },
+    {
+      "id": "QNT-03-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-03",
+      "subtopic": "Successive changes",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A price of ₹700 rises by 35% and then falls by 35%. Final price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹700"
+        },
+        {
+          "id": "B",
+          "text": "₹614.25"
+        },
+        {
+          "id": "C",
+          "text": "₹455"
+        },
+        {
+          "id": "D",
+          "text": "₹945"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Final price = 700 × (1+35/100) × (1−35/100) = ₹614.25.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-04-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-04",
+      "subtopic": "Ratio",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹180 is divided in the ratio 7:8. What is the smaller share?",
+      "options": [
+        {
+          "id": "A",
+          "text": "84"
+        },
+        {
+          "id": "B",
+          "text": "96"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "70"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Total ratio units = 15; each unit is ₹12, so smaller share is ₹84.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-05-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-05",
+      "subtopic": "Weighted average",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "20 students average 55 marks and 40 students average 85. Combined mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70"
+        },
+        {
+          "id": "B",
+          "text": "85"
+        },
+        {
+          "id": "C",
+          "text": "75"
+        },
+        {
+          "id": "D",
+          "text": "55"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Weighted mean = (20×55+40×85)/60 = 75.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-06-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-06",
+      "subtopic": "Markup and discount",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A product costing ₹900 is marked up 50% and discounted 20%. What is profit as a percentage of cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "21%"
+        },
+        {
+          "id": "D",
+          "text": "23%"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Selling price = 900×1.5×0.8 = ₹1080; profit rate = 20%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-07-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-07",
+      "subtopic": "Compound interest",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "₹20,000 earns 10% compound interest annually for 2 years. How much interest is earned?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹24200"
+        },
+        {
+          "id": "B",
+          "text": "₹4000"
+        },
+        {
+          "id": "C",
+          "text": "₹2000"
+        },
+        {
+          "id": "D",
+          "text": "₹4200"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Interest = P[(1+r)^2−1] = ₹4200.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-08-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-08",
+      "subtopic": "Combined work",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A completes a task in 11 hours and B in 22 hours. How long working together at constant rates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11.00 hours"
+        },
+        {
+          "id": "B",
+          "text": "16.50 hours"
+        },
+        {
+          "id": "C",
+          "text": "22.00 hours"
+        },
+        {
+          "id": "D",
+          "text": "7.33 hours"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Combined rate = 1/11+1/22 = 3/22 tasks/hour; time = 22/3 hours (rounded).",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-09-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-09",
+      "subtopic": "Average speed",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A car travels equal distances at 55 and 110 km/h. Average speed to two decimals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "110.00 km/h"
+        },
+        {
+          "id": "B",
+          "text": "82.50 km/h"
+        },
+        {
+          "id": "C",
+          "text": "55.00 km/h"
+        },
+        {
+          "id": "D",
+          "text": "73.33 km/h"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "For equal distances use harmonic mean: 2×55×110/(55+110) = 73.33.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-10-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-10",
+      "subtopic": "Simultaneous equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "If x+y=18 and 2x−y=6, what is x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Add equations to obtain 3x=24; x=8.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-11-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-11",
+      "subtopic": "Linear functions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "For f(x)=7x+10, find f(8).",
+      "options": [
+        {
+          "id": "A",
+          "text": "66"
+        },
+        {
+          "id": "B",
+          "text": "46"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "56"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Substitute x=8: 7×8+10=66.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-12-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-12",
+      "subtopic": "Arithmetic progressions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "An arithmetic sequence begins 9, 17, 25. What is term 15?",
+      "options": [
+        {
+          "id": "A",
+          "text": "129"
+        },
+        {
+          "id": "B",
+          "text": "121"
+        },
+        {
+          "id": "C",
+          "text": "113"
+        },
+        {
+          "id": "D",
+          "text": "120"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "a_n = a+(n−1)d = 9+(15−1)×8.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-13-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-13",
+      "subtopic": "Right triangles",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A right triangle has perpendicular sides 21 cm and 28 cm. Hypotenuse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35 cm"
+        },
+        {
+          "id": "B",
+          "text": "7 cm"
+        },
+        {
+          "id": "C",
+          "text": "49 cm"
+        },
+        {
+          "id": "D",
+          "text": "42 cm"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Pythagoras: √(21²+28²) = 35.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-14-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-14",
+      "subtopic": "Volume",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A rectangular tank is 15 m long, 10 m wide and 8 m high. Capacity in cubic metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "150"
+        },
+        {
+          "id": "B",
+          "text": "700"
+        },
+        {
+          "id": "C",
+          "text": "1200"
+        },
+        {
+          "id": "D",
+          "text": "33"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Volume = length × width × height = 1200 m³.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-15-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-15",
+      "subtopic": "Combinations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How many distinct unordered two-person committees can be selected from 10 students?",
+      "options": [
+        {
+          "id": "A",
+          "text": "46"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "100"
+        },
+        {
+          "id": "D",
+          "text": "90"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "C(10,2) = 10×9/2 = 45.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-16-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-16",
+      "subtopic": "Conditional probability",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A bag has 8 red and 10 blue balls. Draw two without replacement. Probability both are red?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/17"
+        },
+        {
+          "id": "B",
+          "text": "28/153"
+        },
+        {
+          "id": "C",
+          "text": "4/9"
+        },
+        {
+          "id": "D",
+          "text": "16/81"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "P = (8/18)×(7/17) = 28/153.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-17-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-17",
+      "subtopic": "Mean",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Find the mean of 10, 12, 14, 16, 18.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Sum = 70; divide by 5 to obtain 14.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-18-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-18",
+      "subtopic": "Differentiation",
+      "difficulty": "advanced",
+      "universities": [
+        "ashoka",
+        "krea",
+        "christ",
+        "jgu"
+      ],
+      "origin": "original-practice",
+      "prompt": "If C(x)=7x²+8x+10, what is C′(9)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "144"
+        },
+        {
+          "id": "B",
+          "text": "126"
+        },
+        {
+          "id": "C",
+          "text": "71"
+        },
+        {
+          "id": "D",
+          "text": "134"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "C′(x)=14x+8. At x=9, this equals 134.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-19-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-19",
+      "subtopic": "Equilibrium equations",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Demand Qd=50−P; supply Qs=20+P. Find equilibrium price P.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "70"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Equate demand and supply: 50−P=20+P; 2P=30, so P=15.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-20-mcq-006",
+      "type": "mcq",
+      "topicId": "QNT-20",
+      "subtopic": "Estimation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A town has approximately 45,000 residents. About 45% use a bus daily. Estimate the number of daily bus users.",
+      "options": [
+        {
+          "id": "A",
+          "text": "40,500"
+        },
+        {
+          "id": "B",
+          "text": "45,000"
+        },
+        {
+          "id": "C",
+          "text": "10,125"
+        },
+        {
+          "id": "D",
+          "text": "20,250"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Estimated users = 45,000 × 45/100 ≈ 20,250. Assumes one count per user.",
+      "method": "computed-template"
+    },
+    {
+      "id": "QNT-01-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-01",
+      "subtopic": "Divisibility",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the HCF × LCM identity for two positive integers?",
+      "answer": "HCF(a,b) × LCM(a,b) = a×b."
+    },
+    {
+      "id": "QNT-02-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-02",
+      "subtopic": "Exponents",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you multiply and divide powers with the same base?",
+      "answer": "Multiply: add exponents. Divide: subtract exponents, provided the base is nonzero."
+    },
+    {
+      "id": "QNT-03-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-03",
+      "subtopic": "Percentages",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why do a 20% rise and a 20% fall not cancel?",
+      "answer": "They act on different bases: 1.2×0.8=0.96, a net 4% fall."
+    },
+    {
+      "id": "QNT-04-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-04",
+      "subtopic": "Ratios",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you divide an amount in ratio a:b?",
+      "answer": "Allocate a/(a+b) and b/(a+b) of the total respectively."
+    },
+    {
+      "id": "QNT-05-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-05",
+      "subtopic": "Weighted mean",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "When do you need a weighted average?",
+      "answer": "When observations or groups have different weights: sum(weight×value)/sum(weights)."
+    },
+    {
+      "id": "QNT-06-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-06",
+      "subtopic": "Margins",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish markup and profit margin.",
+      "answer": "Markup is profit divided by cost; margin is profit divided by selling price."
+    },
+    {
+      "id": "QNT-07-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-07",
+      "subtopic": "Compounding",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the compound amount formula?",
+      "answer": "A=P(1+r/n)^(nt), where r is the annual decimal rate, n compounding periods per year and t years."
+    },
+    {
+      "id": "QNT-08-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-08",
+      "subtopic": "Work rates",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you combine independent work rates?",
+      "answer": "Add rates measured in tasks per unit time, then take the reciprocal for time to finish one task."
+    },
+    {
+      "id": "QNT-09-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-09",
+      "subtopic": "Speed",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "When is average speed the harmonic mean of two speeds?",
+      "answer": "When the distances travelled at each speed are equal. Otherwise use total distance/total time."
+    },
+    {
+      "id": "QNT-10-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-10",
+      "subtopic": "Equations",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is elimination in simultaneous equations?",
+      "answer": "Add or subtract suitably scaled equations to remove one unknown, solve the remaining one, and substitute back."
+    },
+    {
+      "id": "QNT-11-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-11",
+      "subtopic": "Slope",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How is slope calculated?",
+      "answer": "Change in vertical coordinate divided by change in horizontal coordinate, provided the latter is nonzero."
+    },
+    {
+      "id": "QNT-12-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-12",
+      "subtopic": "Sequences",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the nth term of an AP?",
+      "answer": "a+(n−1)d, where a is the first term and d the common difference."
+    },
+    {
+      "id": "QNT-13-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-13",
+      "subtopic": "Geometry",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "State the Pythagorean theorem.",
+      "answer": "In a right triangle with legs a,b and hypotenuse c: a²+b²=c²."
+    },
+    {
+      "id": "QNT-14-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-14",
+      "subtopic": "Mensuration",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the volume of a cylinder?",
+      "answer": "πr²h, where r is the radius and h the perpendicular height."
+    },
+    {
+      "id": "QNT-15-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-15",
+      "subtopic": "Counting",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the difference between permutations and combinations?",
+      "answer": "Permutations count ordered arrangements; combinations count unordered selections."
+    },
+    {
+      "id": "QNT-16-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-16",
+      "subtopic": "Probability",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is conditional probability?",
+      "answer": "P(A given B)=P(A∩B)/P(B), provided P(B)>0."
+    },
+    {
+      "id": "QNT-17-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-17",
+      "subtopic": "Statistics",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is median useful for skewed income data?",
+      "answer": "It is less sensitive to extreme high incomes than the arithmetic mean."
+    },
+    {
+      "id": "QNT-18-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-18",
+      "subtopic": "Calculus",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What does a derivative represent?",
+      "answer": "Instantaneous rate of change or local slope; e.g., marginal cost is the derivative of total cost in a continuous model."
+    },
+    {
+      "id": "QNT-19-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-19",
+      "subtopic": "Economics",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you solve a linear market equilibrium?",
+      "answer": "Equate quantity demanded to quantity supplied, solve for price, then substitute to obtain quantity."
+    },
+    {
+      "id": "QNT-20-flashcard-001",
+      "type": "flashcard",
+      "topicId": "QNT-20",
+      "subtopic": "Estimation",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is a Fermi estimate?",
+      "answer": "A rough numerical estimate built from explicit assumptions and simple component calculations; test sensitivity to assumptions."
+    }
+  ]
+}

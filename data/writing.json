@@ -1,0 +1,850 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "updatedOn": "2026-12-01",
+  "domain": "WRT",
+  "items": [
+    {
+      "id": "WRT-01-essay-001",
+      "type": "essay",
+      "topicId": "WRT-01",
+      "subtopic": "Argument",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Should economic growth take precedence over environmental protection?",
+      "talkingPoints": [
+        "Define growth and sustainability",
+        "Argue for development and jobs",
+        "Examine pollution, climate risk and long-run productivity",
+        "Compare regulation, innovation and transitional costs"
+      ],
+      "evaluationCriteria": [
+        "A nuanced thesis",
+        "Balanced evidence",
+        "Feasible synthesis"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-01-essay-002",
+      "type": "essay",
+      "topicId": "WRT-01",
+      "subtopic": "Argument",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Should university education be free for everyone?",
+      "talkingPoints": [
+        "Distinguish universal access from zero tuition",
+        "Discuss positive externalities and opportunity",
+        "Consider fiscal burden and targeting",
+        "Compare scholarships and public provision"
+      ],
+      "evaluationCriteria": [
+        "Clear definition",
+        "Counterargument",
+        "Conditional conclusion"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-02-essay-001",
+      "type": "essay",
+      "topicId": "WRT-02",
+      "subtopic": "Analysis",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why can technological progress coexist with rising inequality?",
+      "talkingPoints": [
+        "Explain productivity and distribution separately",
+        "Discuss skill premiums and ownership",
+        "Consider diffusion and education",
+        "Avoid deterministic claims"
+      ],
+      "evaluationCriteria": [
+        "Causal mechanisms",
+        "Examples",
+        "Limitations"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-02-essay-002",
+      "type": "essay",
+      "topicId": "WRT-02",
+      "subtopic": "Analysis",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why do some cities grow rapidly while others stagnate?",
+      "talkingPoints": [
+        "Discuss agglomeration and infrastructure",
+        "Consider institutions and human capital",
+        "Recognize congestion and affordability",
+        "Identify relevant evidence"
+      ],
+      "evaluationCriteria": [
+        "Multi-factor reasoning",
+        "Trade-offs",
+        "Evidence awareness"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-03-essay-001",
+      "type": "essay",
+      "topicId": "WRT-03",
+      "subtopic": "Policy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Can raising interest rates solve inflation caused by food shortages?",
+      "talkingPoints": [
+        "Differentiate supply and demand shocks",
+        "Explain monetary transmission",
+        "Consider expectations and credibility",
+        "Compare supply-side interventions"
+      ],
+      "evaluationCriteria": [
+        "Economic precision",
+        "Policy limits",
+        "Practical alternatives"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-03-essay-002",
+      "type": "essay",
+      "topicId": "WRT-03",
+      "subtopic": "Policy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Should India prioritize job creation over maximizing GDP growth?",
+      "talkingPoints": [
+        "Clarify relationship between objectives",
+        "Discuss sectoral composition and labour productivity",
+        "Consider quality of work",
+        "Identify complementary policies"
+      ],
+      "evaluationCriteria": [
+        "Conceptual clarity",
+        "Policy trade-offs",
+        "Nuanced position"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-04-essay-001",
+      "type": "essay",
+      "topicId": "WRT-04",
+      "subtopic": "Ethics",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Is it fair to charge higher prices during shortages?",
+      "talkingPoints": [
+        "Discuss incentives to supply and conserve",
+        "Examine affordability and market power",
+        "Compare price ceilings and targeted aid",
+        "State a conditional judgment"
+      ],
+      "evaluationCriteria": [
+        "Fair treatment of both sides",
+        "Economic reasoning",
+        "Specific conditions"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-04-essay-002",
+      "type": "essay",
+      "topicId": "WRT-04",
+      "subtopic": "Society",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Does equal opportunity require unequal public spending?",
+      "talkingPoints": [
+        "Distinguish equality of resources and outcomes",
+        "Consider different starting disadvantages",
+        "Discuss targeting and public service access",
+        "Recognize implementation challenges"
+      ],
+      "evaluationCriteria": [
+        "Clear distinctions",
+        "Examples",
+        "Balanced conclusion"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-05-essay-001",
+      "type": "essay",
+      "topicId": "WRT-05",
+      "subtopic": "Technology",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Will artificial intelligence create more jobs than it destroys?",
+      "talkingPoints": [
+        "Distinguish task and job effects",
+        "Discuss productivity, demand and new occupations",
+        "Consider transition costs and education",
+        "Explain uncertainty"
+      ],
+      "evaluationCriteria": [
+        "Mechanisms",
+        "Counterargument",
+        "Conditional conclusion"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-05-essay-002",
+      "type": "essay",
+      "topicId": "WRT-05",
+      "subtopic": "Technology",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Should social media platforms be responsible for the content they distribute?",
+      "talkingPoints": [
+        "Define scope of responsibility",
+        "Consider speech and harm",
+        "Discuss incentives and moderation costs",
+        "Compare proportional safeguards"
+      ],
+      "evaluationCriteria": [
+        "Multiple stakeholders",
+        "Feasible trade-offs",
+        "Avoid sweeping claims"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-06-essay-001",
+      "type": "essay",
+      "topicId": "WRT-06",
+      "subtopic": "Abstract",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Is more choice always better?",
+      "talkingPoints": [
+        "Discuss autonomy and variety",
+        "Consider choice overload, information costs and inequality",
+        "Use economic or everyday examples",
+        "Distinguish context"
+      ],
+      "evaluationCriteria": [
+        "Interpret prompt",
+        "Original examples",
+        "Qualification"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-06-essay-002",
+      "type": "essay",
+      "topicId": "WRT-06",
+      "subtopic": "Abstract",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Can failure be more valuable than success?",
+      "talkingPoints": [
+        "Define value in terms of learning",
+        "Discuss feedback and experimentation",
+        "Recognize costs and preventable failure",
+        "Conclude with conditions"
+      ],
+      "evaluationCriteria": [
+        "Reflection",
+        "Logical progression",
+        "Counterargument"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-07-essay-001",
+      "type": "essay",
+      "topicId": "WRT-07",
+      "subtopic": "Source-based",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "A town reports higher bus ridership after lowering fares but unchanged congestion. What can be concluded?",
+      "talkingPoints": [
+        "Separate observations from causal claims",
+        "Consider substitution from walking or other transit",
+        "Discuss route capacity and traffic growth",
+        "Propose additional data"
+      ],
+      "evaluationCriteria": [
+        "Evidence discipline",
+        "Alternative explanations",
+        "Clear conclusion"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-07-essay-002",
+      "type": "essay",
+      "topicId": "WRT-07",
+      "subtopic": "Source-based",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "A report finds higher household incomes and higher housing rents in the same city. Assess whether living standards improved.",
+      "talkingPoints": [
+        "Distinguish nominal and real income",
+        "Consider renters versus owners",
+        "Discuss household budget shares",
+        "Request distributional evidence"
+      ],
+      "evaluationCriteria": [
+        "Source interpretation",
+        "No unwarranted inference",
+        "Specific evidence needs"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-08-essay-001",
+      "type": "essay",
+      "topicId": "WRT-08",
+      "subtopic": "Reflection",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Describe a time you changed your opinion because of evidence.",
+      "talkingPoints": [
+        "Use a genuine experience",
+        "State initial belief and evidence",
+        "Explain the reasoning change",
+        "Reflect on remaining uncertainty"
+      ],
+      "evaluationCriteria": [
+        "Authenticity",
+        "Intellectual openness",
+        "Specific evidence"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-08-essay-002",
+      "type": "essay",
+      "topicId": "WRT-08",
+      "subtopic": "Reflection",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "What does intellectual curiosity mean in your own life?",
+      "talkingPoints": [
+        "Choose a genuine question",
+        "Explain how you investigated it",
+        "Describe what surprised you",
+        "Identify what remains unknown"
+      ],
+      "evaluationCriteria": [
+        "Personal specificity",
+        "Reflection",
+        "Avoid fabricated experiences"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-10-essay-001",
+      "type": "essay",
+      "topicId": "WRT-10",
+      "subtopic": "Writing mechanics",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Write a clear argument about whether school uniforms should be mandatory.",
+      "talkingPoints": [
+        "Define purpose",
+        "Present one claim per paragraph",
+        "Include a counterargument",
+        "Conclude without introducing a new premise"
+      ],
+      "evaluationCriteria": [
+        "Thesis",
+        "Coherence",
+        "Precision"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-10-essay-002",
+      "type": "essay",
+      "topicId": "WRT-10",
+      "subtopic": "Writing mechanics",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "flame",
+        "krea",
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Explain an economic concept to a reader with no background in Economics.",
+      "talkingPoints": [
+        "Define concept in plain English",
+        "Use a concrete example",
+        "Explain why it matters",
+        "State an important limitation"
+      ],
+      "evaluationCriteria": [
+        "Accessibility",
+        "Accuracy",
+        "Conciseness"
+      ],
+      "suggestedSeconds": 1800,
+      "framework": "Thesis → two or three arguments → strongest counterargument → qualified conclusion",
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-09-micro-presentation-001",
+      "type": "micro-presentation",
+      "topicId": "WRT-09",
+      "subtopic": "Extempore",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ",
+        "ashoka",
+        "krea",
+        "flame",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Is GDP an adequate measure of progress?",
+      "talkingPoints": [
+        "Define GDP",
+        "Explain what it captures",
+        "Identify welfare omissions",
+        "Offer complementary indicators"
+      ],
+      "framework": "Position → reason → example → conclusion",
+      "suggestedSeconds": 90,
+      "evaluationCriteria": [
+        "Clear opening",
+        "Logical structure",
+        "Relevant example",
+        "Concise conclusion"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-09-micro-presentation-002",
+      "type": "micro-presentation",
+      "topicId": "WRT-09",
+      "subtopic": "Extempore",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ",
+        "ashoka",
+        "krea",
+        "flame",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Should public transport be free?",
+      "talkingPoints": [
+        "State objective",
+        "Consider affordability and ridership",
+        "Discuss funding and capacity",
+        "Compare targeted discounts"
+      ],
+      "framework": "Position → reason → example → conclusion",
+      "suggestedSeconds": 90,
+      "evaluationCriteria": [
+        "Clear opening",
+        "Logical structure",
+        "Relevant example",
+        "Concise conclusion"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-09-micro-presentation-003",
+      "type": "micro-presentation",
+      "topicId": "WRT-09",
+      "subtopic": "Extempore",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ",
+        "ashoka",
+        "krea",
+        "flame",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why do prices rise?",
+      "talkingPoints": [
+        "Define inflation",
+        "Explain demand and supply factors",
+        "Give a concrete example",
+        "Mention measurement and policy"
+      ],
+      "framework": "Position → reason → example → conclusion",
+      "suggestedSeconds": 90,
+      "evaluationCriteria": [
+        "Clear opening",
+        "Logical structure",
+        "Relevant example",
+        "Concise conclusion"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-09-micro-presentation-004",
+      "type": "micro-presentation",
+      "topicId": "WRT-09",
+      "subtopic": "Extempore",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ",
+        "ashoka",
+        "krea",
+        "flame",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Can India benefit from a demographic dividend?",
+      "talkingPoints": [
+        "Define demographic dividend",
+        "Explain employment and productivity mechanisms",
+        "Discuss education and health",
+        "Give a conditional conclusion"
+      ],
+      "framework": "Position → reason → example → conclusion",
+      "suggestedSeconds": 90,
+      "evaluationCriteria": [
+        "Clear opening",
+        "Logical structure",
+        "Relevant example",
+        "Concise conclusion"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-09-micro-presentation-005",
+      "type": "micro-presentation",
+      "topicId": "WRT-09",
+      "subtopic": "Extempore",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ",
+        "ashoka",
+        "krea",
+        "flame",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Do digital payments improve financial inclusion?",
+      "talkingPoints": [
+        "Explain transaction costs",
+        "Discuss access and convenience",
+        "Consider fraud and digital divide",
+        "Recommend safeguards"
+      ],
+      "framework": "Position → reason → example → conclusion",
+      "suggestedSeconds": 90,
+      "evaluationCriteria": [
+        "Clear opening",
+        "Logical structure",
+        "Relevant example",
+        "Concise conclusion"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-09-micro-presentation-006",
+      "type": "micro-presentation",
+      "topicId": "WRT-09",
+      "subtopic": "Extempore",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ",
+        "ashoka",
+        "krea",
+        "flame",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How does climate change affect the economy?",
+      "talkingPoints": [
+        "Discuss agricultural and infrastructure risks",
+        "Explain productivity and fiscal effects",
+        "Consider adaptation and mitigation",
+        "Conclude on costs and benefits"
+      ],
+      "framework": "Position → reason → example → conclusion",
+      "suggestedSeconds": 90,
+      "evaluationCriteria": [
+        "Clear opening",
+        "Logical structure",
+        "Relevant example",
+        "Concise conclusion"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-09-micro-presentation-007",
+      "type": "micro-presentation",
+      "topicId": "WRT-09",
+      "subtopic": "Extempore",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ",
+        "ashoka",
+        "krea",
+        "flame",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Is competition always good for consumers?",
+      "talkingPoints": [
+        "Explain price and innovation benefits",
+        "Consider natural monopoly and destructive incentives",
+        "Discuss regulation",
+        "State context-dependent judgment"
+      ],
+      "framework": "Position → reason → example → conclusion",
+      "suggestedSeconds": 90,
+      "evaluationCriteria": [
+        "Clear opening",
+        "Logical structure",
+        "Relevant example",
+        "Concise conclusion"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-09-micro-presentation-008",
+      "type": "micro-presentation",
+      "topicId": "WRT-09",
+      "subtopic": "Extempore",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ",
+        "ashoka",
+        "krea",
+        "flame",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is data literacy important for economic policy?",
+      "talkingPoints": [
+        "Explain measurement and evidence",
+        "Discuss correlation versus causation",
+        "Give an example",
+        "Mention uncertainty and bias"
+      ],
+      "framework": "Position → reason → example → conclusion",
+      "suggestedSeconds": 90,
+      "evaluationCriteria": [
+        "Clear opening",
+        "Logical structure",
+        "Relevant example",
+        "Concise conclusion"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-09-micro-presentation-009",
+      "type": "micro-presentation",
+      "topicId": "WRT-09",
+      "subtopic": "Extempore",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ",
+        "ashoka",
+        "krea",
+        "flame",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What makes an effective public policy?",
+      "talkingPoints": [
+        "Define objective",
+        "Identify target group and mechanism",
+        "Assess costs and outcomes",
+        "Discuss evaluation"
+      ],
+      "framework": "Position → reason → example → conclusion",
+      "suggestedSeconds": 90,
+      "evaluationCriteria": [
+        "Clear opening",
+        "Logical structure",
+        "Relevant example",
+        "Concise conclusion"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    },
+    {
+      "id": "WRT-09-micro-presentation-010",
+      "type": "micro-presentation",
+      "topicId": "WRT-09",
+      "subtopic": "Extempore",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ",
+        "ashoka",
+        "krea",
+        "flame",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How can schools prepare students for AI-driven changes?",
+      "talkingPoints": [
+        "Discuss foundational knowledge and judgment",
+        "Explain technical and communication skills",
+        "Consider access differences",
+        "Suggest practical learning"
+      ],
+      "framework": "Position → reason → example → conclusion",
+      "suggestedSeconds": 90,
+      "evaluationCriteria": [
+        "Clear opening",
+        "Logical structure",
+        "Relevant example",
+        "Concise conclusion"
+      ],
+      "practiceTimingNote": "Suggested practice duration; not an official assessment timing."
+    }
+  ]
+}

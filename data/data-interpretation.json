@@ -1,0 +1,1711 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "updatedOn": "2026-12-01",
+  "domain": "DAT",
+  "items": [
+    {
+      "id": "DAT-01-mcq-001",
+      "type": "mcq",
+      "topicId": "DAT-01",
+      "subtopic": "Tables",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Factory 1: What is the percentage output growth from 2023 to 2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "27.00%"
+        },
+        {
+          "id": "B",
+          "text": "16.67%"
+        },
+        {
+          "id": "C",
+          "text": "20.00%"
+        },
+        {
+          "id": "D",
+          "text": "50.00%"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Growth = (120−100)/100×100 = 20.00%.",
+      "stimulus": {
+        "title": "Synthetic production data (units)",
+        "columns": [
+          "Year",
+          "Output"
+        ],
+        "rows": [
+          [
+            "2023",
+            100
+          ],
+          [
+            "2024",
+            120
+          ],
+          [
+            "2025",
+            150
+          ]
+        ],
+        "synthetic": true
+      },
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-02-mcq-001",
+      "type": "mcq",
+      "topicId": "DAT-02",
+      "subtopic": "Budget chart",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Budget scenario 1: What share of the budget is allocated to Health?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10.00%"
+        },
+        {
+          "id": "B",
+          "text": "40.00%"
+        },
+        {
+          "id": "C",
+          "text": "20.00%"
+        },
+        {
+          "id": "D",
+          "text": "30.00%"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Health share = 40/100×100 = 40.00%.",
+      "stimulus": {
+        "title": "Synthetic annual budget (₹ lakh)",
+        "columns": [
+          "Category",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Health",
+            40
+          ],
+          [
+            "Education",
+            30
+          ],
+          [
+            "Transport",
+            20
+          ],
+          [
+            "Other",
+            10
+          ]
+        ],
+        "visualization": "bar",
+        "synthetic": true
+      },
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-03-mcq-001",
+      "type": "mcq",
+      "topicId": "DAT-03",
+      "subtopic": "Caselets",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A survey of 180 households finds 80 urban households and 100 rural households. Half the urban and 20% of the rural households use a service. How many use it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "180"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Users = 80/2 + 100/5 = 60.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-04-mcq-001",
+      "type": "mcq",
+      "topicId": "DAT-04",
+      "subtopic": "Real income",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "In a synthetic economy nominal income rises from 1000 to 1100, while the price index rises from 100 to 110. What is real income growth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20.00%"
+        },
+        {
+          "id": "B",
+          "text": "-7.00%"
+        },
+        {
+          "id": "C",
+          "text": "10.00%"
+        },
+        {
+          "id": "D",
+          "text": "0.00%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Real growth = (1100/1000)/1.10−1 = 0.00%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-05-mcq-001",
+      "type": "mcq",
+      "topicId": "DAT-05",
+      "subtopic": "Index numbers",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A commodity costs ₹40 in the base year and ₹50 in the current year. What is its price index with base=100?",
+      "options": [
+        {
+          "id": "A",
+          "text": "125.00"
+        },
+        {
+          "id": "B",
+          "text": "130.00"
+        },
+        {
+          "id": "C",
+          "text": "25.00"
+        },
+        {
+          "id": "D",
+          "text": "80.00"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Price index = current/base × 100 = 50/40×100.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-01-mcq-002",
+      "type": "mcq",
+      "topicId": "DAT-01",
+      "subtopic": "Tables",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Factory 2: What is the percentage output growth from 2023 to 2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "32.00%"
+        },
+        {
+          "id": "B",
+          "text": "20.00%"
+        },
+        {
+          "id": "C",
+          "text": "58.33%"
+        },
+        {
+          "id": "D",
+          "text": "25.00%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Growth = (150−120)/120×100 = 25.00%.",
+      "stimulus": {
+        "title": "Synthetic production data (units)",
+        "columns": [
+          "Year",
+          "Output"
+        ],
+        "rows": [
+          [
+            "2023",
+            120
+          ],
+          [
+            "2024",
+            150
+          ],
+          [
+            "2025",
+            190
+          ]
+        ],
+        "synthetic": true
+      },
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-02-mcq-002",
+      "type": "mcq",
+      "topicId": "DAT-02",
+      "subtopic": "Budget chart",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Budget scenario 2: What share of the budget is allocated to Health?",
+      "options": [
+        {
+          "id": "A",
+          "text": "29.17%"
+        },
+        {
+          "id": "B",
+          "text": "20.83%"
+        },
+        {
+          "id": "C",
+          "text": "12.50%"
+        },
+        {
+          "id": "D",
+          "text": "37.50%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Health share = 45/120×100 = 37.50%.",
+      "stimulus": {
+        "title": "Synthetic annual budget (₹ lakh)",
+        "columns": [
+          "Category",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Health",
+            45
+          ],
+          [
+            "Education",
+            35
+          ],
+          [
+            "Transport",
+            25
+          ],
+          [
+            "Other",
+            15
+          ]
+        ],
+        "visualization": "bar",
+        "synthetic": true
+      },
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-03-mcq-002",
+      "type": "mcq",
+      "topicId": "DAT-03",
+      "subtopic": "Caselets",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A survey of 200 households finds 90 urban households and 110 rural households. Half the urban and 20% of the rural households use a service. How many use it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "67"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "200"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Users = 90/2 + 110/5 = 67.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-04-mcq-002",
+      "type": "mcq",
+      "topicId": "DAT-04",
+      "subtopic": "Real income",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "In a synthetic economy nominal income rises from 1100 to 1300, while the price index rises from 100 to 110. What is real income growth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.44%"
+        },
+        {
+          "id": "B",
+          "text": "18.18%"
+        },
+        {
+          "id": "C",
+          "text": "27.44%"
+        },
+        {
+          "id": "D",
+          "text": "7.44%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Real growth = (1300/1100)/1.10−1 = 7.44%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-05-mcq-002",
+      "type": "mcq",
+      "topicId": "DAT-05",
+      "subtopic": "Index numbers",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A commodity costs ₹50 in the base year and ₹60 in the current year. What is its price index with base=100?",
+      "options": [
+        {
+          "id": "A",
+          "text": "83.33"
+        },
+        {
+          "id": "B",
+          "text": "140.00"
+        },
+        {
+          "id": "C",
+          "text": "120.00"
+        },
+        {
+          "id": "D",
+          "text": "20.00"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Price index = current/base × 100 = 60/50×100.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-01-mcq-003",
+      "type": "mcq",
+      "topicId": "DAT-01",
+      "subtopic": "Tables",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Factory 3: What is the percentage output growth from 2023 to 2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "28.57%"
+        },
+        {
+          "id": "B",
+          "text": "22.22%"
+        },
+        {
+          "id": "C",
+          "text": "35.57%"
+        },
+        {
+          "id": "D",
+          "text": "64.29%"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Growth = (180−140)/140×100 = 28.57%.",
+      "stimulus": {
+        "title": "Synthetic production data (units)",
+        "columns": [
+          "Year",
+          "Output"
+        ],
+        "rows": [
+          [
+            "2023",
+            140
+          ],
+          [
+            "2024",
+            180
+          ],
+          [
+            "2025",
+            230
+          ]
+        ],
+        "synthetic": true
+      },
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-02-mcq-003",
+      "type": "mcq",
+      "topicId": "DAT-02",
+      "subtopic": "Budget chart",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Budget scenario 3: What share of the budget is allocated to Health?",
+      "options": [
+        {
+          "id": "A",
+          "text": "21.43%"
+        },
+        {
+          "id": "B",
+          "text": "28.57%"
+        },
+        {
+          "id": "C",
+          "text": "14.29%"
+        },
+        {
+          "id": "D",
+          "text": "35.71%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Health share = 50/140×100 = 35.71%.",
+      "stimulus": {
+        "title": "Synthetic annual budget (₹ lakh)",
+        "columns": [
+          "Category",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Health",
+            50
+          ],
+          [
+            "Education",
+            40
+          ],
+          [
+            "Transport",
+            30
+          ],
+          [
+            "Other",
+            20
+          ]
+        ],
+        "visualization": "bar",
+        "synthetic": true
+      },
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-03-mcq-003",
+      "type": "mcq",
+      "topicId": "DAT-03",
+      "subtopic": "Caselets",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A survey of 220 households finds 100 urban households and 120 rural households. Half the urban and 20% of the rural households use a service. How many use it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "220"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "74"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Users = 100/2 + 120/5 = 74.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-04-mcq-003",
+      "type": "mcq",
+      "topicId": "DAT-04",
+      "subtopic": "Real income",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "In a synthetic economy nominal income rises from 1200 to 1500, while the price index rises from 100 to 110. What is real income growth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25.00%"
+        },
+        {
+          "id": "B",
+          "text": "33.64%"
+        },
+        {
+          "id": "C",
+          "text": "6.64%"
+        },
+        {
+          "id": "D",
+          "text": "13.64%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Real growth = (1500/1200)/1.10−1 = 13.64%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-05-mcq-003",
+      "type": "mcq",
+      "topicId": "DAT-05",
+      "subtopic": "Index numbers",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A commodity costs ₹60 in the base year and ₹70 in the current year. What is its price index with base=100?",
+      "options": [
+        {
+          "id": "A",
+          "text": "116.67"
+        },
+        {
+          "id": "B",
+          "text": "85.71"
+        },
+        {
+          "id": "C",
+          "text": "16.67"
+        },
+        {
+          "id": "D",
+          "text": "150.00"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Price index = current/base × 100 = 70/60×100.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-01-mcq-004",
+      "type": "mcq",
+      "topicId": "DAT-01",
+      "subtopic": "Tables",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Factory 4: What is the percentage output growth from 2023 to 2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "31.25%"
+        },
+        {
+          "id": "B",
+          "text": "68.75%"
+        },
+        {
+          "id": "C",
+          "text": "23.81%"
+        },
+        {
+          "id": "D",
+          "text": "38.25%"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Growth = (210−160)/160×100 = 31.25%.",
+      "stimulus": {
+        "title": "Synthetic production data (units)",
+        "columns": [
+          "Year",
+          "Output"
+        ],
+        "rows": [
+          [
+            "2023",
+            160
+          ],
+          [
+            "2024",
+            210
+          ],
+          [
+            "2025",
+            270
+          ]
+        ],
+        "synthetic": true
+      },
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-02-mcq-004",
+      "type": "mcq",
+      "topicId": "DAT-02",
+      "subtopic": "Budget chart",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Budget scenario 4: What share of the budget is allocated to Health?",
+      "options": [
+        {
+          "id": "A",
+          "text": "21.88%"
+        },
+        {
+          "id": "B",
+          "text": "28.12%"
+        },
+        {
+          "id": "C",
+          "text": "34.38%"
+        },
+        {
+          "id": "D",
+          "text": "15.62%"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Health share = 55/160×100 = 34.38%.",
+      "stimulus": {
+        "title": "Synthetic annual budget (₹ lakh)",
+        "columns": [
+          "Category",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Health",
+            55
+          ],
+          [
+            "Education",
+            45
+          ],
+          [
+            "Transport",
+            35
+          ],
+          [
+            "Other",
+            25
+          ]
+        ],
+        "visualization": "bar",
+        "synthetic": true
+      },
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-03-mcq-004",
+      "type": "mcq",
+      "topicId": "DAT-03",
+      "subtopic": "Caselets",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A survey of 240 households finds 110 urban households and 130 rural households. Half the urban and 20% of the rural households use a service. How many use it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "81"
+        },
+        {
+          "id": "B",
+          "text": "26"
+        },
+        {
+          "id": "C",
+          "text": "240"
+        },
+        {
+          "id": "D",
+          "text": "55"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Users = 110/2 + 130/5 = 81.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-04-mcq-004",
+      "type": "mcq",
+      "topicId": "DAT-04",
+      "subtopic": "Real income",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "In a synthetic economy nominal income rises from 1300 to 1700, while the price index rises from 100 to 110. What is real income growth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "38.88%"
+        },
+        {
+          "id": "B",
+          "text": "18.88%"
+        },
+        {
+          "id": "C",
+          "text": "11.88%"
+        },
+        {
+          "id": "D",
+          "text": "30.77%"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Real growth = (1700/1300)/1.10−1 = 18.88%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-05-mcq-004",
+      "type": "mcq",
+      "topicId": "DAT-05",
+      "subtopic": "Index numbers",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A commodity costs ₹70 in the base year and ₹80 in the current year. What is its price index with base=100?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14.29"
+        },
+        {
+          "id": "B",
+          "text": "160.00"
+        },
+        {
+          "id": "C",
+          "text": "114.29"
+        },
+        {
+          "id": "D",
+          "text": "87.50"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Price index = current/base × 100 = 80/70×100.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-01-mcq-005",
+      "type": "mcq",
+      "topicId": "DAT-01",
+      "subtopic": "Tables",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Factory 5: What is the percentage output growth from 2023 to 2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "33.33%"
+        },
+        {
+          "id": "B",
+          "text": "72.22%"
+        },
+        {
+          "id": "C",
+          "text": "25.00%"
+        },
+        {
+          "id": "D",
+          "text": "40.33%"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Growth = (240−180)/180×100 = 33.33%.",
+      "stimulus": {
+        "title": "Synthetic production data (units)",
+        "columns": [
+          "Year",
+          "Output"
+        ],
+        "rows": [
+          [
+            "2023",
+            180
+          ],
+          [
+            "2024",
+            240
+          ],
+          [
+            "2025",
+            310
+          ]
+        ],
+        "synthetic": true
+      },
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-02-mcq-005",
+      "type": "mcq",
+      "topicId": "DAT-02",
+      "subtopic": "Budget chart",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Budget scenario 5: What share of the budget is allocated to Health?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16.67%"
+        },
+        {
+          "id": "B",
+          "text": "33.33%"
+        },
+        {
+          "id": "C",
+          "text": "22.22%"
+        },
+        {
+          "id": "D",
+          "text": "27.78%"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Health share = 60/180×100 = 33.33%.",
+      "stimulus": {
+        "title": "Synthetic annual budget (₹ lakh)",
+        "columns": [
+          "Category",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Health",
+            60
+          ],
+          [
+            "Education",
+            50
+          ],
+          [
+            "Transport",
+            40
+          ],
+          [
+            "Other",
+            30
+          ]
+        ],
+        "visualization": "bar",
+        "synthetic": true
+      },
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-03-mcq-005",
+      "type": "mcq",
+      "topicId": "DAT-03",
+      "subtopic": "Caselets",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A survey of 260 households finds 120 urban households and 140 rural households. Half the urban and 20% of the rural households use a service. How many use it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "60"
+        },
+        {
+          "id": "C",
+          "text": "260"
+        },
+        {
+          "id": "D",
+          "text": "88"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Users = 120/2 + 140/5 = 88.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-04-mcq-005",
+      "type": "mcq",
+      "topicId": "DAT-04",
+      "subtopic": "Real income",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "In a synthetic economy nominal income rises from 1400 to 1900, while the price index rises from 100 to 110. What is real income growth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16.38%"
+        },
+        {
+          "id": "B",
+          "text": "35.71%"
+        },
+        {
+          "id": "C",
+          "text": "23.38%"
+        },
+        {
+          "id": "D",
+          "text": "43.38%"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Real growth = (1900/1400)/1.10−1 = 23.38%.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-05-mcq-005",
+      "type": "mcq",
+      "topicId": "DAT-05",
+      "subtopic": "Index numbers",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A commodity costs ₹80 in the base year and ₹90 in the current year. What is its price index with base=100?",
+      "options": [
+        {
+          "id": "A",
+          "text": "170.00"
+        },
+        {
+          "id": "B",
+          "text": "12.50"
+        },
+        {
+          "id": "C",
+          "text": "88.89"
+        },
+        {
+          "id": "D",
+          "text": "112.50"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Price index = current/base × 100 = 90/80×100.",
+      "method": "computed-template"
+    },
+    {
+      "id": "DAT-06-mcq-001",
+      "type": "mcq",
+      "topicId": "DAT-06",
+      "subtopic": "Correlation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A scatter plot shows a strong negative association between two variables. What can be concluded?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One must cause the other"
+        },
+        {
+          "id": "B",
+          "text": "Higher values of one tend to accompany lower values of the other"
+        },
+        {
+          "id": "C",
+          "text": "Both variables are measured incorrectly"
+        },
+        {
+          "id": "D",
+          "text": "The association must be linear and perfect"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Negative association describes co-movement; it does not establish causation.",
+      "method": "authored"
+    },
+    {
+      "id": "DAT-06-mcq-002",
+      "type": "mcq",
+      "topicId": "DAT-06",
+      "subtopic": "Outliers",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "In incomes 20, 22, 24, 25, 300, which measure best describes a typical observation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Maximum"
+        },
+        {
+          "id": "B",
+          "text": "Median"
+        },
+        {
+          "id": "C",
+          "text": "Range"
+        },
+        {
+          "id": "D",
+          "text": "Sum"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Median is 24 and is resistant to the very high observation.",
+      "method": "authored"
+    },
+    {
+      "id": "DAT-07-mcq-001",
+      "type": "mcq",
+      "topicId": "DAT-07",
+      "subtopic": "Data sufficiency",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "To find the area of a rectangle, you know its perimeter is 30 cm. What additional fact suffices?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It has four sides"
+        },
+        {
+          "id": "B",
+          "text": "The colour is red"
+        },
+        {
+          "id": "C",
+          "text": "Its perimeter is 30 cm"
+        },
+        {
+          "id": "D",
+          "text": "The length is 8 cm"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Length 8 implies width 7 from 2(l+w)=30, so area is 56.",
+      "method": "authored"
+    },
+    {
+      "id": "DAT-07-mcq-002",
+      "type": "mcq",
+      "topicId": "DAT-07",
+      "subtopic": "Data sufficiency",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A group has 40 students. To find the proportion studying Economics, what further fact is sufficient?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The number of classrooms"
+        },
+        {
+          "id": "B",
+          "text": "The age of the oldest student"
+        },
+        {
+          "id": "C",
+          "text": "The number studying Economics"
+        },
+        {
+          "id": "D",
+          "text": "The total number of subjects offered"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The desired share is number studying Economics divided by 40.",
+      "method": "authored"
+    },
+    {
+      "id": "DAT-08-mcq-001",
+      "type": "mcq",
+      "topicId": "DAT-08",
+      "subtopic": "Chart literacy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A bar chart compares 100 and 102 using a vertical axis beginning at 99. Why could this mislead?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It proves both values are zero"
+        },
+        {
+          "id": "B",
+          "text": "It guarantees the values are false"
+        },
+        {
+          "id": "C",
+          "text": "It visually exaggerates the 2% difference"
+        },
+        {
+          "id": "D",
+          "text": "It removes all differences"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Bars encode magnitude by length; a truncated baseline can amplify relative visual differences.",
+      "method": "authored"
+    },
+    {
+      "id": "DAT-08-mcq-002",
+      "type": "mcq",
+      "topicId": "DAT-08",
+      "subtopic": "Base effects",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Growth falls from 20% to 5%. Which claim is necessarily false if both refer to the same positive output series?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Output increased in the second period"
+        },
+        {
+          "id": "B",
+          "text": "Growth slowed"
+        },
+        {
+          "id": "C",
+          "text": "The growth rate is lower"
+        },
+        {
+          "id": "D",
+          "text": "Output must have fallen in the second period"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "A positive 5% growth rate means the level still increased.",
+      "method": "authored"
+    },
+    {
+      "id": "DAT-09-mcq-001",
+      "type": "mcq",
+      "topicId": "DAT-09",
+      "subtopic": "Sampling bias",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A poll about internet access is conducted solely on an online app. Main weakness?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The survey cannot have any respondents"
+        },
+        {
+          "id": "B",
+          "text": "Results must be exactly correct"
+        },
+        {
+          "id": "C",
+          "text": "Sample size is necessarily zero"
+        },
+        {
+          "id": "D",
+          "text": "People without internet may be underrepresented"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The sampling frame excludes or underrepresents those without access.",
+      "method": "authored"
+    },
+    {
+      "id": "DAT-09-mcq-002",
+      "type": "mcq",
+      "topicId": "DAT-09",
+      "subtopic": "Experiment",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "A school randomly assigns volunteers to two teaching methods. Why is random assignment useful?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It guarantees all students score equally"
+        },
+        {
+          "id": "B",
+          "text": "It makes outcomes impossible to compare"
+        },
+        {
+          "id": "C",
+          "text": "It eliminates sampling uncertainty"
+        },
+        {
+          "id": "D",
+          "text": "It tends to balance confounders between groups"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Random assignment reduces systematic differences in groups, supporting causal inference.",
+      "method": "authored"
+    },
+    {
+      "id": "DAT-01-flashcard-001",
+      "type": "flashcard",
+      "topicId": "DAT-01",
+      "subtopic": "Tables",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What should you check first when reading a table?",
+      "answer": "Title, units, time period, population, missing values and whether totals are comparable."
+    },
+    {
+      "id": "DAT-02-flashcard-001",
+      "type": "flashcard",
+      "topicId": "DAT-02",
+      "subtopic": "Charts",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "When is a line chart preferable to a pie chart?",
+      "answer": "For trends across ordered time points; pie charts show shares of a meaningful whole at a point in time."
+    },
+    {
+      "id": "DAT-03-flashcard-001",
+      "type": "flashcard",
+      "topicId": "DAT-03",
+      "subtopic": "Caselets",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "How do you solve a numerical caselet efficiently?",
+      "answer": "Extract variables, identify denominators and units, form equations or a mini-table, then check assumptions."
+    },
+    {
+      "id": "DAT-04-flashcard-001",
+      "type": "flashcard",
+      "topicId": "DAT-04",
+      "subtopic": "Economic data",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What does constant-price GDP measure?",
+      "answer": "Output valued using a fixed base-year price structure to separate volume changes from price changes."
+    },
+    {
+      "id": "DAT-05-flashcard-001",
+      "type": "flashcard",
+      "topicId": "DAT-05",
+      "subtopic": "Growth",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish percentage change and percentage-point change.",
+      "answer": "From 5% to 6% is +1 percentage point or +20% relative change."
+    },
+    {
+      "id": "DAT-06-flashcard-001",
+      "type": "flashcard",
+      "topicId": "DAT-06",
+      "subtopic": "Statistics",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is an outlier?",
+      "answer": "An observation unusually far from the rest; it may be genuine or an error and should be investigated before removal."
+    },
+    {
+      "id": "DAT-07-flashcard-001",
+      "type": "flashcard",
+      "topicId": "DAT-07",
+      "subtopic": "Sufficiency",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is data sufficiency?",
+      "answer": "Whether the supplied facts determine a unique answer; avoid calculating unnecessarily if uniqueness is the issue."
+    },
+    {
+      "id": "DAT-08-flashcard-001",
+      "type": "flashcard",
+      "topicId": "DAT-08",
+      "subtopic": "Statistics",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why can an average be misleading?",
+      "answer": "It can hide distribution, variation, outliers and differences in subgroup sizes."
+    },
+    {
+      "id": "DAT-09-flashcard-001",
+      "type": "flashcard",
+      "topicId": "DAT-09",
+      "subtopic": "Research",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse",
+        "nmims"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish a random sample from random assignment.",
+      "answer": "Random sampling supports representativeness; random assignment supports causal comparison between treatment groups."
+    }
+  ]
+}

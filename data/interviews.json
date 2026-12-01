@@ -1,0 +1,1138 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "updatedOn": "2026-12-01",
+  "domain": "PI",
+  "items": [
+    {
+      "id": "PI-01-interview-001",
+      "type": "interview",
+      "topicId": "PI-01",
+      "subtopic": "Introduction",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Tell us about yourself without repeating your application.",
+      "talkingPoints": [
+        "Introduce a genuine academic interest",
+        "Mention a specific activity or experience that shaped it",
+        "Connect it to the kind of learning you seek"
+      ],
+      "followUps": [
+        "What did that activity teach you?",
+        "What would your classmates say about you?"
+      ],
+      "avoid": "Generic adjectives or an invented personal story.",
+      "framework": "Present → example → direction",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-01-interview-002",
+      "type": "interview",
+      "topicId": "PI-01",
+      "subtopic": "Interests",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is something about you that your marksheet cannot tell us?",
+      "talkingPoints": [
+        "Choose a real interest or responsibility",
+        "Describe what you actually do",
+        "Explain what you learned"
+      ],
+      "followUps": [
+        "How often do you pursue it?",
+        "How has it changed your perspective?"
+      ],
+      "avoid": "Claiming activities you cannot discuss.",
+      "framework": "Claim → example → reflection",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-02-interview-001",
+      "type": "interview",
+      "topicId": "PI-02",
+      "subtopic": "Motivation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why do you want to study Economics?",
+      "talkingPoints": [
+        "Identify a genuine economic puzzle",
+        "Explain a concept or experience that stimulated your interest",
+        "Connect theory, data and policy"
+      ],
+      "followUps": [
+        "Why not Finance or Political Science?",
+        "Which economics topic challenges you most?"
+      ],
+      "avoid": "Saying only that economics offers high salaries.",
+      "framework": "Interest → evidence → academic direction",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-02-interview-002",
+      "type": "interview",
+      "topicId": "PI-02",
+      "subtopic": "Liberal education",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why study Economics in a liberal education environment?",
+      "talkingPoints": [
+        "Economics benefits from politics, history, psychology and statistics",
+        "Discuss an interdisciplinary question",
+        "Recognize value of mathematical rigor"
+      ],
+      "followUps": [
+        "Which other discipline would you explore?",
+        "How might it improve your economic analysis?"
+      ],
+      "avoid": "Assuming liberal education has no quantitative rigor.",
+      "framework": "Claim → example → implication",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-03-interview-001",
+      "type": "interview",
+      "topicId": "PI-03",
+      "subtopic": "University fit",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why this university rather than a different Economics programme?",
+      "talkingPoints": [
+        "Check the specific programme and current curriculum",
+        "Choose two genuine features that fit your interests",
+        "Explain how you would engage with them"
+      ],
+      "followUps": [
+        "Which course interests you and why?",
+        "What alternative university features matter to you?"
+      ],
+      "avoid": "Inventing faculty, minors or courses.",
+      "framework": "Evidence from programme → fit → contribution",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-03-interview-002",
+      "type": "interview",
+      "topicId": "PI-03",
+      "subtopic": "Learning fit",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What kind of learning environment helps you learn best?",
+      "talkingPoints": [
+        "Reflect on a real class or project",
+        "Discuss seminars, lectures or collaborative work honestly",
+        "Explain how you adapt when learning is difficult"
+      ],
+      "followUps": [
+        "How do you handle disagreement?",
+        "What will you do if the course is more mathematical than expected?"
+      ],
+      "avoid": "Telling the panel what you think it wants to hear.",
+      "framework": "Experience → preference → adaptability",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-04-interview-001",
+      "type": "interview",
+      "topicId": "PI-04",
+      "subtopic": "Goals",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Where do you see your academic interests developing over the next five years?",
+      "talkingPoints": [
+        "Describe possible interests, not a fixed job title",
+        "Explain foundational skills to develop",
+        "Remain open to evidence and discovery"
+      ],
+      "followUps": [
+        "How will you test whether research suits you?",
+        "What if your interests change?"
+      ],
+      "avoid": "Pretending to have a guaranteed career plan.",
+      "framework": "Current interests → skills → exploration",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-04-interview-002",
+      "type": "interview",
+      "topicId": "PI-04",
+      "subtopic": "Career",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Do you want to become an economist, a policymaker or something else?",
+      "talkingPoints": [
+        "Distinguish different roles",
+        "Explain what appeals to you now",
+        "Identify knowledge you still need"
+      ],
+      "followUps": [
+        "What does an economist actually do?",
+        "What skills will you need beyond your degree?"
+      ],
+      "avoid": "Equating all Economics graduates with economists.",
+      "framework": "Options → current preference → next steps",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-05-interview-001",
+      "type": "interview",
+      "topicId": "PI-05",
+      "subtopic": "Subject choices",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why did you choose Applied Mathematics along with Economics?",
+      "talkingPoints": [
+        "Explain your actual reason",
+        "Give an example of mathematics illuminating an economic concept",
+        "Acknowledge areas to strengthen"
+      ],
+      "followUps": [
+        "Explain marginal cost using a derivative.",
+        "How will you improve a weaker mathematical skill?"
+      ],
+      "avoid": "Claiming mastery of topics you cannot demonstrate.",
+      "framework": "Choice → concrete example → plan",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-05-interview-002",
+      "type": "interview",
+      "topicId": "PI-05",
+      "subtopic": "Academic improvement",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Your marks in a subject were lower than expected. How did you respond?",
+      "talkingPoints": [
+        "State the issue accurately",
+        "Identify the cause without blaming others",
+        "Describe actual corrective actions and results or next steps"
+      ],
+      "followUps": [
+        "What evidence shows improvement?",
+        "What would you do differently?"
+      ],
+      "avoid": "Inventing scores or excuses.",
+      "framework": "Situation → action → evidence → lesson",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-06-interview-001",
+      "type": "interview",
+      "topicId": "PI-06",
+      "subtopic": "Application defence",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Choose one achievement from your application and explain your own contribution.",
+      "talkingPoints": [
+        "Describe the problem and context",
+        "Separate your work from team work",
+        "Explain results and lessons"
+      ],
+      "followUps": [
+        "What would have happened without your contribution?",
+        "What limitation remains?"
+      ],
+      "avoid": "Exaggerating team output as individual achievement.",
+      "framework": "STAR",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-06-interview-002",
+      "type": "interview",
+      "topicId": "PI-06",
+      "subtopic": "Personal essay",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What would you change in your application essay today?",
+      "talkingPoints": [
+        "Recall the real thesis",
+        "Explain why you wrote it",
+        "Identify one improvement based on reflection"
+      ],
+      "followUps": [
+        "What evidence supports your thesis?",
+        "Has your opinion changed since writing it?"
+      ],
+      "avoid": "Claiming the essay was flawless or memorizing it.",
+      "framework": "Original claim → reflection → revision",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-07-interview-001",
+      "type": "interview",
+      "topicId": "PI-07",
+      "subtopic": "Leadership",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Describe a time you took initiative without being asked.",
+      "talkingPoints": [
+        "Choose a real event",
+        "Explain what you noticed and did",
+        "Describe outcome, including limitations"
+      ],
+      "followUps": [
+        "How did you involve others?",
+        "What did you learn?"
+      ],
+      "avoid": "Fabricated leadership titles.",
+      "framework": "STAR",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-07-interview-002",
+      "type": "interview",
+      "topicId": "PI-07",
+      "subtopic": "Contribution",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How have you contributed to a school or community activity?",
+      "talkingPoints": [
+        "Identify a specific activity",
+        "Describe actions and stakeholders",
+        "Distinguish measurable outcome from intention"
+      ],
+      "followUps": [
+        "What was the most difficult part?",
+        "How would you measure its impact?"
+      ],
+      "avoid": "Inflating social impact.",
+      "framework": "STAR",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-08-interview-001",
+      "type": "interview",
+      "topicId": "PI-08",
+      "subtopic": "Teamwork",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Describe a disagreement within a team.",
+      "talkingPoints": [
+        "Use a real disagreement",
+        "Explain both viewpoints fairly",
+        "Describe how the group resolved it and your learning"
+      ],
+      "followUps": [
+        "What would the other person say?",
+        "When should a team not compromise?"
+      ],
+      "avoid": "Portraying everyone else as incompetent.",
+      "framework": "STAR",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-08-interview-002",
+      "type": "interview",
+      "topicId": "PI-08",
+      "subtopic": "Failure",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Describe a failure that changed the way you work.",
+      "talkingPoints": [
+        "State the failure and your responsibility",
+        "Identify a practical change",
+        "Show evidence or acknowledge ongoing work"
+      ],
+      "followUps": [
+        "What have you changed since?",
+        "Could the failure have been prevented?"
+      ],
+      "avoid": "Disguising a strength as a fake weakness.",
+      "framework": "STAR",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-09-interview-001",
+      "type": "interview",
+      "topicId": "PI-09",
+      "subtopic": "Reading",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Tell us about a book or article that made you reconsider a belief.",
+      "talkingPoints": [
+        "Choose something actually read",
+        "Explain its argument accurately",
+        "Describe how your view changed or became more nuanced"
+      ],
+      "followUps": [
+        "What did you disagree with?",
+        "What evidence would challenge the author?"
+      ],
+      "avoid": "Inventing a book or relying on a summary alone.",
+      "framework": "Claim → argument → reflection",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-09-interview-002",
+      "type": "interview",
+      "topicId": "PI-09",
+      "subtopic": "Curiosity",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What economic question would you like to investigate independently?",
+      "talkingPoints": [
+        "State a narrow question",
+        "Explain why it matters",
+        "Propose data or sources and a limitation"
+      ],
+      "followUps": [
+        "How would you measure the outcome?",
+        "What alternative explanation might exist?"
+      ],
+      "avoid": "Choosing an impossibly broad research topic.",
+      "framework": "Question → method → limitation",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-10-interview-001",
+      "type": "interview",
+      "topicId": "PI-10",
+      "subtopic": "Economics",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Can GDP growth and unemployment rise at the same time?",
+      "talkingPoints": [
+        "Distinguish output from jobs",
+        "Discuss capital intensity and sector composition",
+        "Consider labour force entry and measurement"
+      ],
+      "followUps": [
+        "How could you measure jobless growth?",
+        "What evidence would support your explanation?"
+      ],
+      "avoid": "Assuming growth always creates enough jobs.",
+      "framework": "Definition → mechanisms → evidence → policy",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-10-interview-002",
+      "type": "interview",
+      "topicId": "PI-10",
+      "subtopic": "Economics",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why does demand usually fall when price rises?",
+      "talkingPoints": [
+        "Explain substitution and purchasing-power effects",
+        "Hold other demand determinants constant",
+        "Discuss exceptional cases carefully"
+      ],
+      "followUps": [
+        "How is elasticity different from the law of demand?",
+        "What happens if consumer income rises?"
+      ],
+      "avoid": "Confusing a shift in demand with movement along the curve.",
+      "framework": "Definition → mechanism → qualification",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-10-interview-003",
+      "type": "interview",
+      "topicId": "PI-10",
+      "subtopic": "Monetary policy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Can the RBI control food inflation by raising interest rates?",
+      "talkingPoints": [
+        "Explain demand and expectations channels",
+        "Distinguish food supply shocks",
+        "Discuss lags and growth costs"
+      ],
+      "followUps": [
+        "What non-monetary policies could help?",
+        "Why might the central bank still act?"
+      ],
+      "avoid": "Claiming monetary policy is either omnipotent or entirely irrelevant.",
+      "framework": "Mechanism → limitations → trade-off",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-10-interview-004",
+      "type": "interview",
+      "topicId": "PI-10",
+      "subtopic": "Mathematical economics",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is marginal analysis and why is it useful?",
+      "talkingPoints": [
+        "Define incremental costs and benefits",
+        "Use a consumer or firm example",
+        "Connect derivatives in a continuous model"
+      ],
+      "followUps": [
+        "What is the difference between average and marginal cost?",
+        "Why might constraints affect the optimum?"
+      ],
+      "avoid": "Assuming marginal means unimportant.",
+      "framework": "Definition → example → mathematical connection",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-11-interview-001",
+      "type": "interview",
+      "topicId": "PI-11",
+      "subtopic": "Research",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Explain a school research project and its limitations.",
+      "talkingPoints": [
+        "Describe the actual research question",
+        "Identify method, sources and findings",
+        "Acknowledge sample and causal limitations"
+      ],
+      "followUps": [
+        "How would you improve the study?",
+        "What would falsify your conclusion?"
+      ],
+      "avoid": "Inventing research results or claiming causal proof without design.",
+      "framework": "Question → method → result → limitation",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-11-interview-002",
+      "type": "interview",
+      "topicId": "PI-11",
+      "subtopic": "Methods",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How would you investigate whether financial literacy improves saving?",
+      "talkingPoints": [
+        "Define financial literacy and saving measures",
+        "Discuss surveys or an experiment",
+        "Identify confounders and ethical issues"
+      ],
+      "followUps": [
+        "What is your comparison group?",
+        "How would income affect results?"
+      ],
+      "avoid": "Assuming correlation establishes causation.",
+      "framework": "Question → design → evidence → caveat",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-12-interview-001",
+      "type": "interview",
+      "topicId": "PI-12",
+      "subtopic": "Public policy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Should India introduce universal basic income?",
+      "talkingPoints": [
+        "Define the proposal and objective",
+        "Discuss income security and simplicity",
+        "Compare fiscal cost, targeting and alternatives"
+      ],
+      "followUps": [
+        "How would you fund it?",
+        "Would it replace existing benefits?"
+      ],
+      "avoid": "Giving a one-sided slogan or invented costs.",
+      "framework": "Objective → options → trade-offs → conditional judgment",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-12-interview-002",
+      "type": "interview",
+      "topicId": "PI-12",
+      "subtopic": "Development",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Is reducing inequality more important than increasing GDP?",
+      "talkingPoints": [
+        "Distinguish the goals",
+        "Discuss incentives, opportunity and distribution",
+        "Compare situations where goals reinforce or conflict"
+      ],
+      "followUps": [
+        "How would you measure inequality?",
+        "Can redistribution improve growth?"
+      ],
+      "avoid": "Presenting growth and equity as always mutually exclusive.",
+      "framework": "Define → compare → synthesize",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-13-interview-001",
+      "type": "interview",
+      "topicId": "PI-13",
+      "subtopic": "Disagreement",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What if an interviewer disagrees with your argument?",
+      "talkingPoints": [
+        "Listen and restate the objection",
+        "Check whether it challenges facts or values",
+        "Revise your claim if evidence warrants"
+      ],
+      "followUps": [
+        "What if the interviewer is correct?",
+        "What if both positions are defensible?"
+      ],
+      "avoid": "Becoming defensive or changing position without reason.",
+      "framework": "Listen → evaluate → respond → qualify",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-13-interview-002",
+      "type": "interview",
+      "topicId": "PI-13",
+      "subtopic": "Uncertainty",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What do you do when asked an economics question you do not know?",
+      "talkingPoints": [
+        "Admit the missing fact",
+        "Reason from what you know with explicit assumptions",
+        "Invite clarification if appropriate"
+      ],
+      "followUps": [
+        "What evidence would you seek?",
+        "How could you test your hypothesis?"
+      ],
+      "avoid": "Bluffing statistics or pretending certainty.",
+      "framework": "Acknowledge → reason → verify",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-14-interview-001",
+      "type": "interview",
+      "topicId": "PI-14",
+      "subtopic": "Interdisciplinary",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How does Political Science help someone study Economics?",
+      "talkingPoints": [
+        "Policy emerges from institutions and incentives",
+        "Discuss a real example such as taxation or welfare",
+        "Consider distribution and implementation"
+      ],
+      "followUps": [
+        "How can political incentives affect policy?",
+        "Can institutions improve market outcomes?"
+      ],
+      "avoid": "Assuming economic models ignore institutions entirely.",
+      "framework": "Concept → example → implication",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-14-interview-002",
+      "type": "interview",
+      "topicId": "PI-14",
+      "subtopic": "Interdisciplinary",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How are Business Studies and Economics related but different?",
+      "talkingPoints": [
+        "Business focuses on organizations and managerial decisions",
+        "Economics examines allocation, incentives and markets",
+        "Use pricing or competition as an overlap"
+      ],
+      "followUps": [
+        "How would a firm respond to elastic demand?",
+        "Can profit maximization conflict with social welfare?"
+      ],
+      "avoid": "Equating economics with only business management.",
+      "framework": "Contrast → overlap → example",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-15-interview-001",
+      "type": "interview",
+      "topicId": "PI-15",
+      "subtopic": "Adaptability",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How would you handle an independent residential learning environment?",
+      "talkingPoints": [
+        "Describe actual independence experience",
+        "Plan study routines and peer collaboration",
+        "Know how to seek help responsibly"
+      ],
+      "followUps": [
+        "What would you do if you fell behind?",
+        "How would you manage distractions?"
+      ],
+      "avoid": "Promising perfect independence.",
+      "framework": "Experience → plan → support",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-15-interview-002",
+      "type": "interview",
+      "topicId": "PI-15",
+      "subtopic": "Contribution",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What would you contribute to the campus community?",
+      "talkingPoints": [
+        "Identify genuine strengths and interests",
+        "Propose a realistic contribution",
+        "Explain how you would learn from peers"
+      ],
+      "followUps": [
+        "What have you done in this area already?",
+        "What if the club does not exist?"
+      ],
+      "avoid": "Making promises unsupported by experience.",
+      "framework": "Interest → evidence → feasible contribution",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-16-interview-001",
+      "type": "interview",
+      "topicId": "PI-16",
+      "subtopic": "Questions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What would you like to ask the interview panel?",
+      "talkingPoints": [
+        "Ask about learning or research opportunities after reviewing the official programme",
+        "Show curiosity about academic expectations",
+        "Avoid questions answered plainly on the website"
+      ],
+      "followUps": [
+        "Why is that question important to you?",
+        "What have you already researched?"
+      ],
+      "avoid": "Asking about guaranteed placements or easily found facts only.",
+      "framework": "Research → meaningful question → rationale",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-16-interview-002",
+      "type": "interview",
+      "topicId": "PI-16",
+      "subtopic": "Questions",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "How would you ask about undergraduate research without sounding rehearsed?",
+      "talkingPoints": [
+        "Connect the question to a genuine research interest",
+        "Ask about the pathway to gaining methods and mentorship",
+        "Use the answer to learn rather than impress"
+      ],
+      "followUps": [
+        "What topic would you investigate?",
+        "What research skills do you need?"
+      ],
+      "avoid": "Assuming every student is guaranteed a research position.",
+      "framework": "Interest → specific question → follow-up",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-03-interview-003",
+      "type": "interview",
+      "topicId": "PI-03",
+      "subtopic": "University-specific fit",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why are you interested in studying Economics at Ashoka?",
+      "talkingPoints": [
+        "Use the current official programme page to identify actual features",
+        "Explain your interest in argument-based inquiry and the relationship between economics and other disciplines",
+        "Connect those features to one real experience or goal"
+      ],
+      "followUps": [
+        "Which specific course have you researched?",
+        "What would you contribute?"
+      ],
+      "avoid": "Do not assert unverified curriculum or admissions facts.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-03-interview-004",
+      "type": "interview",
+      "topicId": "PI-03",
+      "subtopic": "University-specific fit",
+      "difficulty": "intermediate",
+      "universities": [
+        "krea"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why are you interested in studying Economics at Krea?",
+      "talkingPoints": [
+        "Use the current official programme page to identify actual features",
+        "Explain your interest in interdisciplinary inquiry and collaborative problem-solving",
+        "Connect those features to one real experience or goal"
+      ],
+      "followUps": [
+        "Which specific course have you researched?",
+        "What would you contribute?"
+      ],
+      "avoid": "Do not assert unverified curriculum or admissions facts.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-03-interview-005",
+      "type": "interview",
+      "topicId": "PI-03",
+      "subtopic": "University-specific fit",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why are you interested in studying Economics at FLAME?",
+      "talkingPoints": [
+        "Use the current official programme page to identify actual features",
+        "Explain your interest in a broad undergraduate learning experience and genuine interests",
+        "Connect those features to one real experience or goal"
+      ],
+      "followUps": [
+        "Which specific course have you researched?",
+        "What would you contribute?"
+      ],
+      "avoid": "Do not assert unverified curriculum or admissions facts.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-03-interview-006",
+      "type": "interview",
+      "topicId": "PI-03",
+      "subtopic": "University-specific fit",
+      "difficulty": "intermediate",
+      "universities": [
+        "christ"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why are you interested in studying Economics at Christ?",
+      "talkingPoints": [
+        "Use the current official programme page to identify actual features",
+        "Explain your interest in Economics academic preparation and concise communication",
+        "Connect those features to one real experience or goal"
+      ],
+      "followUps": [
+        "Which specific course have you researched?",
+        "What would you contribute?"
+      ],
+      "avoid": "Do not assert unverified curriculum or admissions facts.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-03-interview-007",
+      "type": "interview",
+      "topicId": "PI-03",
+      "subtopic": "University-specific fit",
+      "difficulty": "intermediate",
+      "universities": [
+        "jgu"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why are you interested in studying Economics at JGU?",
+      "talkingPoints": [
+        "Use the current official programme page to identify actual features",
+        "Explain your interest in economics, public policy and global issues",
+        "Connect those features to one real experience or goal"
+      ],
+      "followUps": [
+        "Which specific course have you researched?",
+        "What would you contribute?"
+      ],
+      "avoid": "Do not assert unverified curriculum or admissions facts.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90
+    },
+    {
+      "id": "PI-03-interview-008",
+      "type": "interview",
+      "topicId": "PI-03",
+      "subtopic": "University-specific fit",
+      "difficulty": "intermediate",
+      "universities": [
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why are you interested in studying Economics at Symbiosis School of Economics?",
+      "talkingPoints": [
+        "Use the current official programme page to identify actual features",
+        "Explain your interest in quantitative economics and programme suitability",
+        "Connect those features to one real experience or goal"
+      ],
+      "followUps": [
+        "Which specific course have you researched?",
+        "What would you contribute?"
+      ],
+      "avoid": "Do not assert unverified curriculum or admissions facts.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90
+    }
+  ]
+}

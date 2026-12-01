@@ -1,0 +1,52 @@
+{
+  "status": "structural checks passed; no independent teacher review",
+  "itemCount": 546,
+  "countsByType": {
+    "mcq": 326,
+    "flashcard": 136,
+    "interview": 46,
+    "essay": 18,
+    "micro-presentation": 10,
+    "case": 10
+  },
+  "topicIdsCovered": 146,
+  "topicIdsTotal": 146,
+  "exactDuplicatePrompts": 0,
+  "duplicateIds": 0,
+  "allItemsJsonSchemaValid": true,
+  "allMcqsFourDistinctOptions": true,
+  "allCurrentAffairsHaveSourceAndReviewDate": true,
+  "countsByDomain": {
+    "economics": 100,
+    "quantitative": 140,
+    "data-interpretation": 42,
+    "reasoning": 48,
+    "english": 35,
+    "static-gk": 45,
+    "current-affairs": 58,
+    "interviews": 40,
+    "writing": 28,
+    "case-analysis": 10
+  },
+  "difficultyCounts": {
+    "intermediate": 364,
+    "foundation": 160,
+    "advanced": 22
+  },
+  "answerPositionCounts": {
+    "C": 80,
+    "D": 86,
+    "B": 73,
+    "A": 87
+  },
+  "sourceCount": 14,
+  "limitations": [
+    "Starter release, not the approved 2,295-item expansion target.",
+    "Computed quantitative variants are not independent question styles; no independent calculation audit of every item.",
+    "Structural validation does not establish semantic correctness, item difficulty, or psychometric validity.",
+    "No independently authenticated historical exam questions; no exact university mock calibration.",
+    "Current affairs covers selected dated developments, not exhaustive rolling 12-month coverage; some sources do not expose publication date in retrieved text.",
+    "No application code or automatic news generator.",
+    "University profiles are preparation recommendations and need programme-specific 2027 confirmation."
+  ]
+}

@@ -1,0 +1,1272 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "updatedOn": "2026-12-01",
+  "domain": "GK",
+  "items": [
+    {
+      "id": "GK-01-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-01",
+      "subtopic": "Constitution",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which part of India's Constitution contains Fundamental Rights?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Part V"
+        },
+        {
+          "id": "B",
+          "text": "Part III"
+        },
+        {
+          "id": "C",
+          "text": "Part IX"
+        },
+        {
+          "id": "D",
+          "text": "Part IV"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Part III contains Fundamental Rights; Part IV contains Directive Principles."
+    },
+    {
+      "id": "GK-01-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-01",
+      "subtopic": "Parliament",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which house of Parliament represents the states and certain union territories?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Finance Commission"
+        },
+        {
+          "id": "B",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "C",
+          "text": "Supreme Court"
+        },
+        {
+          "id": "D",
+          "text": "Lok Sabha only"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The Council of States is the Rajya Sabha."
+    },
+    {
+      "id": "GK-01-mcq-003",
+      "type": "mcq",
+      "topicId": "GK-01",
+      "subtopic": "Federalism",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which list generally contains subjects on which both Union and state legislatures can legislate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Union List only"
+        },
+        {
+          "id": "B",
+          "text": "Concurrent List"
+        },
+        {
+          "id": "C",
+          "text": "State List only"
+        },
+        {
+          "id": "D",
+          "text": "Municipal List"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The Seventh Schedule includes Union, State and Concurrent Lists."
+    },
+    {
+      "id": "GK-02-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-02",
+      "subtopic": "Governance",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which constitutional body recommends distribution of divisible tax revenues between Union and states?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Finance Commission"
+        },
+        {
+          "id": "B",
+          "text": "NITI Aayog"
+        },
+        {
+          "id": "C",
+          "text": "SEBI"
+        },
+        {
+          "id": "D",
+          "text": "Election Commission"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Article 280 provides for the Finance Commission."
+    },
+    {
+      "id": "GK-02-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-02",
+      "subtopic": "Accountability",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which authority audits the accounts of the Union and states under constitutional arrangements?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Attorney General"
+        },
+        {
+          "id": "B",
+          "text": "Chief Election Commissioner"
+        },
+        {
+          "id": "C",
+          "text": "RBI Governor"
+        },
+        {
+          "id": "D",
+          "text": "Comptroller and Auditor General"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The CAG is the constitutional public audit authority."
+    },
+    {
+      "id": "GK-03-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-03",
+      "subtopic": "Geography",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which river system drains into the Bay of Bengal through a large delta shared by India and Bangladesh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luni–Sabarmati"
+        },
+        {
+          "id": "B",
+          "text": "Ganga–Brahmaputra–Meghna"
+        },
+        {
+          "id": "C",
+          "text": "Indus–Jhelum"
+        },
+        {
+          "id": "D",
+          "text": "Narmada–Tapti"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The Ganga, Brahmaputra and Meghna form the Bengal delta system."
+    },
+    {
+      "id": "GK-03-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-03",
+      "subtopic": "Resources",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which region is historically associated with extensive coal and iron-ore resources in eastern India?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Andaman Islands"
+        },
+        {
+          "id": "B",
+          "text": "Malabar Coast"
+        },
+        {
+          "id": "C",
+          "text": "Thar Desert"
+        },
+        {
+          "id": "D",
+          "text": "Chota Nagpur Plateau"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The Chota Nagpur region is rich in minerals supporting industrial development."
+    },
+    {
+      "id": "GK-04-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-04",
+      "subtopic": "History",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "In which year did India gain independence from British rule?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1935"
+        },
+        {
+          "id": "B",
+          "text": "1947"
+        },
+        {
+          "id": "C",
+          "text": "1962"
+        },
+        {
+          "id": "D",
+          "text": "1950"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "India became independent on 15 August 1947; the Constitution came into force in 1950."
+    },
+    {
+      "id": "GK-04-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-04",
+      "subtopic": "Economic history",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which movement led by Gandhi in 1930 challenged the colonial salt tax?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Civil Disobedience Movement"
+        },
+        {
+          "id": "B",
+          "text": "Non-Cooperation Movement"
+        },
+        {
+          "id": "C",
+          "text": "Swadeshi Movement of 1905"
+        },
+        {
+          "id": "D",
+          "text": "Quit India Movement"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The Salt March initiated the Civil Disobedience campaign in 1930."
+    },
+    {
+      "id": "GK-05-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-05",
+      "subtopic": "World history",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Where did the Industrial Revolution first gather momentum in the eighteenth century?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Japan"
+        },
+        {
+          "id": "B",
+          "text": "Britain"
+        },
+        {
+          "id": "C",
+          "text": "Brazil"
+        },
+        {
+          "id": "D",
+          "text": "Egypt"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Mechanized production and industrialization first expanded extensively in Britain."
+    },
+    {
+      "id": "GK-05-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-05",
+      "subtopic": "Cold War",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "The Cold War was principally a geopolitical rivalry between which two blocs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "India and Sri Lanka"
+        },
+        {
+          "id": "B",
+          "text": "US-led and Soviet-led blocs"
+        },
+        {
+          "id": "C",
+          "text": "Japan and Australia"
+        },
+        {
+          "id": "D",
+          "text": "British and French empires exclusively"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The rivalry structured much of post-Second World War international relations."
+    },
+    {
+      "id": "GK-06-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-06",
+      "subtopic": "Institutions",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which organization principally provides multilateral rules for international trade?",
+      "options": [
+        {
+          "id": "A",
+          "text": "WTO"
+        },
+        {
+          "id": "B",
+          "text": "ILO"
+        },
+        {
+          "id": "C",
+          "text": "UNESCO"
+        },
+        {
+          "id": "D",
+          "text": "WHO"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The World Trade Organization administers trade agreements and dispute mechanisms."
+    },
+    {
+      "id": "GK-06-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-06",
+      "subtopic": "Institutions",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which institution provides balance-of-payments assistance to member countries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "International Olympic Committee"
+        },
+        {
+          "id": "B",
+          "text": "ICAO"
+        },
+        {
+          "id": "C",
+          "text": "UNESCO"
+        },
+        {
+          "id": "D",
+          "text": "IMF"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The IMF supports monetary cooperation and countries facing external financing problems."
+    },
+    {
+      "id": "GK-06-mcq-003",
+      "type": "mcq",
+      "topicId": "GK-06",
+      "subtopic": "Institutions",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which UN agency specializes in labour standards and decent work?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ILO"
+        },
+        {
+          "id": "B",
+          "text": "WHO"
+        },
+        {
+          "id": "C",
+          "text": "UNICEF"
+        },
+        {
+          "id": "D",
+          "text": "FAO"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The International Labour Organization develops international labour standards."
+    },
+    {
+      "id": "GK-07-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-07",
+      "subtopic": "Groupings",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which of these is a regional organization of Southeast Asian countries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "OPEC"
+        },
+        {
+          "id": "B",
+          "text": "ASEAN"
+        },
+        {
+          "id": "C",
+          "text": "BRICS"
+        },
+        {
+          "id": "D",
+          "text": "G7"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "ASEAN promotes cooperation among Southeast Asian members."
+    },
+    {
+      "id": "GK-07-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-07",
+      "subtopic": "Groupings",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which four countries comprise the Quad grouping?",
+      "options": [
+        {
+          "id": "A",
+          "text": "India, Nepal, Bhutan, Bangladesh"
+        },
+        {
+          "id": "B",
+          "text": "France, Germany, Italy, Spain"
+        },
+        {
+          "id": "C",
+          "text": "India, Australia, Japan, United States"
+        },
+        {
+          "id": "D",
+          "text": "India, China, Russia, Brazil"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The Quad is a diplomatic partnership involving these four countries."
+    },
+    {
+      "id": "GK-08-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-08",
+      "subtopic": "Institutions",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which institution regulates India's securities markets?",
+      "options": [
+        {
+          "id": "A",
+          "text": "SEBI"
+        },
+        {
+          "id": "B",
+          "text": "MoSPI"
+        },
+        {
+          "id": "C",
+          "text": "NABARD"
+        },
+        {
+          "id": "D",
+          "text": "NPCI"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "SEBI regulates securities markets and seeks to protect investors."
+    },
+    {
+      "id": "GK-08-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-08",
+      "subtopic": "Institutions",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which body compiles official Indian national accounts and many major statistical releases?",
+      "options": [
+        {
+          "id": "A",
+          "text": "National Statistics Office under MoSPI"
+        },
+        {
+          "id": "B",
+          "text": "SEBI"
+        },
+        {
+          "id": "C",
+          "text": "Election Commission"
+        },
+        {
+          "id": "D",
+          "text": "IRDAI"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The NSO under the Ministry of Statistics and Programme Implementation compiles major official statistics."
+    },
+    {
+      "id": "GK-08-mcq-003",
+      "type": "mcq",
+      "topicId": "GK-08",
+      "subtopic": "Institutions",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which institution has a major development finance role in agriculture and rural development?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ISRO"
+        },
+        {
+          "id": "B",
+          "text": "WTO"
+        },
+        {
+          "id": "C",
+          "text": "NABARD"
+        },
+        {
+          "id": "D",
+          "text": "CAG"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "NABARD supports agriculture and rural development finance."
+    },
+    {
+      "id": "GK-09-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-09",
+      "subtopic": "Technology",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which technology uses a distributed ledger to record transactions across participants?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Photosynthesis"
+        },
+        {
+          "id": "B",
+          "text": "Mechanical refrigeration"
+        },
+        {
+          "id": "C",
+          "text": "Optical microscopy"
+        },
+        {
+          "id": "D",
+          "text": "Blockchain"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "A blockchain is a kind of distributed ledger organized into linked records."
+    },
+    {
+      "id": "GK-09-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-09",
+      "subtopic": "Science",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the main source of energy for a solar photovoltaic cell?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sunlight"
+        },
+        {
+          "id": "B",
+          "text": "Wind motion"
+        },
+        {
+          "id": "C",
+          "text": "Geothermal heat"
+        },
+        {
+          "id": "D",
+          "text": "Ocean tides"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "Photovoltaic cells convert light energy into electrical energy."
+    },
+    {
+      "id": "GK-10-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-10",
+      "subtopic": "Climate",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which international climate agreement was adopted in 2015?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Montreal Protocol"
+        },
+        {
+          "id": "B",
+          "text": "Treaty of Versailles"
+        },
+        {
+          "id": "C",
+          "text": "Paris Agreement"
+        },
+        {
+          "id": "D",
+          "text": "Bretton Woods Agreement"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The Paris Agreement was adopted in 2015 under the UN climate framework."
+    },
+    {
+      "id": "GK-10-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-10",
+      "subtopic": "Environment",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "The Montreal Protocol primarily addresses what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biodiversity sampling"
+        },
+        {
+          "id": "B",
+          "text": "International income tax"
+        },
+        {
+          "id": "C",
+          "text": "Ozone-depleting substances"
+        },
+        {
+          "id": "D",
+          "text": "Ocean shipping tariffs"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "It phases out controlled ozone-depleting substances."
+    },
+    {
+      "id": "GK-11-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-11",
+      "subtopic": "Books",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Who wrote The Wealth of Nations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "John Maynard Keynes"
+        },
+        {
+          "id": "B",
+          "text": "Adam Smith"
+        },
+        {
+          "id": "C",
+          "text": "Karl Polanyi"
+        },
+        {
+          "id": "D",
+          "text": "Amartya Sen"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Smith's work was published in 1776 and is foundational in classical political economy."
+    },
+    {
+      "id": "GK-11-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-11",
+      "subtopic": "Books",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Who wrote The General Theory of Employment, Interest and Money?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Milton Friedman"
+        },
+        {
+          "id": "B",
+          "text": "John Maynard Keynes"
+        },
+        {
+          "id": "C",
+          "text": "Elinor Ostrom"
+        },
+        {
+          "id": "D",
+          "text": "David Ricardo"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Keynes's 1936 work is central to macroeconomic thought."
+    },
+    {
+      "id": "GK-12-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-12",
+      "subtopic": "Business",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What does an IPO refer to?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Initial public offering"
+        },
+        {
+          "id": "B",
+          "text": "Internal profit order"
+        },
+        {
+          "id": "C",
+          "text": "International price index"
+        },
+        {
+          "id": "D",
+          "text": "Interest payment obligation"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "An IPO is an initial offer of shares to the public."
+    },
+    {
+      "id": "GK-12-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-12",
+      "subtopic": "Business",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What does an entrepreneur typically seek to do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Guarantee zero business risk"
+        },
+        {
+          "id": "B",
+          "text": "Organize resources to develop a venture under uncertainty"
+        },
+        {
+          "id": "C",
+          "text": "Calculate only national accounts"
+        },
+        {
+          "id": "D",
+          "text": "Set all national interest rates"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "Entrepreneurship involves opportunity identification and resource organization under uncertainty."
+    },
+    {
+      "id": "GK-13-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-13",
+      "subtopic": "Awards",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which prize in economics is formally the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Booker Prize"
+        },
+        {
+          "id": "B",
+          "text": "Pulitzer Prize"
+        },
+        {
+          "id": "C",
+          "text": "Economics memorial prize"
+        },
+        {
+          "id": "D",
+          "text": "Fields Medal"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The economics prize was established by Sweden's central bank in memory of Alfred Nobel."
+    },
+    {
+      "id": "GK-13-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-13",
+      "subtopic": "Culture",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which institution designates World Heritage Sites under an international convention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IMF"
+        },
+        {
+          "id": "B",
+          "text": "WTO"
+        },
+        {
+          "id": "C",
+          "text": "FIFA"
+        },
+        {
+          "id": "D",
+          "text": "UNESCO"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "UNESCO administers the World Heritage Convention and list through its mechanisms."
+    },
+    {
+      "id": "GK-14-mcq-001",
+      "type": "mcq",
+      "topicId": "GK-14",
+      "subtopic": "Sports",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Which sport is associated with the Thomas Cup?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Football"
+        },
+        {
+          "id": "B",
+          "text": "Cricket"
+        },
+        {
+          "id": "C",
+          "text": "Badminton"
+        },
+        {
+          "id": "D",
+          "text": "Hockey"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The Thomas Cup is an international men's team badminton competition."
+    },
+    {
+      "id": "GK-14-mcq-002",
+      "type": "mcq",
+      "topicId": "GK-14",
+      "subtopic": "Sports",
+      "difficulty": "intermediate",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "The Davis Cup is associated with which sport?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chess"
+        },
+        {
+          "id": "B",
+          "text": "Athletics"
+        },
+        {
+          "id": "C",
+          "text": "Tennis"
+        },
+        {
+          "id": "D",
+          "text": "Basketball"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The Davis Cup is an international men's team tennis competition."
+    },
+    {
+      "id": "GK-01-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-01",
+      "subtopic": "Polity",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish Lok Sabha and Rajya Sabha.",
+      "answer": "Lok Sabha is the House of the People; Rajya Sabha is the Council of States. Their composition and certain legislative powers differ."
+    },
+    {
+      "id": "GK-02-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-02",
+      "subtopic": "Governance",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What does the Finance Commission do?",
+      "answer": "It recommends tax devolution and grants-related matters under its constitutional mandate."
+    },
+    {
+      "id": "GK-03-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-03",
+      "subtopic": "Geography",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is economic geography relevant to Economics?",
+      "answer": "Location, natural resources, transport and agglomeration influence production, trade, employment and development."
+    },
+    {
+      "id": "GK-04-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-04",
+      "subtopic": "History",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "When did the Constitution of India come into force?",
+      "answer": "26 January 1950; India became independent on 15 August 1947."
+    },
+    {
+      "id": "GK-05-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-05",
+      "subtopic": "World history",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What was the Bretton Woods system?",
+      "answer": "A postwar international monetary framework based on fixed but adjustable exchange rates, alongside the creation of the IMF and World Bank institutions."
+    },
+    {
+      "id": "GK-06-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-06",
+      "subtopic": "Institutions",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Distinguish IMF and World Bank roles.",
+      "answer": "IMF focuses on monetary cooperation, macroeconomic stability and external financing; World Bank institutions support development through financing, knowledge and technical assistance."
+    },
+    {
+      "id": "GK-07-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-07",
+      "subtopic": "Groupings",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the G20?",
+      "answer": "A forum for international economic cooperation involving major economies and regional unions; it is not a world government."
+    },
+    {
+      "id": "GK-08-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-08",
+      "subtopic": "Institutions",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the distinction between RBI and SEBI?",
+      "answer": "RBI is India's central bank with monetary and banking functions; SEBI regulates securities markets."
+    },
+    {
+      "id": "GK-09-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-09",
+      "subtopic": "Technology",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the economic idea of general-purpose technology?",
+      "answer": "A technology with widespread applications, continuing improvement and complementary innovations across sectors."
+    },
+    {
+      "id": "GK-10-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-10",
+      "subtopic": "Environment",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the purpose of the Paris Agreement?",
+      "answer": "International cooperation to limit warming, strengthen adaptation and align finance with climate goals, using nationally determined contributions."
+    },
+    {
+      "id": "GK-11-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-11",
+      "subtopic": "Economic thought",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "Why is Elinor Ostrom important to economics?",
+      "answer": "Her research examined how communities can govern common-pool resources through institutions and collective action."
+    },
+    {
+      "id": "GK-12-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-12",
+      "subtopic": "Business",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is market capitalization?",
+      "answer": "Current share price multiplied by outstanding shares; it measures equity market value, not revenue or cash holdings."
+    },
+    {
+      "id": "GK-13-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-13",
+      "subtopic": "Culture",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is UNESCO's broad mandate?",
+      "answer": "International cooperation in education, science, culture, communication and information."
+    },
+    {
+      "id": "GK-14-flashcard-001",
+      "type": "flashcard",
+      "topicId": "GK-14",
+      "subtopic": "Sports",
+      "difficulty": "foundation",
+      "universities": [
+        "flame",
+        "christ",
+        "sse"
+      ],
+      "origin": "original-practice",
+      "prompt": "What is the International Olympic Committee?",
+      "answer": "The body overseeing the Olympic movement and organizing framework for the Olympic Games."
+    }
+  ]
+}

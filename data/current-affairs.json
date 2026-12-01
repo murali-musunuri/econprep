@@ -1,0 +1,2398 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.0",
+  "updatedOn": "2026-12-01",
+  "domain": "CA",
+  "items": [
+    {
+      "id": "CA-04-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-04",
+      "subtopic": "Repo rate",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What policy repo rate did the RBI MPC announce on 7 October 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5.25%"
+        },
+        {
+          "id": "B",
+          "text": "5.50%"
+        },
+        {
+          "id": "C",
+          "text": "4.30%"
+        },
+        {
+          "id": "D",
+          "text": "6.09%"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The MPC raised the rate by 25 basis points to 5.50%.",
+      "source": {
+        "title": "RBI Monetary Policy Statement, October 2026",
+        "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+        "publicationDate": "2026-10-07",
+        "publisher": "RBI"
+      },
+      "eventDate": "2026-10-07",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-04-mcq-002",
+      "type": "mcq",
+      "topicId": "CA-04",
+      "subtopic": "Policy stance",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What monetary policy stance did the RBI announce on 7 October 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unconditional easing"
+        },
+        {
+          "id": "B",
+          "text": "Zero-rate policy"
+        },
+        {
+          "id": "C",
+          "text": "Fixed exchange-rate targeting"
+        },
+        {
+          "id": "D",
+          "text": "Calibrated tightening"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The October statement announced a tightening stance following a rate increase.",
+      "source": {
+        "title": "RBI Monetary Policy Statement, October 2026",
+        "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+        "publicationDate": "2026-10-07",
+        "publisher": "RBI"
+      },
+      "eventDate": "2026-10-07",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-04-mcq-003",
+      "type": "mcq",
+      "topicId": "CA-04",
+      "subtopic": "Basis points",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "From the RBI August and October 2026 decisions, the repo rate rose from 5.25% to 5.50%. How many basis points?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25"
+        },
+        {
+          "id": "B",
+          "text": "0.25"
+        },
+        {
+          "id": "C",
+          "text": "250"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The rise is 0.25 percentage points; 1 percentage point = 100 basis points.",
+      "source": {
+        "title": "RBI Monetary Policy Statement, October 2026",
+        "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+        "publicationDate": "2026-10-07",
+        "publisher": "RBI"
+      },
+      "eventDate": "2026-10-07",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-04-mcq-004",
+      "type": "mcq",
+      "topicId": "CA-04",
+      "subtopic": "Policy corridor",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What standing deposit facility rate was announced on 7 October 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5.75%"
+        },
+        {
+          "id": "B",
+          "text": "5.50%"
+        },
+        {
+          "id": "C",
+          "text": "6.09%"
+        },
+        {
+          "id": "D",
+          "text": "5.25%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The October decision adjusted the SDF to 5.25%.",
+      "source": {
+        "title": "RBI Monetary Policy Statement, October 2026",
+        "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+        "publicationDate": "2026-10-07",
+        "publisher": "RBI"
+      },
+      "eventDate": "2026-10-07",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-04-mcq-005",
+      "type": "mcq",
+      "topicId": "CA-04",
+      "subtopic": "August MPC",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What was the repo rate in the RBI decision dated 5 August 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5.25%"
+        },
+        {
+          "id": "B",
+          "text": "5.50%"
+        },
+        {
+          "id": "C",
+          "text": "7.90%"
+        },
+        {
+          "id": "D",
+          "text": "4.30%"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The August MPC held the rate at 5.25%.",
+      "source": {
+        "title": "RBI Monetary Policy Statement, August 2026",
+        "url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=63287",
+        "publicationDate": "2026-08-05",
+        "publisher": "RBI"
+      },
+      "eventDate": "2026-08-05",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-01-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-01",
+      "subtopic": "CPI inflation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "According to the 12 November 2026 release, what was provisional all-India year-on-year CPI inflation in October 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5.54%"
+        },
+        {
+          "id": "B",
+          "text": "6.09%"
+        },
+        {
+          "id": "C",
+          "text": "8.94%"
+        },
+        {
+          "id": "D",
+          "text": "5.41%"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "October headline CPI inflation was reported provisionally at 6.09%.",
+      "source": {
+        "title": "Consumer Price Index for October 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335416&lang=1&reg=3",
+        "publicationDate": "2026-11-12",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-10",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "provisional-release"
+    },
+    {
+      "id": "CA-01-mcq-002",
+      "type": "mcq",
+      "topicId": "CA-01",
+      "subtopic": "Food inflation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What was provisional food inflation for October 2026 in the 12 November release?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8.94%"
+        },
+        {
+          "id": "B",
+          "text": "4.30%"
+        },
+        {
+          "id": "C",
+          "text": "7.74%"
+        },
+        {
+          "id": "D",
+          "text": "6.09%"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The Consumer Food Price Index showed 8.94% year-on-year food inflation.",
+      "source": {
+        "title": "Consumer Price Index for October 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335416&lang=1&reg=3",
+        "publicationDate": "2026-11-12",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-10",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "provisional-release"
+    },
+    {
+      "id": "CA-01-mcq-003",
+      "type": "mcq",
+      "topicId": "CA-01",
+      "subtopic": "Rural and urban inflation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "In the November 2026 release for October, which had higher year-on-year headline CPI inflation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both equal"
+        },
+        {
+          "id": "B",
+          "text": "Neither had positive inflation"
+        },
+        {
+          "id": "C",
+          "text": "Rural India"
+        },
+        {
+          "id": "D",
+          "text": "Urban India"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Reported rural inflation was 6.63%, compared with 5.41% urban.",
+      "source": {
+        "title": "Consumer Price Index for October 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335416&lang=1&reg=3",
+        "publicationDate": "2026-11-12",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-10",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "provisional-release"
+    },
+    {
+      "id": "CA-01-mcq-004",
+      "type": "mcq",
+      "topicId": "CA-01",
+      "subtopic": "Inflation measurement",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "The November release reported September 2026 headline inflation of 5.54% and October of 6.09%. Change in percentage points?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9.93"
+        },
+        {
+          "id": "B",
+          "text": "5.50"
+        },
+        {
+          "id": "C",
+          "text": "0.55"
+        },
+        {
+          "id": "D",
+          "text": "1.22"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "6.09−5.54=0.55 percentage points; this is not a relative percentage change.",
+      "source": {
+        "title": "Consumer Price Index for October 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335416&lang=1&reg=3",
+        "publicationDate": "2026-11-12",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-10",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "provisional-release"
+    },
+    {
+      "id": "CA-01-mcq-005",
+      "type": "mcq",
+      "topicId": "CA-01",
+      "subtopic": "GDP growth",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What was Q2 FY2026–27 real GDP growth in the 30 November 2026 MoSPI estimate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.5%"
+        },
+        {
+          "id": "B",
+          "text": "8.1%"
+        },
+        {
+          "id": "C",
+          "text": "6.09%"
+        },
+        {
+          "id": "D",
+          "text": "7.9%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "Real GDP growth for July–September 2026 was estimated at 7.9% year-on-year.",
+      "source": {
+        "title": "Quarterly GDP estimates Q2 FY2026–27",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3",
+        "publicationDate": "2026-11-30",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-11-30",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "estimate"
+    },
+    {
+      "id": "CA-01-mcq-006",
+      "type": "mcq",
+      "topicId": "CA-01",
+      "subtopic": "Nominal GDP",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What was Q2 FY2026–27 nominal GDP growth in the 30 November 2026 release?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7.5%"
+        },
+        {
+          "id": "B",
+          "text": "7.9%"
+        },
+        {
+          "id": "C",
+          "text": "12.5%"
+        },
+        {
+          "id": "D",
+          "text": "8.4%"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The release estimated current-price GDP growth at 12.5%.",
+      "source": {
+        "title": "Quarterly GDP estimates Q2 FY2026–27",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3",
+        "publicationDate": "2026-11-30",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-11-30",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "estimate"
+    },
+    {
+      "id": "CA-01-mcq-007",
+      "type": "mcq",
+      "topicId": "CA-01",
+      "subtopic": "GDP composition",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Which broad sectors primarily supported Q2 FY2026–27 GDP growth, according to the 30 November release?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Primary sector alone"
+        },
+        {
+          "id": "B",
+          "text": "Only mining"
+        },
+        {
+          "id": "C",
+          "text": "Secondary and tertiary"
+        },
+        {
+          "id": "D",
+          "text": "Only agriculture"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The release highlighted secondary and tertiary sector performance.",
+      "source": {
+        "title": "Quarterly GDP estimates Q2 FY2026–27",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3",
+        "publicationDate": "2026-11-30",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-11-30",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "estimate"
+    },
+    {
+      "id": "CA-01-mcq-008",
+      "type": "mcq",
+      "topicId": "CA-01",
+      "subtopic": "GDP interpretation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Real GDP grew 7.9% and nominal GDP grew 12.5% in the 30 November release. What can you reasonably infer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CPI must equal 4.6%"
+        },
+        {
+          "id": "B",
+          "text": "The implied GDP price deflator rose"
+        },
+        {
+          "id": "C",
+          "text": "Nominal growth excludes price changes"
+        },
+        {
+          "id": "D",
+          "text": "Real output contracted"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The nominal growth factor exceeds the real growth factor; their ratio implies a rising GDP deflator, not necessarily the CPI.",
+      "source": {
+        "title": "Quarterly GDP estimates Q2 FY2026–27",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3",
+        "publicationDate": "2026-11-30",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-11-30",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "estimate"
+    },
+    {
+      "id": "CA-06-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-06",
+      "subtopic": "Global growth",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What global growth rate did the IMF project for 2026 in its October 2026 WEO?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4.1%"
+        },
+        {
+          "id": "B",
+          "text": "3.4%"
+        },
+        {
+          "id": "C",
+          "text": "3.1%"
+        },
+        {
+          "id": "D",
+          "text": "4.7%"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The October WEO projected 3.1% in 2026 and 3.4% in 2027. These are forecasts.",
+      "source": {
+        "title": "World Economic Outlook, October 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "publicationDate": "2026-10-13",
+        "publisher": "IMF"
+      },
+      "eventDate": "2026-10-13",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "forecast"
+    },
+    {
+      "id": "CA-06-mcq-002",
+      "type": "mcq",
+      "topicId": "CA-06",
+      "subtopic": "Global inflation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What global headline inflation did the IMF project for 2027 in its October 2026 WEO?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3.4%"
+        },
+        {
+          "id": "B",
+          "text": "4.7%"
+        },
+        {
+          "id": "C",
+          "text": "3.1%"
+        },
+        {
+          "id": "D",
+          "text": "4.1%"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The WEO projected easing from 4.7% in 2026 to 4.1% in 2027.",
+      "source": {
+        "title": "World Economic Outlook, October 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "publicationDate": "2026-10-13",
+        "publisher": "IMF"
+      },
+      "eventDate": "2026-10-13",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "forecast"
+    },
+    {
+      "id": "CA-08-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-08",
+      "subtopic": "Geopolitical risk",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "The IMF October 2026 WEO highlighted difficulties for energy-importing economies. What is a plausible transmission channel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Energy imports become automatically free"
+        },
+        {
+          "id": "B",
+          "text": "Import bills always decline when oil prices rise"
+        },
+        {
+          "id": "C",
+          "text": "Costlier imported energy raises production costs and external payment pressure"
+        },
+        {
+          "id": "D",
+          "text": "Trade shocks never influence exchange rates"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Higher energy prices can increase import costs and domestic inflation, depending on exchange rates and policy.",
+      "source": {
+        "title": "World Economic Outlook, October 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "publicationDate": "2026-10-13",
+        "publisher": "IMF"
+      },
+      "eventDate": "2026-10-13",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "forecast-context"
+    },
+    {
+      "id": "CA-11-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-11",
+      "subtopic": "Technology outlook",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Which potential upside did the October 2026 IMF WEO identify?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Permanent zero inflation"
+        },
+        {
+          "id": "B",
+          "text": "Elimination of all fiscal constraints"
+        },
+        {
+          "id": "C",
+          "text": "Guaranteed abolition of unemployment"
+        },
+        {
+          "id": "D",
+          "text": "AI investment and productivity gains"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The IMF identified stronger AI investment and productivity gains as upside possibilities, not guaranteed outcomes.",
+      "source": {
+        "title": "World Economic Outlook, October 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "publicationDate": "2026-10-13",
+        "publisher": "IMF"
+      },
+      "eventDate": "2026-10-13",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "forecast-context"
+    },
+    {
+      "id": "CA-14-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-14",
+      "subtopic": "Reports",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Which institution publishes the World Economic Outlook, including its October 2026 edition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IMF"
+        },
+        {
+          "id": "B",
+          "text": "WTO"
+        },
+        {
+          "id": "C",
+          "text": "UNESCO"
+        },
+        {
+          "id": "D",
+          "text": "ILO"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The IMF publishes the WEO, a global macroeconomic analysis and forecast.",
+      "source": {
+        "title": "World Economic Outlook, October 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "publicationDate": "2026-10-13",
+        "publisher": "IMF"
+      },
+      "eventDate": "2026-10-13",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-02-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-02",
+      "subtopic": "Fiscal deficit",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What fiscal deficit target was stated in the Union Budget 2026–27 budget estimates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5.50% of GDP"
+        },
+        {
+          "id": "B",
+          "text": "4.4% of GDP"
+        },
+        {
+          "id": "C",
+          "text": "4.3% of GDP"
+        },
+        {
+          "id": "D",
+          "text": "7.90% of GDP"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The budget estimate for FY2026–27 was 4.3% of GDP; it was not a final realized outcome.",
+      "source": {
+        "title": "Union Budget 2026–27 fiscal and debt estimates",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221395&lang=1&reg=6",
+        "publicationDate": "2026-02-01",
+        "publisher": "Ministry of Finance / PIB"
+      },
+      "eventDate": "2026-02-01",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "budget-estimate"
+    },
+    {
+      "id": "CA-02-mcq-002",
+      "type": "mcq",
+      "topicId": "CA-02",
+      "subtopic": "Debt ratio",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "The Union Budget 2026–27 announcement outlined a central government debt-to-GDP goal of 50±1% by which fiscal year?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2030–31"
+        },
+        {
+          "id": "B",
+          "text": "2027–28"
+        },
+        {
+          "id": "C",
+          "text": "2047–48"
+        },
+        {
+          "id": "D",
+          "text": "2026–27"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The announced debt path aims for 50±1% by FY2030–31.",
+      "source": {
+        "title": "Union Budget 2026–27 fiscal and debt estimates",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221395&lang=1&reg=6",
+        "publicationDate": "2026-02-01",
+        "publisher": "Ministry of Finance / PIB"
+      },
+      "eventDate": "2026-02-01",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "policy-target"
+    },
+    {
+      "id": "CA-02-mcq-003",
+      "type": "mcq",
+      "topicId": "CA-02",
+      "subtopic": "Budget interpretation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "The FY2026–27 budget estimated fiscal deficit at 4.3% of GDP. What does that mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A planned borrowing requirement relative to GDP, not final actual deficit"
+        },
+        {
+          "id": "B",
+          "text": "Government spends only 4.3% of GDP"
+        },
+        {
+          "id": "C",
+          "text": "A 4.3% tax rate for every citizen"
+        },
+        {
+          "id": "D",
+          "text": "Government debt is only 4.3% of GDP"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The fiscal deficit expresses the expenditure–non-borrowing-receipts gap relative to GDP.",
+      "source": {
+        "title": "Union Budget 2026–27 fiscal and debt estimates",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221395&lang=1&reg=6",
+        "publicationDate": "2026-02-01",
+        "publisher": "Ministry of Finance / PIB"
+      },
+      "eventDate": "2026-02-01",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "budget-estimate"
+    },
+    {
+      "id": "CA-07-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-07",
+      "subtopic": "India–UK trade",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "According to the government trade-agreement update, on what date did the India–UK CETA enter implementation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 June 2026"
+        },
+        {
+          "id": "B",
+          "text": "27 January 2026"
+        },
+        {
+          "id": "C",
+          "text": "24 July 2025"
+        },
+        {
+          "id": "D",
+          "text": "15 July 2026"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The update distinguishes signing on 24 July 2025 from implementation on 15 July 2026.",
+      "source": {
+        "title": "India’s recent free trade agreements",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287009&lang=2&reg=48",
+        "publicationDate": null,
+        "publisher": "Government of India / PIB",
+        "dateNote": "Published in 2026; exact publication date not used. Event dates are stated in the release."
+      },
+      "eventDate": "2026-07-15",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-07-mcq-002",
+      "type": "mcq",
+      "topicId": "CA-07",
+      "subtopic": "India–EU trade",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What milestone occurred on 27 January 2026 regarding India–EU FTA negotiations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "India adopted the euro"
+        },
+        {
+          "id": "B",
+          "text": "Negotiations concluded"
+        },
+        {
+          "id": "C",
+          "text": "All world tariffs were abolished"
+        },
+        {
+          "id": "D",
+          "text": "The WTO was founded"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The government update records conclusion of negotiations; this is distinct from legal entry into force.",
+      "source": {
+        "title": "India’s recent free trade agreements",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287009&lang=2&reg=48",
+        "publicationDate": null,
+        "publisher": "Government of India / PIB",
+        "dateNote": "Published in 2026; exact publication date not used. Event dates are stated in the release."
+      },
+      "eventDate": "2026-01-27",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-07-mcq-003",
+      "type": "mcq",
+      "topicId": "CA-07",
+      "subtopic": "India–Oman trade",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "According to the official trade-agreement update, when did the India–Oman CEPA enter implementation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 July 2026"
+        },
+        {
+          "id": "B",
+          "text": "27 April 2026"
+        },
+        {
+          "id": "C",
+          "text": "1 June 2026"
+        },
+        {
+          "id": "D",
+          "text": "18 December 2025"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The agreement was signed in December 2025 and implementation began 1 June 2026.",
+      "source": {
+        "title": "India’s recent free trade agreements",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287009&lang=2&reg=48",
+        "publicationDate": null,
+        "publisher": "Government of India / PIB",
+        "dateNote": "Published in 2026; exact publication date not used. Event dates are stated in the release."
+      },
+      "eventDate": "2026-06-01",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-07-mcq-004",
+      "type": "mcq",
+      "topicId": "CA-07",
+      "subtopic": "Trade agreement stages",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "The 2026 trade update said India–New Zealand signed an FTA on 27 April 2026, then was under ratification. What distinction matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ratification must occur before any negotiation"
+        },
+        {
+          "id": "B",
+          "text": "Signing automatically removes every tariff globally"
+        },
+        {
+          "id": "C",
+          "text": "Signing does not necessarily mean entry into force"
+        },
+        {
+          "id": "D",
+          "text": "All FTAs are identical"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Legal approval and implementation may follow signature; the question concerns the reported historical status.",
+      "source": {
+        "title": "India’s recent free trade agreements",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287009&lang=2&reg=48",
+        "publicationDate": null,
+        "publisher": "Government of India / PIB",
+        "dateNote": "Published in 2026; exact publication date not used. Event dates are stated in the release."
+      },
+      "eventDate": "2026-04-27",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-04-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-04",
+      "subtopic": "October MPC",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What changed in the RBI October 2026 monetary policy decision?",
+      "answer": "Repo rate rose by 25 basis points from 5.25% to 5.50%; the stance moved to calibrated tightening. This is a dated decision, not a live rate.",
+      "source": {
+        "title": "RBI Monetary Policy Statement, October 2026",
+        "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+        "publicationDate": "2026-10-07",
+        "publisher": "RBI"
+      },
+      "eventDate": "2026-10-07",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-01-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-01",
+      "subtopic": "CPI release",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What did the provisional October 2026 CPI release show?",
+      "answer": "Headline year-on-year inflation 6.09%, food inflation 8.94%, rural headline 6.63% and urban 5.41%. Explain how differing baskets and prices may affect households.",
+      "source": {
+        "title": "Consumer Price Index for October 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335416&lang=1&reg=3",
+        "publicationDate": "2026-11-12",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-10",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-01-flashcard-002",
+      "type": "flashcard",
+      "topicId": "CA-01",
+      "subtopic": "GDP release",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Summarize the 30 November 2026 GDP release for July–September 2026.",
+      "answer": "Estimated real GDP growth 7.9% and nominal growth 12.5%; secondary and tertiary sectors were key contributors. These figures are subject to revision.",
+      "source": {
+        "title": "Quarterly GDP estimates Q2 FY2026–27",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3",
+        "publicationDate": "2026-11-30",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-11-30",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-06-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-06",
+      "subtopic": "IMF outlook",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What was the IMF October 2026 global growth outlook?",
+      "answer": "Projected 3.1% for 2026 and 3.4% for 2027, with energy and trade risks; AI productivity was an upside possibility. Forecasts are conditional.",
+      "source": {
+        "title": "World Economic Outlook, October 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "publicationDate": "2026-10-13",
+        "publisher": "IMF"
+      },
+      "eventDate": "2026-10-13",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-02-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-02",
+      "subtopic": "Budget targets",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What is the distinction between the FY2026–27 fiscal deficit target and debt target?",
+      "answer": "Fiscal deficit was budgeted at 4.3% of GDP; the announced central debt-to-GDP path aims for 50±1% by FY2030–31. Deficit is a flow, debt a stock.",
+      "source": {
+        "title": "Union Budget 2026–27 fiscal and debt estimates",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221395&lang=1&reg=6",
+        "publicationDate": "2026-02-01",
+        "publisher": "Ministry of Finance / PIB"
+      },
+      "eventDate": "2026-02-01",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-07-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-07",
+      "subtopic": "Trade agreement stages",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Why should you distinguish a trade agreement being negotiated, signed and implemented?",
+      "answer": "Negotiation conclusion settles terms; signature formalizes agreement; ratification and implementation can come later. India–UK CETA signing and implementation dates differ in the government update.",
+      "source": {
+        "title": "India’s recent free trade agreements",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287009&lang=2&reg=48",
+        "publicationDate": null,
+        "publisher": "Government of India / PIB",
+        "dateNote": "Published in 2026; exact publication date not used. Event dates are stated in the release."
+      },
+      "eventDate": "2026-07-15",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-08-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-08",
+      "subtopic": "Oil shocks",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Why did the October IMF outlook emphasize energy-importing economies?",
+      "answer": "An energy price shock can worsen trade balances, raise inflation and reduce real purchasing power. The degree depends on energy dependence, exchange rates and domestic policy.",
+      "source": {
+        "title": "World Economic Outlook, October 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "publicationDate": "2026-10-13",
+        "publisher": "IMF"
+      },
+      "eventDate": "2026-10-13",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-11-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-11",
+      "subtopic": "AI and productivity",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "How should one interpret AI productivity as an upside risk in the October 2026 WEO?",
+      "answer": "The forecast may improve if investment and productivity gains materialize, but diffusion, skills, capital and regulation determine realized effects. It is not a certainty.",
+      "source": {
+        "title": "World Economic Outlook, October 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "publicationDate": "2026-10-13",
+        "publisher": "IMF"
+      },
+      "eventDate": "2026-10-13",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-14-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-14",
+      "subtopic": "Forecast literacy",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What does a WEO forecast represent?",
+      "answer": "A conditional projection based on information and assumptions available at publication. It can change as new evidence arrives and differs from observed GDP.",
+      "source": {
+        "title": "World Economic Outlook, October 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "publicationDate": "2026-10-13",
+        "publisher": "IMF"
+      },
+      "eventDate": "2026-10-13",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-04-interview-001",
+      "type": "interview",
+      "topicId": "CA-04",
+      "subtopic": "Monetary policy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "How might the RBI October 2026 rate increase affect household spending?",
+      "talkingPoints": [
+        "Start with the dated 25-basis-point increase",
+        "Explain interest-rate transmission and saving or borrowing decisions",
+        "Distinguish demand from supply inflation",
+        "Consider lags and distributional effects"
+      ],
+      "followUps": [
+        "Who could benefit from higher rates?",
+        "Can higher rates directly increase food supply?"
+      ],
+      "avoid": "Do not present the October rate as guaranteed current or assume instant transmission.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90,
+      "source": {
+        "title": "RBI Monetary Policy Statement, October 2026",
+        "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+        "publicationDate": "2026-10-07",
+        "publisher": "RBI"
+      },
+      "eventDate": "2026-10-07",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-01-interview-001",
+      "type": "interview",
+      "topicId": "CA-01",
+      "subtopic": "Inflation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What does October 2026 food inflation exceeding headline inflation imply?",
+      "talkingPoints": [
+        "Distinguish CPI and food subindex",
+        "Consider households with high food budget shares",
+        "Discuss supply and demand explanations without asserting an unverified cause",
+        "Consider targeted remedies"
+      ],
+      "followUps": [
+        "Does every household experience the same inflation?",
+        "What evidence would identify the source of food inflation?"
+      ],
+      "avoid": "Do not confuse index changes with household-specific expenditure changes.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90,
+      "source": {
+        "title": "Consumer Price Index for October 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335416&lang=1&reg=3",
+        "publicationDate": "2026-11-12",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-10",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-01-interview-002",
+      "type": "interview",
+      "topicId": "CA-01",
+      "subtopic": "GDP",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "How would you evaluate the November 2026 GDP growth release beyond its headline?",
+      "talkingPoints": [
+        "Distinguish real and nominal GDP growth",
+        "Examine sectoral drivers",
+        "Ask about employment, distribution and per-capita outcomes",
+        "Recognize revisions and alternative indicators"
+      ],
+      "followUps": [
+        "What evidence would establish inclusive growth?",
+        "What is the difference between GDP deflator and CPI?"
+      ],
+      "avoid": "Avoid inferring employment or inequality directly from GDP growth alone.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90,
+      "source": {
+        "title": "Quarterly GDP estimates Q2 FY2026–27",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3",
+        "publicationDate": "2026-11-30",
+        "publisher": "MoSPI / PIB"
+      },
+      "eventDate": "2026-11-30",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-06-interview-001",
+      "type": "interview",
+      "topicId": "CA-06",
+      "subtopic": "Forecasts",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Why should policymakers treat the IMF October 2026 growth projections as conditional?",
+      "talkingPoints": [
+        "Forecasts depend on assumptions and information dates",
+        "Discuss energy, trade and AI risks",
+        "Explain scenario planning",
+        "Identify indicators that could change the outlook"
+      ],
+      "followUps": [
+        "How can a forecast be useful if uncertain?",
+        "What would you monitor in India?"
+      ],
+      "avoid": "Do not describe projected outcomes as observed facts.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90,
+      "source": {
+        "title": "World Economic Outlook, October 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "publicationDate": "2026-10-13",
+        "publisher": "IMF"
+      },
+      "eventDate": "2026-10-13",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-02-interview-001",
+      "type": "interview",
+      "topicId": "CA-02",
+      "subtopic": "Fiscal policy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "How should India balance fiscal consolidation with infrastructure expenditure?",
+      "talkingPoints": [
+        "Distinguish debt stock from deficit flow",
+        "Reference the dated budget estimate",
+        "Discuss productive capital spending and debt service",
+        "Compare alternatives and fiscal risks"
+      ],
+      "followUps": [
+        "When can borrowing improve debt sustainability?",
+        "How would you evaluate project returns?"
+      ],
+      "avoid": "Do not assume all capital expenditure is productive or all deficits are harmful.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90,
+      "source": {
+        "title": "Union Budget 2026–27 fiscal and debt estimates",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221395&lang=1&reg=6",
+        "publicationDate": "2026-02-01",
+        "publisher": "Ministry of Finance / PIB"
+      },
+      "eventDate": "2026-02-01",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-07-interview-001",
+      "type": "interview",
+      "topicId": "CA-07",
+      "subtopic": "Trade policy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "How might the implementation of the India–UK CETA affect Indian firms?",
+      "talkingPoints": [
+        "Distinguish implementation from signing",
+        "Explain market access and import competition",
+        "Consider sectoral distribution and rules of origin",
+        "Seek sector data before predicting winners"
+      ],
+      "followUps": [
+        "Who could lose from increased competition?",
+        "What conditions influence export growth?"
+      ],
+      "avoid": "Do not invent tariff schedules or claim gains are guaranteed.",
+      "framework": "Position → reasons → concrete example → qualification",
+      "suggestedSeconds": 90,
+      "source": {
+        "title": "India’s recent free trade agreements",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287009&lang=2&reg=48",
+        "publicationDate": null,
+        "publisher": "Government of India / PIB",
+        "dateNote": "Published in 2026; exact publication date not used. Event dates are stated in the release."
+      },
+      "eventDate": "2026-07-15",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-03-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-03",
+      "subtopic": "Economic Survey",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What FY2026–27 real GDP growth range did the January 2026 Economic Survey project?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8.9–9.5%"
+        },
+        {
+          "id": "B",
+          "text": "6.8–7.2%"
+        },
+        {
+          "id": "C",
+          "text": "3.1–3.4%"
+        },
+        {
+          "id": "D",
+          "text": "4.3–4.4%"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The January Survey projection was 6.8–7.2%; this is a historical forecast, not a final estimate.",
+      "source": {
+        "title": "Highlights: Economic Survey 2025–26",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219907&lang=1&reg=3",
+        "publicationDate": "2026-01-29",
+        "publisher": "Ministry of Finance / PIB"
+      },
+      "eventDate": "2026-01-29",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "forecast"
+    },
+    {
+      "id": "CA-03-mcq-002",
+      "type": "mcq",
+      "topicId": "CA-03",
+      "subtopic": "Services exports",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "According to the January 2026 Economic Survey highlights, how much did India’s FY2024–25 services exports reach?",
+      "options": [
+        {
+          "id": "A",
+          "text": "US$387.6 billion"
+        },
+        {
+          "id": "B",
+          "text": "US$11 billion"
+        },
+        {
+          "id": "C",
+          "text": "US$701.4 billion"
+        },
+        {
+          "id": "D",
+          "text": "US$135.4 billion"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The highlights reported services exports of US$387.6 billion for FY2024–25.",
+      "source": {
+        "title": "Highlights: Economic Survey 2025–26",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219907&lang=1&reg=3",
+        "publicationDate": "2026-01-29",
+        "publisher": "Ministry of Finance / PIB"
+      },
+      "eventDate": "2026-01-29",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-05-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-05",
+      "subtopic": "Statistics governance",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What is the principal objective of the VISTAR scheme approved on 4 November 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Provide universal free electricity"
+        },
+        {
+          "id": "B",
+          "text": "Replace all banknotes"
+        },
+        {
+          "id": "C",
+          "text": "Abolish national accounts"
+        },
+        {
+          "id": "D",
+          "text": "Modernize official statistics and data governance"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "VISTAR is intended to improve statistical timeliness, granularity and interoperability.",
+      "source": {
+        "title": "VISTAR statistical transformation scheme",
+        "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?Lang=1&PRID=2332480&Reg=3",
+        "publicationDate": "2026-11-04",
+        "publisher": "Cabinet / PIB"
+      },
+      "eventDate": "2026-11-04",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "policy-announcement"
+    },
+    {
+      "id": "CA-09-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-09",
+      "subtopic": "Digital payments",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "According to the 2026 RBI Bulletin, UPI processed approximately how many transactions in August 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.49 million"
+        },
+        {
+          "id": "B",
+          "text": "24.9 billion"
+        },
+        {
+          "id": "C",
+          "text": "30.15 million"
+        },
+        {
+          "id": "D",
+          "text": "249 billion"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The bulletin reported 24.9 billion transactions in August; counts are distinct from transaction value.",
+      "source": {
+        "title": "RBI Bulletin: technology and banking",
+        "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24445",
+        "publicationDate": null,
+        "publisher": "RBI",
+        "dateNote": "Bulletin in 2026; August reference period supplied in eventDate."
+      },
+      "eventDate": "2026-08",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-09-mcq-002",
+      "type": "mcq",
+      "topicId": "CA-09",
+      "subtopic": "Bank asset quality",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "The January 2026 Economic Survey highlights reported gross NPAs of 2.2% in September 2025. What is a gross NPA ratio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gross non-performing loans relative to gross advances"
+        },
+        {
+          "id": "B",
+          "text": "Share of bank deposits paid as interest"
+        },
+        {
+          "id": "C",
+          "text": "The RBI policy rate"
+        },
+        {
+          "id": "D",
+          "text": "Government debt relative to GDP"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The ratio measures impaired loans relative to gross lending; the percentage is a historical observation.",
+      "source": {
+        "title": "Highlights: Economic Survey 2025–26",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219907&lang=1&reg=3",
+        "publicationDate": "2026-01-29",
+        "publisher": "Ministry of Finance / PIB"
+      },
+      "eventDate": "2026-01-29",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-10-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-10",
+      "subtopic": "Industrial policy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Which industry was the ₹11,000 crore scheme approved on 25 November 2026 intended to support?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only textile retail"
+        },
+        {
+          "id": "B",
+          "text": "Civil aviation ticketing"
+        },
+        {
+          "id": "C",
+          "text": "Film distribution"
+        },
+        {
+          "id": "D",
+          "text": "Construction and infrastructure equipment manufacturing"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The Cabinet announcement targeted domestic manufacturing and testing capabilities for construction and infrastructure equipment.",
+      "source": {
+        "title": "Construction and Infrastructure Equipment manufacturing scheme",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341171&lang=1&reg=1",
+        "publicationDate": "2026-11-25",
+        "publisher": "Cabinet / PIB"
+      },
+      "eventDate": "2026-11-25",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "policy-announcement"
+    },
+    {
+      "id": "CA-12-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-12",
+      "subtopic": "Wind energy",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What installed wind power capacity did the 18 November 2026 PIB backgrounder report for 30 September 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "299.25 GW"
+        },
+        {
+          "id": "B",
+          "text": "560 GW"
+        },
+        {
+          "id": "C",
+          "text": "59.20 GW"
+        },
+        {
+          "id": "D",
+          "text": "21 GW"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "The backgrounder reported 59.20 GW of wind within total renewable capacity of 299.25 GW.",
+      "source": {
+        "title": "India’s Wind Energy Transition",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337735&lang=1&reg=3",
+        "publicationDate": "2026-11-18",
+        "publisher": "PIB"
+      },
+      "eventDate": "2026-09-30",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-12-mcq-002",
+      "type": "mcq",
+      "topicId": "CA-12",
+      "subtopic": "Energy interpretation",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "The November 2026 wind-energy backgrounder reports installed capacity in GW. What does GW measure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Total energy generated in a year"
+        },
+        {
+          "id": "B",
+          "text": "Carbon tax revenue"
+        },
+        {
+          "id": "C",
+          "text": "Power capacity, not electricity generated over a period"
+        },
+        {
+          "id": "D",
+          "text": "Number of turbines"
+        }
+      ],
+      "answerId": "C",
+      "explanation": "Gigawatts measure power; generation over time is typically measured in GWh or TWh.",
+      "source": {
+        "title": "India’s Wind Energy Transition",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337735&lang=1&reg=3",
+        "publicationDate": "2026-11-18",
+        "publisher": "PIB"
+      },
+      "eventDate": "2026-11-18",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-13-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-13",
+      "subtopic": "Inclusive entrepreneurship",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "The Stand-Up India continuation approved on 11 November 2026 primarily seeks to support which entrepreneurs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only large foreign corporations"
+        },
+        {
+          "id": "B",
+          "text": "Only listed companies"
+        },
+        {
+          "id": "C",
+          "text": "Only retired government employees"
+        },
+        {
+          "id": "D",
+          "text": "Women and members of Scheduled Castes and Scheduled Tribes"
+        }
+      ],
+      "answerId": "D",
+      "explanation": "The announcement focuses on credit access for women, SC and ST entrepreneurs.",
+      "source": {
+        "title": "Continuation of Stand-Up India Scheme",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&lang=1&reg=3",
+        "publicationDate": "2026-11-11",
+        "publisher": "Cabinet / PIB"
+      },
+      "eventDate": "2026-11-11",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "policy-announcement"
+    },
+    {
+      "id": "CA-13-mcq-002",
+      "type": "mcq",
+      "topicId": "CA-13",
+      "subtopic": "Financial inclusion",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "According to the January 2026 Economic Survey highlights, what was the reported number of PMJDY accounts as of March 2025?",
+      "options": [
+        {
+          "id": "A",
+          "text": "55.02 crore"
+        },
+        {
+          "id": "B",
+          "text": "7.4 crore"
+        },
+        {
+          "id": "C",
+          "text": "135.4 crore"
+        },
+        {
+          "id": "D",
+          "text": "2.2 crore"
+        }
+      ],
+      "answerId": "A",
+      "explanation": "The survey highlighted 55.02 crore accounts as a historical measure of financial inclusion.",
+      "source": {
+        "title": "Highlights: Economic Survey 2025–26",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219907&lang=1&reg=3",
+        "publicationDate": "2026-01-29",
+        "publisher": "Ministry of Finance / PIB"
+      },
+      "eventDate": "2026-01-29",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-15-mcq-001",
+      "type": "mcq",
+      "topicId": "CA-15",
+      "subtopic": "Science and space",
+      "difficulty": "intermediate",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Which payload does ISRO’s mission register list for the GSLV-F18 mission on 30 October 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CMS-03"
+        },
+        {
+          "id": "B",
+          "text": "NVS-03"
+        },
+        {
+          "id": "C",
+          "text": "NISAR"
+        },
+        {
+          "id": "D",
+          "text": "EOS-05"
+        }
+      ],
+      "answerId": "B",
+      "explanation": "The mission register lists NVS-03 as the payload for that dated launch.",
+      "source": {
+        "title": "ISRO launch missions",
+        "url": "https://www.isro.gov.in/LaunchMissions.html",
+        "publicationDate": null,
+        "publisher": "ISRO",
+        "dateNote": "Continuously updated mission register; launch date supplied in eventDate."
+      },
+      "eventDate": "2026-10-30",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "historical-snapshot"
+    },
+    {
+      "id": "CA-03-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-03",
+      "subtopic": "Economic Survey",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "How does an Economic Survey growth projection differ from a subsequent GDP release?",
+      "answer": "The Survey provides analysis and conditional forecasts; MoSPI estimates measured output for a reference period, subject to revisions. Compare definitions, base years and dates.",
+      "source": {
+        "title": "Highlights: Economic Survey 2025–26",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219907&lang=1&reg=3",
+        "publicationDate": "2026-01-29",
+        "publisher": "Ministry of Finance / PIB"
+      },
+      "eventDate": "2026-01-29",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-05-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-05",
+      "subtopic": "Statistical policy",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Why does the VISTAR scheme matter to economic decision-making?",
+      "answer": "Timely, granular and interoperable statistics can improve policy targeting and evaluation. Data quality, privacy and methodological consistency remain essential.",
+      "source": {
+        "title": "VISTAR statistical transformation scheme",
+        "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?Lang=1&PRID=2332480&Reg=3",
+        "publicationDate": "2026-11-04",
+        "publisher": "Cabinet / PIB"
+      },
+      "eventDate": "2026-11-04",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-09-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-09",
+      "subtopic": "Payment systems",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "How can widespread UPI use influence economic activity?",
+      "answer": "Lower transaction frictions and wider payment acceptance may support inclusion and small merchants; reliability, fraud prevention and access matter. The RBI bulletin reported 24.9 billion transactions in August 2026.",
+      "source": {
+        "title": "RBI Bulletin: technology and banking",
+        "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24445",
+        "publicationDate": null,
+        "publisher": "RBI",
+        "dateNote": "Bulletin in 2026; August reference period supplied in eventDate."
+      },
+      "eventDate": "2026-08",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-10-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-10",
+      "subtopic": "Manufacturing",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What is an economic rationale for the November 2026 CIE manufacturing scheme?",
+      "answer": "Support domestic capacity and components where capabilities or coordination gaps exist. Evaluate costs, productivity, market demand and whether assistance produces additional investment.",
+      "source": {
+        "title": "Construction and Infrastructure Equipment manufacturing scheme",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341171&lang=1&reg=1",
+        "publicationDate": "2026-11-25",
+        "publisher": "Cabinet / PIB"
+      },
+      "eventDate": "2026-11-25",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-12-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-12",
+      "subtopic": "Energy",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Why is installed renewable capacity different from annual generation?",
+      "answer": "Capacity is maximum rated power; actual generation depends on utilization, weather, downtime and grid constraints. Wind capacity reported for September 2026 was 59.20 GW.",
+      "source": {
+        "title": "India’s Wind Energy Transition",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337735&lang=1&reg=3",
+        "publicationDate": "2026-11-18",
+        "publisher": "PIB"
+      },
+      "eventDate": "2026-09-30",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-13-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-13",
+      "subtopic": "Inclusion",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "Why might a credit guarantee improve entrepreneurship among underserved groups?",
+      "answer": "It can reduce lender exposure to default and relax collateral constraints, but lending quality, training and moral hazard need attention. Stand-Up India was continued in November 2026.",
+      "source": {
+        "title": "Continuation of Stand-Up India Scheme",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&lang=1&reg=3",
+        "publicationDate": "2026-11-11",
+        "publisher": "Cabinet / PIB"
+      },
+      "eventDate": "2026-11-11",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    },
+    {
+      "id": "CA-15-flashcard-001",
+      "type": "flashcard",
+      "topicId": "CA-15",
+      "subtopic": "Space technology",
+      "difficulty": "foundation",
+      "universities": [
+        "ashoka",
+        "krea",
+        "flame",
+        "christ",
+        "jgu",
+        "sse"
+      ],
+      "origin": "source-based-original-practice",
+      "prompt": "What can be learned from a dated ISRO launch register?",
+      "answer": "It establishes recorded launch date, vehicle and payload, not necessarily all mission outcomes. The 30 October 2026 entry lists GSLV-F18/NVS-03.",
+      "source": {
+        "title": "ISRO launch missions",
+        "url": "https://www.isro.gov.in/LaunchMissions.html",
+        "publicationDate": null,
+        "publisher": "ISRO",
+        "dateNote": "Continuously updated mission register; launch date supplied in eventDate."
+      },
+      "eventDate": "2026-10-30",
+      "verifiedOn": "2026-12-01",
+      "reviewOn": "2027-01-01",
+      "factStatus": "dated-source-context"
+    }
+  ]
+}
